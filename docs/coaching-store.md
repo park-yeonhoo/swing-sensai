@@ -1,16 +1,18 @@
 # Coaching library
 
-Lesson clips in the report come from a TwelveLabs Jockey knowledge store that you build from coaching videos you choose.
+Lesson clips in the report come from a TwelveLabs Jockey knowledge store that you build under your own TwelveLabs account.
+
+[`config/videos.tsv`](../config/videos.tsv) lists the 299 YouTube lessons the report's cards cite (about 20 hours of video). Build from it to get every clip, or from a list of coaching videos you choose. Indexing is billed to your TwelveLabs account; see [pricing](https://www.twelvelabs.io/pricing).
 
 ## Build the store
 
 ```bash
 export TL_API_KEY=...
-uv run python scripts/build_store.py videos.tsv            # dry run
-uv run python scripts/build_store.py videos.tsv --execute  # create the store and add the videos
+uv run python scripts/build_store.py config/videos.tsv            # dry run
+uv run python scripts/build_store.py config/videos.tsv --execute  # create the store and add the videos
 ```
 
-`videos.tsv` is tab-separated, with a header row:
+Your own list is tab-separated, with a header row:
 
 ```
 url	channel	tier

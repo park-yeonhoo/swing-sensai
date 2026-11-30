@@ -10,6 +10,14 @@
 
 ## Quickstart
 
+With a coding agent (Claude Code, Codex, Cursor and others), paste this:
+
+```text
+Fetch and follow https://raw.githubusercontent.com/park-yeonhoo/swing-sensai/main/docs/agent-setup.md to set me up with Swing SensAI.
+```
+
+It walks through the install, your first report, the optional lesson clips and connecting Jockey to your agent. By hand:
+
 ```bash
 uv sync
 ./scripts/fetch_models.sh
@@ -81,7 +89,7 @@ The [catalogue](catalogue/faults) has 30 faults. The 9 above have detectors so f
 
 ## Coaching library
 
-The report works without one. To add lesson clips, build a Jockey store from coaching videos you pick, then set `COACH_STORE_ID`. See [docs/coaching-store.md](docs/coaching-store.md).
+The report works without one. To add lesson clips, build a Jockey store under your TwelveLabs account from [`config/videos.tsv`](config/videos.tsv) (the 299 lessons the cards cite) or from coaching videos you pick, then set `COACH_STORE_ID`. See [docs/coaching-store.md](docs/coaching-store.md).
 
 ## Development
 
