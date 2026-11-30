@@ -1,0 +1,335 @@
+{
+  "slug": "head_movement",
+  "name": "Head movement (dropping, lifting, sliding)",
+  "aliases": [
+    "head dip",
+    "head drop",
+    "head lifting",
+    "head sway",
+    "head moving toward the target",
+    "keep your head still"
+  ],
+  "what_it_is": "The head moves a long way from its address spot. The three channels disagree on when that is a fault: Dom treats a backswing dip toward the ball as the root of early extension, Bryce wants the head behind the ball into impact, and AthleticMotion calls the head a poor benchmark because pros' heads move more than their bodies.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Horizontal line at head height set at address (Dom also draws a spine line and a vertical butt line on the same frames); does the head dip below it going back.",
+      "in_our_points": "head_dy_up at P4 vs P1 (negative = dip) and head_dx_toward_ball, torso lengths from src/metrics.py. Head is the median of the face points, which is steady.",
+      "good": "Head stays near its address height: Dom's noodle at the forehead should not be pushed into going back. No number from Dom.",
+      "fault": "'Your head is going to dip extremely far down towards the golf ball, good four to six inches or maybe even more.'",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            0.0,
+            52.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Head sway away from or toward the target in the backswing.",
+      "in_our_points": "head_sway_toward_target at P3/P4 vs P1 (face-on, torso lengths).",
+      "good": "Head 'fairly still, it doesn't even need to be locked in' while the turn winds up around it (AthleticMotion); the head may drift forward slightly by the top; the coach says the 'big fear with the head moving forward' is misplaced.",
+      "fault": "Swaying away from the target in the backswing (Bryce lists it in his sequencing checklist).",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "N1H9N_o8Uos",
+          "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+          "t": [
+            555.0,
+            600.0
+          ]
+        },
+        {
+          "yt": "ksEgh9qTzUU",
+          "ksi": "ksi_01a2259f-df28-7e83-bd03-f11e799ac981",
+          "t": [
+            600.0,
+            630.0
+          ]
+        },
+        {
+          "yt": "UvvFbJvHR8I",
+          "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+          "t": [
+            165.0,
+            180.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Head vs the ball into impact: Bryce wants it behind the ball, maybe slightly up and away; moving toward the target into impact loses speed.",
+      "in_our_points": "head_sway_toward_target and head_dy_up from P6 to P7 (face-on); head_dx_toward_ball (DTL).",
+      "good": "Head behind the ball through impact, 'maybe even slightly moving up and away'.",
+      "fault": "'If your head is moving towards the target into impact, you're not efficiently transferring that energy into the club.'",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "UvvFbJvHR8I",
+          "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+          "t": [
+            203.0,
+            226.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Do not read the head alone in the downswing: the head keeps dropping while the pelvis and torso rise.",
+      "in_our_points": "Compare head_dy_up with mid-hip y (hip height) from P5 to P7; judge the body, not the head.",
+      "good": "Body drops only about a quarter inch in the pro, then rises while the head is still coming down.",
+      "fault": "Reading head movement alone as a squat or as a lift misjudges the swing.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            255.0,
+            335.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: a big dip costs space, so the golfer extends (and would otherwise hit 17 feet behind the ball).",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            0.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bryce: head toward the target into impact leaks clubhead speed.",
+      "sources": [
+        {
+          "yt": "UvvFbJvHR8I",
+          "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+          "t": [
+            203.0,
+            226.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "AthleticMotion: watching the head leads golfers to wrong conclusions about the body; 'save the comments about the head movement' because the head does what it is supposed to.",
+      "sources": [
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            255.0,
+            335.0
+          ]
+        },
+        {
+          "yt": "6_cnWdrWIwU",
+          "ksi": "ksi_01a225a2-1fd7-7661-9e64-54fd2b1da2d4",
+          "t": [
+            425.0,
+            445.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Most golfers lower themselves going back while the club is still going back; the pro does it too, only less.",
+      "sources": [
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            270.0,
+            300.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Noodle at the forehead",
+      "how": "Pool noodle against the forehead at address; take the club back without moving into it. Smashing it tells the golfer the dip happened.",
+      "fixes": "Head and upper body dip in the backswing",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            56.0,
+            82.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "AthleticMotion tour pro (unnamed)",
+      "what_to_see": "Head keeps dropping through transition while the pelvis and torso start back up.",
+      "sources": [
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            255.0,
+            335.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Head dips 4-6 inches or more going back; then the head goes back and the hips move toward the ball.",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            0.0,
+            50.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Is head movement a fault, and which way should it go.",
+      "sides": [
+        {
+          "says": "A dip toward the ball in the backswing is the real cause of early extension; force the head to stay with feedback.",
+          "sources": [
+            {
+              "yt": "a0w4OmWP17I",
+              "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+              "t": [
+                0.0,
+                82.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Head position is a 'very poor benchmark'; pros' heads move more than their bodies, may drift forward slightly at the top, and need not be locked.",
+          "sources": [
+            {
+              "yt": "RPVQpj5CcMk",
+              "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+              "t": [
+                255.0,
+                335.0
+              ]
+            },
+            {
+              "yt": "ksEgh9qTzUU",
+              "ksi": "ksi_01a2259f-df28-7e83-bd03-f11e799ac981",
+              "t": [
+                600.0,
+                630.0
+              ]
+            },
+            {
+              "yt": "N1H9N_o8Uos",
+              "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+              "t": [
+                575.0,
+                600.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Keep the head behind the ball into impact, maybe slightly up and away.",
+          "sources": [
+            {
+              "yt": "UvvFbJvHR8I",
+              "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+              "t": [
+                203.0,
+                226.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "early_extension",
+    "hip_slide_in_downswing",
+    "hanging_back",
+    "poor_finish_balance",
+    "backswing_sway",
+    "losing_posture_in_backswing"
+  ],
+  "evidence": {
+    "videos": 6,
+    "channels": [
+      "DomCaminitiGolf",
+      "AthleticMotionGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "medium"
+  }
+}

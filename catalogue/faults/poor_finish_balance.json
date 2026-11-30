@@ -1,0 +1,172 @@
+{
+  "slug": "poor_finish_balance",
+  "name": "Poor finish balance",
+  "aliases": [
+    "falling off balance in the finish",
+    "can't hold the finish",
+    "no toe tap",
+    "falling backward at the finish"
+  ],
+  "what_it_is": "The golfer cannot hold a tall, balanced finish on the lead leg with the trail foot up on its toe. No coach in the corpus read names loss of balance as a fault of its own; Dom uses 'hold your finish and do a toe tap' as a pass/fail check of everything before it, and AthleticMotion describes the pro finish as tall on the right toe.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P9",
+        "P10"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P9",
+        "P10"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P9",
+        "P10"
+      ],
+      "line_or_measure": "Hold the finish and tap the trail toe: after impact the golfer rotates, stands on the lead leg and the trail foot sits on its toe with the heel up, with the club shaft through the ears.",
+      "in_our_points": "At P10 and for about 1 s after: right_ankle y above left_ankle y (heel/toe raised), mid-hip x stable over the lead ankle (pelvis_vs_feet_center_stance_widths near its P10 value, not drifting back), head x stable. Frame count of stillness after P10 as the hold score.",
+      "good": "'Rotate and hold your finish and ideally do a toe tap'; 'a nice balanced finish where the club shaft is going right through his ears'. AthleticMotion: 'get tall in the finish and end up on your right toe'.",
+      "fault": "Not shown in any video read; no coach demonstrates an unbalanced finish.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            138.0,
+            155.0
+          ]
+        },
+        {
+          "yt": "NaPBJol974E",
+          "ksi": "ksi_01a225a3-0bd2-7211-9f97-7834333a796d",
+          "t": [
+            106.0,
+            118.0
+          ]
+        },
+        {
+          "yt": "W8ktSq3lcRM",
+          "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+          "t": [
+            96.0,
+            114.0
+          ]
+        },
+        {
+          "yt": "adL_uFZXNBw",
+          "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+          "t": [
+            98.0,
+            108.0
+          ]
+        },
+        {
+          "yt": "N1H9N_o8Uos",
+          "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+          "t": [
+            612.0,
+            632.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "line_or_measure": "What precedes the finish: lower body open, most weight on the lead foot, hips fully released, arms extended toward the target after impact.",
+      "in_our_points": "hip turn angle (hip width ratio) at P8; pelvis_vs_feet_center_stance_widths at P7-P8.",
+      "good": "'Lower body open... most of your weight by this point is on your lead foot'; 'just after making contact... hips fully released'.",
+      "fault": "Weight left on the trail side or hips stalled (see hanging_back, spinning_out_hips).",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            30.0,
+            100.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [],
+  "common_causes": [],
+  "drills": [
+    {
+      "name": "Slow stick drill, then hold the finish",
+      "how": "Alignment stick down the lead leg in the takeaway, then slow release, hold the finish and hinge up; ideally toe tap.",
+      "fixes": "Sequence errors that end in an unbalanced finish",
+      "sources": [
+        {
+          "yt": "NaPBJol974E",
+          "ksi": "ksi_01a225a3-0bd2-7211-9f97-7834333a796d",
+          "t": [
+            0.0,
+            118.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Rory McIlroy (Dom)",
+      "what_to_see": "Releases through into a balanced finish, shaft through the ears.",
+      "sources": [
+        {
+          "yt": "W8ktSq3lcRM",
+          "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+          "t": [
+            94.0,
+            114.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's review)",
+      "what_to_see": "Rotates and holds the finish with the trail foot on its toe.",
+      "sources": [
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            138.0,
+            155.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [],
+  "coaches_disagree": [],
+  "related": [
+    "hanging_back",
+    "hip_slide_in_downswing",
+    "spinning_out_hips",
+    "chicken_wing_and_poor_release",
+    "head_movement"
+  ],
+  "evidence": {
+    "videos": 6,
+    "channels": [
+      "DomCaminitiGolf",
+      "AthleticMotionGolf"
+    ],
+    "confidence": "low"
+  }
+}

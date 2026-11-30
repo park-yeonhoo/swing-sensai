@@ -1,0 +1,466 @@
+{
+  "slug": "restricted_backswing_turn",
+  "name": "Restricted backswing turn (shoulders and hips)",
+  "aliases": [
+    "insufficient shoulder turn",
+    "restricted hip turn",
+    "under-turning",
+    "lack of depth (the cause Dom blames)",
+    "shoulder turn without chest turn"
+  ],
+  "what_it_is": "The trunk does not turn enough by the top, so the arms make up the difference. Dom treats lower and upper body as one setup: hips about 45 degrees and shoulders about 90 give 'depth' (hands over the heels). Athletic Motion splits shoulder turn from chest turn and says restricting the hips is bad but so is a maximal hip turn. One entry covers both because the coaches do.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P4"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P3",
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Hip and shoulder turn angles at the top (Dom states them; Athletic Motion measures them in Gears).",
+      "in_our_points": "Apparent hip width and shoulder width at P4 vs P1: turn = arccos(width_P4 / width_P1). The repo already gets hips 43-45 and shoulders 95-106 this way on face-on clips. Also lead_arm_from_down_deg at P4.",
+      "good": "Dom: 'turning your lower body open about forty to forty five degrees ... upper body about ninety'. Athletic Motion: amateur with 'almost sixty degrees total' hip rotation, 'roughly twenty degrees more' than the pro they compare him with. Bryce: Aldrich Potgieter's 99 degrees shoulder turn called a 'huge shoulder turn'.",
+      "fault": "Dom: hips 'not opening up forty five degrees', hands over the toes. Athletic Motion: golfer with 67 degrees chest turn and 68 shoulder turn (one degree over chest turn).",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            69.0,
+            76.0
+          ]
+        },
+        {
+          "yt": "mNZJLjOV9U0",
+          "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+          "t": [
+            65.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            26.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            604.0,
+            640.0
+          ]
+        },
+        {
+          "yt": "QZNwIHFNLqo",
+          "ksi": "ksi_01a224eb-b6a1-7b91-a21a-c3afa3562892",
+          "t": [
+            6.0,
+            18.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P3",
+        "P4"
+      ],
+      "line_or_measure": "Where the lead arm and hands sit at P3 and P4: halfway back the hands go through the trail bicep; at the top the lead arm matches the shoulder plane and hands are over the heels.",
+      "in_our_points": "Wrist x relative to heel x and to the trail shoulder at P3 and P4, in torso lengths; lead arm angle to the spine line (about 90 degrees = shoulder plane). Shaft needs club.py.",
+      "good": "Dom: 'hands going right through your bicep' halfway back; at the top 'lead arm matches shoulder plane ... hands directly over your heels'.",
+      "fault": "Dom: hands over the toes, lead arm above shoulder plane, hands going through the chest instead of the bicep halfway back.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "affa8gQSfW0",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            10.0,
+            35.0
+          ]
+        },
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            60.0,
+            90.0
+          ]
+        },
+        {
+          "yt": "d0ZiC9wWVXs",
+          "ksi": "ksi_01a225a1-ca1e-7ad3-82c4-39138485026b",
+          "t": [
+            0.0,
+            25.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ],
+      "line_or_measure": "Athletic Motion: where the trail shoulder ends up relative to the head. Under-turning shows as the right shoulder still on the near side of the head.",
+      "in_our_points": "Trail shoulder x vs head x at P4 on a DTL clip (the shoulder should be behind the head or past it).",
+      "good": "'We want this right shoulder to disappear at worst behind the head.'",
+      "fault": "Right shoulder still visible beside the head, golfer pulls the right elbow behind him to get the club there.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "jxLl6sAJgKQ",
+          "ksi": "ksi_01a225a2-a777-7940-8123-4b9efac52377",
+          "t": [
+            159.0,
+            200.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: restricted lower body means no channel for hands, arms and club to fall in front of the body; hands over the toes steepen the shaft and arm is trapped behind.",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            5.0,
+            62.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: the 'folded right arm and lack of width is a killer for the downswing' (120 degrees right-arm bend in the 67/68 golfer).",
+      "sources": [
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            632.0,
+            645.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: under-turning forces the right elbow behind the golfer and gets him stuck in the downswing.",
+      "sources": [
+        {
+          "yt": "jxLl6sAJgKQ",
+          "ksi": "ksi_01a225a2-a777-7940-8123-4b9efac52377",
+          "t": [
+            159.0,
+            200.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bryce: a bigger shoulder turn at the top brings the hands and clubhead toward the plane line, a fix for an over-the-plane downswing.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            309.0,
+            325.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Athletic Motion: golfers get depth by pulling the lead hand across the chest with the shoulder (adduction) instead of letting the shoulder blade slide forward (protraction), which also costs turn and bends the right arm.",
+      "sources": [
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            230.0,
+            330.0
+          ]
+        },
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            420.0,
+            520.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: hands working out and away or lifting in the takeaway lacks depth, shaft goes laid off.",
+      "sources": [
+        {
+          "yt": "xAbMXAQyd-M",
+          "ksi": "ksi_01a225a3-6c5c-7802-989d-8400ba310d62",
+          "t": [
+            0.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: lower body not opening, hands covering the toes.",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            8.0,
+            25.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Golf ball behind the clubhead (Nelly Korda drill)",
+      "how": "Put a ball behind the clubhead, start the backswing with the hips and body turning, hands and arms follow. The ball should move back a foot or two, not fling behind.",
+      "fixes": "arms starting the swing, not enough hip turn",
+      "sources": [
+        {
+          "yt": "Um01J9XaH_E",
+          "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+          "t": [
+            55.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trail side against a wall",
+      "how": "Trail side against a wall at the top: back of the trail arm, hand and shaft near the wall. Forces the lower body to open and the shaft more on plane. Keep a little space between elbow and side.",
+      "fixes": "restricted lower body",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            77.0,
+            128.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shoulder protraction feel, then add the turn",
+      "how": "Feel the shoulders move as if pulling a bow back, without bending the right elbow; add hip turn, chest turn, then the club, then the ball. One golfer went from 68 to 88 degrees shoulder turn and right-arm bend from 120 to 86.",
+      "fixes": "depth made with the arm",
+      "sources": [
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            800.0,
+            885.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Lower body open 45, shoulders about 90, hands over heels, shaft on the line, daylight between the knees.",
+      "sources": [
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            60.0,
+            90.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Aldrich Potgieter",
+      "what_to_see": "Width at shaft parallel turning to depth at lead arm parallel with a very large shoulder turn.",
+      "sources": [
+        {
+          "yt": "QZNwIHFNLqo",
+          "ksi": "ksi_01a224eb-b6a1-7b91-a21a-c3afa3562892",
+          "t": [
+            0.0,
+            18.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Athletic Motion client)",
+      "what_to_see": "68 degree shoulder turn on 67 chest turn, hand almost at right shoulder, 120 degree right arm bend.",
+      "sources": [
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            575.0,
+            645.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Hands over toes, lower body restricted, trail arm pinned and trapped behind.",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            0.0,
+            62.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "How much hip turn, and is restricting it a fault?",
+      "sides": [
+        {
+          "says": "Dom: aim for about 45 degrees of lower-body opening; a restricted lower body is a fault (no depth).",
+          "sources": [
+            {
+              "yt": "XlcbHGgbI7I",
+              "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+              "t": [
+                8.0,
+                25.0
+              ]
+            },
+            {
+              "yt": "Ys4D_TYXATQ",
+              "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+              "t": [
+                69.0,
+                76.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion: restricting the hips is 'an absolutely bad idea' for most golfers but an unrestricted turn (about 20 degrees more than the pro) is 'equally bad'; more rotation is not the answer to every problem.",
+          "sources": [
+            {
+              "yt": "qfW6vBLrKlU",
+              "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+              "t": [
+                35.0,
+                62.0
+              ]
+            },
+            {
+              "yt": "V9aci4kWn-A",
+              "ksi": "ksi_01a225a2-e524-7322-86ad-5d7f784f7486",
+              "t": [
+                950.0,
+                980.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "What counts as shoulder turn?",
+      "sides": [
+        {
+          "says": "Dom and Bryce quote one shoulder-turn number (about 90, 99 for Aldrich).",
+          "sources": [
+            {
+              "yt": "Ys4D_TYXATQ",
+              "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+              "t": [
+                69.0,
+                76.0
+              ]
+            },
+            {
+              "yt": "QZNwIHFNLqo",
+              "ksi": "ksi_01a224eb-b6a1-7b91-a21a-c3afa3562892",
+              "t": [
+                6.0,
+                18.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion separates chest turn from shoulder turn, wants the shoulder blades to add a double-digit amount on top of chest turn (13 degrees on their example pro, some pros in the twenties), and says the two are not the same number.",
+          "sources": [
+            {
+              "yt": "hjyGU-9bgf8",
+              "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+              "t": [
+                285.0,
+                300.0
+              ]
+            },
+            {
+              "yt": "hjyGU-9bgf8",
+              "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+              "t": [
+                686.0,
+                704.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "overswing",
+    "lead_arm_collapse_at_top",
+    "trail_elbow_position_at_top",
+    "across_the_line_or_laid_off_at_top",
+    "backswing_sway",
+    "false_depth_in_backswing",
+    "spinning_out_hips"
+  ],
+  "evidence": {
+    "videos": 13,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

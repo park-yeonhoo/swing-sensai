@@ -1,0 +1,460 @@
+{
+  "slug": "clubface_at_top",
+  "name": "Clubface at the top (open, shut, cupped or bowed lead wrist)",
+  "aliases": [
+    "wide open face at the top",
+    "closed face at the top",
+    "cupped lead wrist",
+    "bowed lead wrist",
+    "flat lead wrist",
+    "face vs lead forearm"
+  ],
+  "what_it_is": "The face angle at P4, read against the lead forearm: Dom draws a line along the lead forearm and checks that the face 'matches' it (a little closed is fine). Open faces come with a cupped or flat wrist and a weak grip, shut faces with a bowed or flat wrist and a strong grip. Dom says either can be played but each needs a transition compensation. Athletic Motion says neither cupped nor flat is the problem, the face combined with the wrist is.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P4"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ],
+      "line_or_measure": "Dom: line along the lead forearm; face should match it (face pointing along the forearm direction). Toe hanging toward the ground = open; face pointing to the sky = shut.",
+      "in_our_points": "Needs the club: face orientation is not in our 17 keypoints (no hand points). Proxy with club.py: angle between the shaft line and the lead forearm line (elbow to wrist) at P4 shows wrist hinge, not cup or bow. Face roll needs the clubhead mask shape (toe-down vs face-up), not built.",
+      "good": "Dom: 'the club face would match your lead arm. I wouldn't even mind if it was just a little bit closed.' At P2 (Bryce) face parallel to the spine angle, slightly closed is better than open.",
+      "fault": "Dom: 'wide open club face where the toe's hanging down towards the ground' with a flat or cupped wrist; or 'club face dead shut, pointing up to the sky' with a flat or bowed wrist.",
+      "measurable_from_one_phone": "no",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            18.0,
+            31.0
+          ]
+        },
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            58.0,
+            74.0
+          ]
+        },
+        {
+          "yt": "Nx5UJ4LWa_o",
+          "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+          "t": [
+            9.0,
+            20.0
+          ]
+        },
+        {
+          "yt": "iZF7JxklyBQ",
+          "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+          "t": [
+            203.0,
+            259.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4",
+        "P5"
+      ],
+      "line_or_measure": "Athletic Motion: face angle coming out of the top, to shaft parallel in the downswing, together with the lead wrist (cupped vs flat); 'back of the lead hand' tracks the face (Bryce).",
+      "in_our_points": "Same limit: back-of-hand direction is not tracked. Proxy: lead forearm vs shaft angle at P4 and P5 from club.py.",
+      "good": "Athletic Motion: cupped wrist and flat wrist 'are both in the Hall of Fame'; for more lag the face coming out of the top needs to be on the stronger side, not weak, 'especially not with a cupped left wrist'. Bryce: the closer the back of the lead hand stays to its impact position, the less saving later.",
+      "fault": "Weak face with a cupped wrist (Athletic Motion); the more the back of the lead hand deviates from its impact position in the backswing, the more is saved in the downswing (Bryce).",
+      "measurable_from_one_phone": "no",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            285.0,
+            330.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            450.0,
+            475.0
+          ]
+        },
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            83.0,
+            105.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: an open face at the top (cupped, flat, weak grip) means a steep over-the-top move and weak shots right.",
+      "sources": [
+        {
+          "yt": "HdmGDYs9_6c",
+          "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+          "t": [
+            0.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            25.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: even after shallowing, the open face has to be made up by throwing the trail arm and stalling rotation.",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            31.0,
+            52.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: a shut face with a bowed or flat wrist forces a compensation in transition; he says it can be played but is not the way to do it.",
+      "sources": [
+        {
+          "yt": "wun0OTDnV8c",
+          "ksi": "ksi_01a225a2-953e-7013-b41a-0926170f8c7b",
+          "t": [
+            20.0,
+            40.0
+          ]
+        },
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            24.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bryce: at P2 an open face is compensated later by throwing the clubhead over the top; a closed face leads to dumping the head under the plane.",
+      "sources": [
+        {
+          "yt": "iZF7JxklyBQ",
+          "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+          "t": [
+            133.0,
+            160.0
+          ]
+        },
+        {
+          "yt": "iZF7JxklyBQ",
+          "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+          "t": [
+            217.0,
+            250.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Dom: weak grip (V's pointing at the lead shoulder) gives an open face; he trains the grip first rather than bowing the wrist to hide it.",
+      "sources": [
+        {
+          "yt": "dqZtl-JuDaQ",
+          "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+          "t": [
+            21.0,
+            52.0
+          ]
+        },
+        {
+          "yt": "Qd5iWcsrEFA",
+          "ksi": "ksi_01a225a1-fa09-7de2-aaff-dac6f26f8532",
+          "t": [
+            33.0,
+            45.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: strong grip gives a flat wrist and very closed face.",
+      "sources": [
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            24.0,
+            38.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bryce: trail elbow behind the shirt seam pushes the lead wrist into extension and opens the face.",
+      "sources": [
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            329.0,
+            352.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Grip trainer on a club",
+      "how": "Dom: a grip trainer that goes on the club like a normal grip to square the face; train the V's toward the trail shoulder.",
+      "fixes": "weak grip open face",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            53.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "dqZtl-JuDaQ",
+          "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+          "t": [
+            44.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tray of food",
+      "how": "Dom: at the top feel you hold a tray of food with the trail hand (waiter) so the tray does not tip, instead of cupping the lead wrist.",
+      "fixes": "cupped lead wrist",
+      "sources": [
+        {
+          "yt": "mNZJLjOV9U0",
+          "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+          "t": [
+            121.0,
+            145.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pause at P2 in a good position, then swing from there",
+      "how": "Bryce: record, pause at P2 with the wrist in the target range and the clubhead on the plane line, then finish the swing.",
+      "fixes": "face and wrist at P2",
+      "sources": [
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            196.0,
+            232.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Pro on Gears, flat lead wrist (unnamed)",
+      "what_to_see": "Athletic Motion: a flat lead wrist with a stronger face is fine; cupped is fine with a strong face.",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            285.0,
+            330.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Flat lead wrist and wide open face, toe hanging down, while shallowing well.",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            9.0,
+            31.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Bowed lead wrist, closed face pointing to the sky, hands high and lead arm above plane.",
+      "sources": [
+        {
+          "yt": "wun0OTDnV8c",
+          "ksi": "ksi_01a225a2-953e-7013-b41a-0926170f8c7b",
+          "t": [
+            0.0,
+            35.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Flat lead wrist, face dead shut, forces an early extension.",
+      "sources": [
+        {
+          "yt": "Nx5UJ4LWa_o",
+          "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+          "t": [
+            0.0,
+            31.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Matt Fitzpatrick (Dom's review)",
+      "what_to_see": "Lead wrist 'super cupped', steeper plane than the way back.",
+      "sources": [
+        {
+          "yt": "scB-4vPL9ss",
+          "ksi": "ksi_01a225a0-6ea9-7543-9b3f-38b7cce7fe77",
+          "t": [
+            20.0,
+            45.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Is a cupped lead wrist at the top a fault?",
+      "sides": [
+        {
+          "says": "Dom names the cupped wrist with an open face as part of what makes the swing steep and over the top, and wants the face to match the forearm.",
+          "sources": [
+            {
+              "yt": "HdmGDYs9_6c",
+              "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+              "t": [
+                0.0,
+                30.0
+              ]
+            },
+            {
+              "yt": "mNZJLjOV9U0",
+              "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+              "t": [
+                121.0,
+                145.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion: cupped and flat wrists are both 'in the Hall of Fame'; what matters is the face angle combined with the wrist, which needs to be stronger with a cupped wrist.",
+          "sources": [
+            {
+              "yt": "4FllwDHWGxk",
+              "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+              "t": [
+                285.0,
+                330.0
+              ]
+            },
+            {
+              "yt": "4FllwDHWGxk",
+              "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+              "t": [
+                450.0,
+                475.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Does the wrist label tell you the face?",
+      "sides": [
+        {
+          "says": "Dom pairs 'flat lead wrist' with a wide open face in one video and with a dead shut face in another, so only the face against the forearm line is a reliable check.",
+          "sources": [
+            {
+              "yt": "TzcS_3YY2rM",
+              "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+              "t": [
+                18.0,
+                31.0
+              ]
+            },
+            {
+              "yt": "Nx5UJ4LWa_o",
+              "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+              "t": [
+                9.0,
+                20.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "trail_elbow_position_at_top",
+    "across_the_line_or_laid_off_at_top",
+    "steep_downswing",
+    "grip_strength",
+    "clubface_at_takeaway"
+  ],
+  "evidence": {
+    "videos": 13,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "medium"
+  }
+}

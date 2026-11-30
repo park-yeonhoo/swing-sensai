@@ -1,0 +1,903 @@
+{
+ "_doc": "One small detector per check: id, view(s), metric, Rory's value, decision rule, catalogue slug. Rory's values are from the same pipeline run on rory_fo / rory_dtl (reference/rory_*/metrics.json, reference/rory_dtl/club/path_v2.json). Thresholds come only from what the demo report already implied: a flag threshold is the midpoint between Rory's value and the nearer of the values the demo flagged on the tuning clips. A check the demo never flagged has no flag threshold, so it can only come out Fine or Can't tell. A flagged check raises a 'What to work on' card only if cards/<slug>.json has a 'work' variant (copy + coach clips).",
+ "camera_ok_deg": 15,
+ "club_gate": {
+  "downswing_supported_share": 0.6,
+  "same_height_pairs": 3,
+  "basis": "set from the three hand-audited clips (05_dtl, 10_dtl, rory_dtl): the gated auto path stays within 0.10 torso of the hand-approved downswing-minus-backswing figure on all three (0.82 vs 0.88, 0.58 vs 0.68, -0.36 vs -0.39) with 5, 3 and 4 same-height pairs and 86%, 82%, 77% of the downswing supported; the gate is the lowest of each seen",
+  "takeaway_supported_share": 0.5,
+  "takeaway_basis": "share of the P1 to P3 stretch the path vouches for (clear detections, not inferred). Rory's seven dev versions read 0.35 to 0.77 and the three that read under 0.5 are the noisy ones (crop13 0.35 gives +0.51 where the others give +0.06); the tuning clip 05_dtl reads 0.80."
+ },
+ "quality_gate": {
+  "keypoint_conf_min": 0.55,
+  "basis": "a reading that would flag is held back when the body points it reads (checks' READS in findings.py) score under this at the check's positions. Set from the 48 dev reports (six clips, seven damaged variants each): the weakest flagged reading seen there scored 0.579 (club_outside on a caption variant, which kept its clip's verdict), originals' flagged readings score 0.607 to 0.90; no dev reading both flagged and scored lower, so the floor sits just under the weakest one and changes no dev verdict."
+ },
+ "unflagged": {
+  "same_side_min": 0.5,
+  "max_ratio": 1.5
+ },
+ "rory_extra": {
+  "stance_torso": 1.15,
+  "past_feet_stance": 0.25,
+  "hip_tilt_p7": 12.84,
+  "hip_tilt_p4": -0.97,
+  "head_up_p4": 0.113,
+  "spine_p1": 36.51,
+  "spine_p7": 34.04,
+  "club_belly": -0.41,
+  "source": "reference/rory_fo, reference/rory_dtl metrics and reference/rory_dtl/club path_v2 (hand audit)",
+  "takeaway_shaft": 0.06,
+  "takeaway_belly": 0.03
+ },
+ "detectors": [
+  {
+   "id": "hip_slide",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "P7.pelvis_sway_toward_target (torso lengths, + toward target)",
+   "rory": {
+    "fo": 0.48
+   },
+   "positions": {
+    "fo": [
+     "P1",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "high": {
+     "threshold": 0.72,
+     "basis": "1.5x Rory, the edge of 'about as much as Rory' (unflagged.max_ratio) used as the work line where no coach gives a number: Rory 0.48 (0.42-0.45 over his dev copies). The catalogue's fist-width number is at lead arm parallel, not impact"
+    },
+    "low": null,
+    "low_basis": "less slide than Rory is what the catalogue's good examples show early in the downswing"
+   },
+   "slug": "hip_slide_in_downswing",
+   "rows": {
+    "fine_rory": {
+     "n": "Your hips slide toward the target about as much as Rory's.",
+     "d": "About {you_cm} cm ({you_in} in) from address; Rory about {rory_cm} cm ({rory_in} in). Past the middle of your feet: about {past_cm} cm ({past_in} in); Rory about {rpast_cm} cm ({rpast_in} in)."
+    },
+    "fine": {
+     "n": "Your hips slide toward the target less than Rory's.",
+     "d": "About {you_cm} cm ({you_in} in) from address; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "cant": {
+     "n": "We can't tell whether your hip slide toward the target is a problem.",
+     "d": "About {you_cm} cm ({you_in} in) from address; Rory about {rory_cm} cm ({rory_in} in). We can't say whether the difference matters."
+    },
+    "work": {
+     "n": "Your hips slide toward the target much more than Rory's.",
+     "d": "About {you_cm} cm ({you_in} in) from address by impact; Rory about {rory_cm} cm ({rory_in} in). Half as much again as Rory's is where we call it."
+    }
+   },
+   "label": "hip slide toward the target"
+  },
+  {
+   "id": "feet_apart",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "ankle-to-ankle distance at P1 (torso lengths)",
+   "rory": {
+    "fo": 1.15
+   },
+   "positions": {
+    "fo": [
+     "P1"
+    ]
+   },
+   "rule": {
+    "kind": "flag_below",
+    "threshold": 0.875,
+    "basis": "midpoint of Rory 1.15 and the demo's flagged 0.60; held back (can't tell) when the front camera looks angled, which shrinks the gap (camera_gate)",
+    "camera": "front"
+   },
+   "slug": null,
+   "rows": {
+    "work": {
+     "n": "Your feet are much closer together than Rory's at address.",
+     "d": "Ankles about {you_cm} cm ({you_in} in) apart; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "fine": {
+     "n": "Your feet are about as far apart as Rory's at address.",
+     "d": "Ankles about {you_cm} cm ({you_in} in) apart; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "cant": {
+     "n": "We can't tell how far apart your feet are at address.",
+     "d": ""
+    }
+   },
+   "label": "feet width"
+  },
+  {
+   "id": "lead_arm_top",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "P4.lead_elbow_angle_deg (180 = straight)",
+   "rory": {
+    "fo": 163.86
+   },
+   "positions": {
+    "fo": [
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "flag_below",
+    "threshold": 148,
+    "basis": "midpoint of Rory 164 and the demo's flagged 132 (fires at 132, not at 164)"
+   },
+   "slug": "lead_arm_collapse_at_top",
+   "rows": {
+    "work": {
+     "n": "Your lead arm bends a lot at the top. Rory's stays almost straight.",
+     "d": "Elbow angle {you_deg}° (180° is straight); Rory {rory_deg}°."
+    },
+    "fine": {
+     "n": "Your lead arm stays fairly straight at the top, like Rory's.",
+     "d": "Elbow angle {you_deg}° (180° is straight); Rory {rory_deg}°."
+    },
+    "cant": {
+     "n": "We can't tell how much your lead arm bends at the top.",
+     "d": ""
+    }
+   },
+   "label": "lead arm at the top"
+  },
+  {
+   "id": "head_drop",
+   "group": "front",
+   "views": [
+    "dtl",
+    "fo"
+   ],
+   "metric": "P7.head_dy_up, drop below address height (torso lengths)",
+   "rory": {
+    "dtl": 0.273,
+    "fo": 0.169
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P7"
+    ],
+    "fo": [
+     "P1",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "high": {
+     "threshold": {
+      "dtl": 0.41,
+      "fo": 0.254
+     },
+     "basis": "1.5x Rory, the edge of 'about as much as Rory' (unflagged.max_ratio) used as the work line where no coach gives a number: Rory 0.273 side, 0.169 front (his dev copies read 0.26-0.28 and 0.19-0.21). Dom's 'four to six inches' dip is a backswing number, and the catalogue says not to read the head alone in the downswing, so no coach number applies at impact"
+    },
+    "low": null,
+    "low_basis": "a head that ends up higher is not a fault: Bryce wants it behind the ball, 'maybe even slightly moving up and away'"
+   },
+   "slug": "head_movement",
+   "rows": {
+    "fine_rory": {
+     "n": "Your head ends up lower at impact than at address, and so does Rory's.",
+     "d": "About {you_cm} cm ({you_in} in) lower, {view_name}; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "fine": {
+     "n": "Your head stays close to its address height at impact.",
+     "d": "{view_name}: about {you_cm} cm ({you_in} in) lower; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "cant": {
+     "n": "We can't tell whether your head drop at impact matters.",
+     "d": "{view_name}: your head is about {you_cm} cm ({you_in} in) lower at impact; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "work": {
+     "n": "Your head drops a lot more than Rory's by impact.",
+     "d": "{view_name}: about {you_cm} cm ({you_in} in) lower at impact than at address; Rory about {rory_cm} cm ({rory_in} in). Half as much again as Rory's is where we call it."
+    },
+    "fine_other": {
+     "n": "Your head ends up a little higher at impact than at address.",
+     "d": "{view_name}: about {you_cm} cm ({you_in} in) higher; Rory's drops about {rory_cm} cm ({rory_in} in). Coaches accept the head moving slightly up and away into impact."
+    }
+   },
+   "label": "head drop"
+  },
+  {
+   "id": "head_drift_top",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "P4.head_sway_toward_target (torso lengths, + toward target)",
+   "rory": {
+    "fo": 0.056
+   },
+   "positions": {
+    "fo": [
+     "P1",
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "flag_below",
+    "threshold": -0.05,
+    "basis": "midpoint of Rory +0.056 and the demo's flagged -0.16"
+   },
+   "slug": null,
+   "rows": {
+    "work": {
+     "n": "At the top your head drifts away from the target. Rory's moves slightly toward it.",
+     "d": "You: about {you_cm} cm ({you_in} in) away from the target and {up_phrase}. Rory: about {rory_cm} cm ({rory_in} in) toward the target and {rup_phrase}."
+    },
+    "fine": {
+     "n": "At the top your head stays about where it started or moves toward the target, like Rory's.",
+     "d": "You: {sway_phrase} and {up_phrase}. Rory: about {rory_cm} cm ({rory_in} in) toward the target and {rup_phrase}."
+    },
+    "cant": {
+     "n": "We can't tell where your head goes at the top.",
+     "d": ""
+    }
+   },
+   "label": "head drift at the top"
+  },
+  {
+   "id": "hips_backswing",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "P4.pelvis_sway_toward_target (torso lengths)",
+   "rory": {
+    "fo": 0.084
+   },
+   "positions": {
+    "fo": [
+     "P1",
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "low": {
+     "threshold": -0.076,
+     "basis": "Athletic Motion's tour winner shifts 'one to one and a half inch' away early and is back to 'zero zero' at the top (backswing_sway catalogue): more than 1.5 in (0.076 torso) still away at the top is the sway"
+    },
+    "high": {
+     "threshold": 0.126,
+     "unsteady": "Your hips move toward the target in the backswing more than Rory's. No coach gives a distance for that, and Rory's own reading moves between 2 and 11 cm across copies of one clip, so we can't call it.",
+     "basis": "1.5x Rory 0.084; his dev copies read 0.04-0.21, wider than the margin"
+    }
+   },
+   "slug": null,
+   "rows": {
+    "fine": {
+     "n": "Your hips stay put during the backswing.",
+     "d": "At the top they are within about {abs_cm} cm of where they started; Rory's move about {rory_cm} cm ({rory_in} in) toward the target."
+    },
+    "fine_rory": {
+     "n": "Your hips move toward the target a little in the backswing, like Rory's.",
+     "d": "At the top they have moved about {you_cm} cm ({you_in} in); Rory's move about {rory_cm} cm ({rory_in} in)."
+    },
+    "cant": {
+     "n": "We can't tell whether your hips move too much in the backswing.",
+     "d": "At the top they have moved about {you_cm} cm ({you_in} in) {dir_phrase}; Rory's move about {rory_cm} cm ({rory_in} in) toward the target."
+    },
+    "work": {
+     "n": "Your hips sway away from the target in the backswing.",
+     "d": "At the top they are about {you_cm} cm ({you_in} in) away from the target, where a tour player is back to where he started (a coach's example shifts 1 to 1.5 in early). Rory's move about {rory_cm} cm ({rory_in} in) toward the target."
+    }
+   },
+   "label": "hips in the backswing"
+  },
+  {
+   "id": "hip_line_impact",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "P7.hip_tilt_deg (lead side up)",
+   "rory": {
+    "fo": 12.84
+   },
+   "positions": {
+    "fo": [
+     "P4",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "info"
+   },
+   "slug": null,
+   "rows": {
+    "cant": {
+     "n": "We can't tell whether your hip line at impact matters.",
+     "d": "Hip line at impact: {you_tilt}° lead side up (Rory {rory_tilt}°). At the top your lead hip is {top_phrase} (Rory {rtop_phrase}). We can't say whether this matters."
+    }
+   },
+   "label": "hip line at impact"
+  },
+  {
+   "id": "hands_behind_hips",
+   "group": "front",
+   "views": [
+    "fo"
+   ],
+   "metric": "P7 hands minus pelvis, + toward target (torso lengths)",
+   "rory": {
+    "fo": -0.1624
+   },
+   "positions": {
+    "fo": [
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "low": {
+     "threshold": -0.244,
+     "unsteady": "Your hands are further behind your hips than Rory's, but Rory's own reading moves from 8 to 26 cm behind across copies of one clip, so this measure can't call it.",
+     "basis": "1.5x Rory -0.162; his dev copies read -0.49 to -0.53, far outside the margin"
+    },
+    "high": null,
+    "high_basis": "hands ahead of the hips at impact is shaft lean, not a fault"
+   },
+   "slug": null,
+   "rows": {
+    "fine_rory": {
+     "n": "Your hands are a little behind your hips at impact, like Rory's.",
+     "d": "About {you_cm} cm ({you_in} in) behind; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "fine": {
+     "n": "Your hands are close to your hips at impact.",
+     "d": "About {you_cm} cm ({you_in} in) behind; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "cant": {
+     "n": "We can't tell whether your hands are in a good place at impact.",
+     "d": "Your hands are {you_phrase} your hips at impact; Rory's are about {rory_cm} cm ({rory_in} in) behind."
+    }
+   },
+   "label": "hands at impact"
+  },
+  {
+   "id": "hips_toward_ball",
+   "group": "side",
+   "views": [
+    "dtl"
+   ],
+   "metric": "P7.trail_hip_dx_toward_ball (torso lengths)",
+   "rory": {
+    "dtl": 0.09
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "camera": true,
+    "high": {
+     "threshold": 0.203,
+     "basis": "AthleticMotion: an amateur 'comes off that tush line four inches' in the downswing (early_extension catalogue). Four inches = 0.203 of the 50 cm torso; Rory 0.09 (0.06-0.17 over his dev copies)"
+    },
+    "low": null,
+    "low_basis": "hips moving away from the ball keep depth, which the catalogue calls good"
+   },
+   "slug": null,
+   "rows": {
+    "cant": {
+     "n": "We can't tell if your hips move toward the ball in the downswing.",
+     "d": "The side-view picture says about {you_cm} cm ({you_in} in) toward the ball (Rory about {rory_cm} cm, {rory_in} in). {camera_reason}"
+    },
+    "fine": {
+     "n": "Your hips move toward the ball about as little as Rory's in the downswing.",
+     "d": "About {you_cm} cm ({you_in} in) toward the ball; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "fine_rory": {
+     "n": "Your hips move toward the ball about as much as Rory's in the downswing.",
+     "d": "About {you_cm} cm ({you_in} in) toward the ball; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "work": {
+     "n": "Your hips move toward the ball in the downswing.",
+     "d": "About {you_cm} cm ({you_in} in) toward the ball by impact; a coach's example of too much is four inches (10 cm). Rory about {rory_cm} cm ({rory_in} in). {camera_reason}"
+    },
+    "fine_other": {
+     "n": "Your hips move back away from the ball in the downswing.",
+     "d": "About {you_cm} cm ({you_in} in) away from the ball by impact; Rory's move about {rory_cm} cm ({rory_in} in) toward it."
+    }
+   },
+   "label": "hips toward the ball"
+  },
+  {
+   "id": "posture",
+   "group": "side",
+   "views": [
+    "dtl"
+   ],
+   "metric": "spine angle P7 minus P1 (degrees; negative = more upright)",
+   "rory": {
+    "dtl": -2.47
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "camera": true,
+    "low": {
+     "threshold": -3.7,
+     "basis": "1.5x Rory, the edge of 'about as much as Rory' (unflagged.max_ratio) used as the work line where no coach gives a number: Rory -2.47 (-1.1 to -2.9 over his dev copies). The catalogue's posture checks give inches of depth, not a spine angle"
+    },
+    "high": null,
+    "high_basis": "more bend at impact than at address is not standing up"
+   },
+   "slug": null,
+   "rows": {
+    "cant": {
+     "n": "We can't tell if you keep your posture through impact.",
+     "d": "Spine angle {a1}° → {a7}° (Rory {r1}° → {r7}°, from a truer side angle). {camera_reason}"
+    },
+    "fine": {
+     "n": "You keep your posture through impact about as well as Rory.",
+     "d": "Spine angle {a1}° → {a7}° (Rory {r1}° → {r7}°)."
+    },
+    "fine_rory": {
+     "n": "You keep your posture through impact about as well as Rory.",
+     "d": "Spine angle {a1}° → {a7}° (Rory {r1}° → {r7}°)."
+    },
+    "work": {
+     "n": "You stand up out of your posture by impact.",
+     "d": "Spine angle {a1}° → {a7}°, about {lost}° more upright at impact (Rory {r1}° → {r7}°). Half as much again as Rory's change is where we call it. {camera_reason}"
+    }
+   },
+   "label": "posture through impact"
+  },
+  {
+   "id": "head_toward_ball",
+   "group": "side",
+   "views": [
+    "dtl"
+   ],
+   "metric": "P7.head_dx_toward_ball (torso lengths)",
+   "rory": {
+    "dtl": -0.088
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "limits",
+    "camera": true,
+    "high": {
+     "threshold": 0.203,
+     "basis": "Dom: the head dips 'four to six inches' toward the ball in the early-extension pattern (early_extension catalogue); four inches = 0.203 torso. Rory moves 0.088 away"
+    },
+    "low": null,
+    "low_basis": "moving away from the ball is what Rory does; no coach calls it a fault"
+   },
+   "slug": null,
+   "rows": {
+    "cant": {
+     "n": "We can't tell if your head moves toward the ball.",
+     "d": "The side-view picture says about {you_cm} cm ({you_in} in) {dir_phrase}; Rory about {rory_cm} cm ({rory_in} in) away from the ball. {camera_reason}"
+    },
+    "fine": {
+     "n": "Your head stays about where it started, front to back.",
+     "d": "{you_cm} cm ({you_in} in) {dir_phrase}; Rory about {rory_cm} cm ({rory_in} in) away from the ball."
+    },
+    "fine_rory": {
+     "n": "Your head moves away from the ball a little, like Rory's.",
+     "d": "About {you_cm} cm ({you_in} in) {dir_phrase}; Rory about {rory_cm} cm ({rory_in} in)."
+    },
+    "work": {
+     "n": "Your head moves toward the ball by impact.",
+     "d": "About {you_cm} cm ({you_in} in) toward the ball; a coach's example of too much is four inches (10 cm). Rory about {rory_cm} cm ({rory_in} in) away. {camera_reason}"
+    },
+    "fine_other": {
+     "n": "Your head moves a little toward the ball, well short of a fault.",
+     "d": "About {you_cm} cm ({you_in} in) toward the ball; a coach's example of too much is four inches (10 cm). Rory about {rory_cm} cm ({rory_in} in) away."
+    }
+   },
+   "label": "head toward the ball"
+  },
+  {
+   "id": "poor_setup_posture",
+   "group": "side",
+   "label": "setup posture",
+   "views": [
+    "dtl"
+   ],
+   "metric": "P1 body shape from the side: bend at the waist (shoulder-hip-knee angle, degrees), knee bend (degrees), hands out past the shoulders (torso lengths)",
+   "rory": {
+    "dtl": 129.3
+   },
+   "positions": {
+    "dtl": [
+     "P1"
+    ]
+   },
+   "rule": {
+    "kind": "flag_parts",
+    "camera": true,
+    "parts": [
+     {
+      "key": "too_upright",
+      "reading": "bend_deg",
+      "op": "above",
+      "threshold": 140,
+      "rory": 129.3,
+      "phrase": "you stand tall, with little bend at the waist",
+      "basis": "Dom: bending over at the waist 'about one hundred and thirty five to one hundred and forty degrees'. Only the upper number can flag: Rory reads 125.9 to 129.4 over his dev versions, below Dom's range, and no coach faults too much bend"
+     },
+     {
+      "key": "knees_straight",
+      "reading": "knee_flex_deg",
+      "op": "below",
+      "threshold": 12,
+      "rory": 25.2,
+      "phrase": "your knees are nearly straight",
+      "basis": "no coach gives a number (Athletic Motion: crack the knees, shins angled forward). Half of Rory's 25 degrees (24.7 to 26.7 over his dev versions), the same half-of-Rory line the unflagged rule uses"
+     },
+     {
+      "key": "hands_out",
+      "reading": "hands_out",
+      "op": "above",
+      "threshold": 0.14,
+      "rory": 0.068,
+      "phrase": "your hands hang far out in front of you",
+      "basis": "no coach gives a number (hands under or just outside the shoulders; about a hand's width at the grip). Twice Rory's +0.068 (0.064 to 0.078 over his dev versions), about 7 cm. Irons only: with a driver (club_type) the part is not judged"
+     }
+    ]
+   },
+   "slug": "poor_setup_posture",
+   "rows": {
+    "work": {
+     "n": "At address, {faults}.",
+     "d": "Bend at the waist {bend}° (Dom: about 135 to 140°; Rory {rbend}°). Knee bend {knee}° (Rory {rknee}°). Hands {hands_phrase} (Rory {rhands_phrase}).{club_note}"
+    },
+    "fine": {
+     "n": "Nothing stands out in your setup posture at address.",
+     "d": "Bend at the waist {bend}° (Dom: about 135 to 140°; Rory {rbend}°). Knee bend {knee}° (Rory {rknee}°). Hands {hands_phrase} (Rory {rhands_phrase}).{club_note}"
+    },
+    "cant": {
+     "n": "We can't tell whether your setup posture is a problem.",
+     "d": "The picture says: bend at the waist {bend}° (Dom: about 135 to 140°; Rory {rbend}°), knee bend {knee}° (Rory {rknee}°), hands {hands_phrase} (Rory {rhands_phrase}).{club_note} {camera_reason}"
+    }
+   }
+  },
+  {
+   "id": "early_extension",
+   "group": "side",
+   "label": "early extension",
+   "views": [
+    "dtl"
+   ],
+   "metric": "P7 rear_vs_line: back of the body at hip height against the butt line set at address (torso lengths, + toward the ball)",
+   "rory": {
+    "dtl": 0.0
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P7"
+    ]
+   },
+   "rule": {
+    "kind": "flag_above",
+    "threshold": 0.203,
+    "camera": true,
+    "basis": "AthleticMotion: an amateur 'comes off that tush line four inches' in the downswing. Four inches is 10.2 cm, 0.203 of the 50 cm torso the page assumes. Rory reads 0.00 (-0.004 to +0.018 over his dev versions)"
+   },
+   "slug": "early_extension",
+   "rows": {
+    "work": {
+     "n": "Your hips move toward the ball by impact.",
+     "d": "At impact the back of your hips is about {you_cm} cm ({you_in} in) closer to the ball than at address. A coach's example of too much is four inches ({coach_cm} cm). Rory about {rory_cm} cm."
+    },
+    "fine": {
+     "n": "Your hips stay close to their address line through impact.",
+     "d": "At impact the back of your hips is about {you_cm} cm ({you_in} in) {dir_word} from where it was at address. A coach's example of too much is four inches ({coach_cm} cm); Rory about {rory_cm} cm."
+    },
+    "cant": {
+     "n": "We can't tell whether your hips move toward the ball.",
+     "d": "The picture says the back of your hips is about {you_cm} cm ({you_in} in) {dir_word} at impact (a coach's example of too much is four inches, {coach_cm} cm). {camera_reason}"
+    }
+   }
+  },
+  {
+   "id": "club_outside",
+   "group": "club",
+   "views": [
+    "dtl"
+   ],
+   "metric": "downswing minus backswing, same height, from the shaft-plane line (torso lengths, + outside)",
+   "rory": {
+    "dtl": -0.39
+   },
+   "rory_belly": -0.41,
+   "positions": {
+    "dtl": [
+     "P1",
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "flag_above",
+    "threshold": 0.145,
+    "basis": "midpoint of Rory -0.39 and the demo's weaker flagged side clip +0.68"
+   },
+   "slug": "steep_downswing",
+   "rows": {
+    "work": {
+     "n": "Your club comes down outside the path it went up on. Rory's comes down inside.",
+     "d": "At the same height, your downswing is about {you_cm} cm ({you_in} in) outside your backswing. Rory's is about {rory_cm} cm ({rory_in} in) inside."
+    },
+    "fine": {
+     "n": "Your club comes down about on the path it went up on.",
+     "d": "At the same height, your downswing is about {you_cm} cm ({you_in} in) {side_word} your backswing. Rory's is about {rory_cm} cm ({rory_in} in) inside."
+    },
+    "cant": {
+     "n": "We can't tell where your club comes down compared with where it went up.",
+     "d": "{gate_reason}"
+    },
+    "close": {
+     "n": "Your club comes down close to the path it went up on, too close to call either way.",
+     "d": "{gate_reason}"
+    }
+   },
+   "label": "club path in the downswing"
+  },
+  {
+   "id": "takeaway_club_inside",
+   "group": "club",
+   "label": "takeaway club position",
+   "views": [
+    "dtl"
+   ],
+   "metric": "clubhead from the two address plane lines, median from P1 to P3 over clearly seen stretches, the less-inside of the shaft-plane and belly-button lines (torso lengths, + outside)",
+   "rory": {
+    "dtl": 0.06
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P3"
+    ]
+   },
+   "rule": {
+    "kind": "flag_below",
+    "threshold": -0.24,
+    "camera": true,
+    "basis": "Rory +0.06 (+0.04 to +0.08 over his dev versions) minus 0.30 torso, about 15 cm: twice the largest p90 leave-one-out error of any traced path in the set (0.15 torso, the tuning clip 10_dtl's backswing). No coach gives a distance: Bryce's 125 degrees needs an overhead view or a sensor, and Dom and Bryce describe the good takeaway only as on or near the line"
+   },
+   "slug": "takeaway_club_inside",
+   "rows": {
+    "work": {
+     "n": "Your club goes back inside the line it should follow.",
+     "d": "From setup to halfway back your clubhead runs about {you_cm} cm ({you_in} in) inside both lines set at address. Rory's stays on them: about {rory_cm} cm ({rory_in} in) {rory_side}."
+    },
+    "fine": {
+     "n": "Your club goes back close to the lines set at address.",
+     "d": "From setup to halfway back your clubhead is about {you_cm} cm ({you_in} in) {side_word} the less-inside of the two lines. Rory is about {rory_cm} cm ({rory_in} in) {rory_side}."
+    },
+    "cant": {
+     "n": "We can't tell whether your club goes back inside the line.",
+     "d": "The picture says your clubhead runs about {you_cm} cm ({you_in} in) {side_word} the address lines from setup to halfway back (Rory about {rory_cm} cm, {rory_in} in, {rory_side}). {camera_reason}"
+    }
+   }
+  },
+  {
+   "id": "too_shallow_or_stuck",
+   "group": "club",
+   "label": "club coming down too shallow",
+   "views": [
+    "dtl"
+   ],
+   "metric": "downswing minus backswing, same height, from the shaft-plane line (torso lengths, - inside); the club_outside measure read for the other side",
+   "rory": {
+    "dtl": -0.39
+   },
+   "rory_belly": -0.41,
+   "positions": {
+    "dtl": [
+     "P1",
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "flag_below",
+    "threshold": -0.78,
+    "basis": "twice Rory's -0.39 (his dev versions run -0.35 to -0.39). Coaches give no distance: Bryce accepts on plane or slightly under plane, AthleticMotion's only comparison is a hand path twice as close to the ball line as the pro's, and Rory, a good model, already comes down 20 cm inside his backswing. The two side tuning clips read +0.82 and +0.58 and are not used"
+   },
+   "slug": "too_shallow_or_stuck",
+   "rows": {
+    "work": {
+     "n": "Your club comes down far inside the path it went up on. Rory's comes down inside too, but less.",
+     "d": "At the same height, your downswing is about {you_cm} cm ({you_in} in) inside your backswing. Rory's is about {rory_cm} cm ({rory_in} in) inside."
+    },
+    "fine": {
+     "n": "Your club does not come down too far inside its backswing.",
+     "d": "At the same height, your downswing is about {you_cm} cm ({you_in} in) {side_word} your backswing. Rory's is about {rory_cm} cm ({rory_in} in) inside."
+    },
+    "cant": {
+     "n": "We can't tell whether your club comes down too far inside.",
+     "d": "{gate_reason}"
+    },
+    "close": {
+     "n": "Your club comes down close to our line for too far inside, too close to call either way.",
+     "d": "{gate_reason}"
+    }
+   }
+  },
+  {
+   "id": "plane",
+   "group": "club",
+   "views": [
+    "dtl"
+   ],
+   "metric": "plane-line distance (needs a true down-the-line camera)",
+   "rory": {
+    "dtl": 0.56
+   },
+   "positions": {
+    "dtl": [
+     "P1",
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "info"
+   },
+   "slug": null,
+   "rows": {
+    "cant": {
+     "n": "We can't tell if your club is on the ideal swing plane.",
+     "d": "We don't judge distance from the ideal plane lines: that needs a camera straight behind you. {camera_reason} We compare your downswing with your own backswing instead."
+    }
+   },
+   "label": "swing plane"
+  },
+  {
+   "id": "face_p2",
+   "group": "face",
+   "views": [
+    "dtl"
+   ],
+   "metric": "club face vs spine angle at P2 (degrees open)",
+   "rory": {
+    "dtl": 57.3
+   },
+   "positions": {
+    "dtl": [
+     "P2"
+    ]
+   },
+   "rule": {
+    "kind": "unflagged",
+    "same_side_min": 0.4,
+    "basis": "the demo reads a second clip at 25 degrees (0.44 of Rory's 57) as open like Rory, so 0.4 rather than the default 0.5"
+   },
+   "slug": "clubface_at_takeaway",
+   "rows": {
+    "fine_rory": {
+     "n": "The club face at the start of the backswing reads open, and so does Rory's.",
+     "d": "You about {you_deg}° from square; Rory about {rory_deg}°. A rough reading: the clubhead is small and turned away from the camera there."
+    },
+    "fine": {
+     "n": "The club face at the start of the backswing reads less open than Rory's.",
+     "d": "You about {you_deg}° from square; Rory about {rory_deg}°. A rough reading."
+    },
+    "cant": {
+     "n": "We can't tell where the club face points at the start of the backswing.",
+     "d": "{face_reason}"
+    }
+   },
+   "label": "club face at takeaway"
+  },
+  {
+   "id": "face_p4",
+   "group": "face",
+   "views": [
+    "dtl"
+   ],
+   "metric": "club face at P4",
+   "rory": {
+    "dtl": null
+   },
+   "positions": {
+    "dtl": [
+     "P4"
+    ]
+   },
+   "rule": {
+    "kind": "info"
+   },
+   "slug": null,
+   "rows": {
+    "cant": {
+     "n": "Where the club face points at the top.",
+     "d": "Your clubhead is only a few pixels wide at the top. Film closer, or at a higher frame rate if your phone allows."
+    }
+   },
+   "label": "club face at the top"
+  }
+ ],
+ "camera_gate": {
+  "rory_front_width_over_leg": {
+   "shoulder": 0.426,
+   "hip": 0.262
+  },
+  "front_min_share": 0.8,
+  "side_max_deg": 60,
+  "basis": "Shoulder and hip width over leg length at address, from Rory's front clip (camera.width_ratios on rory_fo). A width seen at yaw psi from square shrinks to cos(psi), so a front clip reading under 0.8 of Rory's is more than about 37 degrees off square, and a side clip reading above sin(60)=0.87 of it is more than 60 degrees off down-the-line. Proportions differ between people (the front tuning clips read 1.2x Rory's), so this only rules out clearly angled views. The side camera's actual angle comes from camera.side_yaw (side clip alone) or the two clips' widths, and camera_band decides what it does to each check.",
+  "nlf_to_2d_width": {
+   "shoulder": 1.096,
+   "hip": 1.659,
+   "ankle": 1.143
+  },
+  "nlf_basis": "2D width over leg length (RTMPose) divided by the same ratio from NLF's 3D joints, mean of the two front tuning clips (13_fo, 16_fo: shoulder 1.096, hip 1.659, ankle 1.143; NLF's hip joints sit inside the pelvis, hence the large hip factor). camera.side_yaw uses it to turn the side clip's own 3D proportions into the face-on widths a front clip would show. Against the two-view estimate at the same address frames: 05_dtl 33.4 vs 31.9, 10_dtl 28.9 vs 24.6, rory_dtl 10.2 vs 10.9 (Rory is a different golfer filmed elsewhere: the out-of-sample one). Both estimates move with the frames called address: with Rory's earlier P1 (frame 15, during his forward press) his widths read 2-3x larger and both methods said 17-18 degrees."
+ },
+ "upload": {
+  "edge_margin": 0.02,
+  "edge_checks": {
+   "top": [
+    "head_drop",
+    "head_drift_top",
+    "head_toward_ball"
+   ],
+   "bottom": [
+    "feet_apart",
+    "posture",
+    "poor_setup_posture"
+   ],
+   "side": [
+    "lead_arm_top",
+    "hands_behind_hips",
+    "club_outside",
+    "takeaway_club_inside",
+    "too_shallow_or_stuck",
+    "face_p2"
+   ]
+  },
+  "club_groups": [
+   "club",
+   "face"
+  ],
+  "basis": "A point within edge_margin of the frame edge (as a share of the frame) at any position from P1 to P7 counts as cut off. Head, ankle and shoulder/hip/knee points only: the hands and club leave the frame in good clips."
+ },
+ "camera_band": {
+  "yaw_error_deg": 5,
+  "leak": {
+   "hips_toward_ball": 0.5,
+   "early_extension": 0.5,
+   "head_toward_ball": 0.105,
+   "posture": 17.6,
+   "takeaway_club_inside": 3.3,
+   "poor_setup_posture": 0.0
+  },
+  "basis": "Replaces a fixed 15 degree gate (which refused the tuning clips' own 25-32 degree angles). A side-view distance toward the ball seen psi off the target line shrinks to cos(psi), and the same point's movement along the target line leaks in at sin(psi); findings.camera_band corrects the first and spreads the reading by the second, and a check answers only when the whole spread gives one verdict. yaw_error_deg: the largest gap between the side-only angle and the two-view one (4.3 on 10_dtl). leak: the largest movement along the target line seen on the three front clips (13_fo, 16_fo, rory_fo), in each check's units, between P1 and the check's position: trail hip and pelvis at P7 0.36-0.50 torso; head at P7 0.01-0.105; spine side tilt P1 to P7 9-18 degrees; hands at P3 0.98-1.30, plus a club length (about 2 torso, 1 m on the page's 50 cm torso) because the clubhead runs that much further back along the line than the hands when the shaft is parallel at P2, so 3.3 for the takeaway. Setup posture is all in the upright plane toward the ball at address, so nothing leaks (cos correction only)."
+ },
+ "camera_ok_deg_note": "camera_ok_deg now only words the club checks' text (whether the club path is compared against your own backswing); it gates nothing.",
+ "_doc_limits": "limits rule: rule.high / rule.low give the work line on each side (a coach number from the catalogue entry where one exists, else 1.5x Rory, the edge of 'about as much as Rory'); null means that direction is not a fault; 'unsteady' means Rory's own dev copies fall outside that margin, so that side says can't tell with the reason.",
+ "club_type": {
+  "long_below_deg": 52,
+  "iron_above_deg": 54,
+  "basis": "Shaft angle to the ground at address after the camera-angle correction. Geometry: with the hands at the same height, a 37 in iron at about 60 degrees and a 45 in driver lie 15 degrees apart (asin(0.81/1.14) = 45). Measured: irons 55.4 (tuning clip 10_dtl), 56.5 (Rory), 56.7 (a second golfer), 60.3 (tuning clip 05_dtl); driver 45.5 (a third golfer). The line sits between the flattest iron and the driver; 52 to 54 is called unclear. Shaft length against torso or legs does not separate them (irons 1.02-1.33 leg lengths, driver 1.39)."
+ }
+}

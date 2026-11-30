@@ -1,0 +1,469 @@
+{
+ "slug": "takeaway_club_outside",
+ "name": "Takeaway: hands lifted out and away (club picked up)",
+ "aliases": [
+  "picking the club up",
+  "hands lifting in the takeaway",
+  "hands out and away",
+  "laid off at the top",
+  "hands outside at P2",
+  "shaft too vertical in the backswing"
+ ],
+ "what_it_is": "The hands go up and away from the body (or shove away) in the takeaway instead of being turned back by the pivot. Coaches blame the hands more than the clubhead: Dom treats it as the pair of the inside fault, and wants the clubhead 'outside the hands' as a good thing. This slug is the hands side.",
+ "shows_in": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2",
+    "P3",
+    "P4"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2"
+   ],
+   "line_or_measure": "Hands under the shoulders at P2, in a straight line with the lead arm parallel to the target line; Bryce watches this with a selfie camera behind the golfer facing the target.",
+   "in_our_points": "DTL: wrist midpoint x against shoulder midpoint x at P2, in torso lengths, in the DTL view. Hands left of the shoulder line (away from the ball side) vs right of it.",
+   "good": "Bryce: 'hands directly under my shoulder', not behind you or shoved out in front between address and P2.",
+   "fault": "Bryce: hands outside (two of his five P2 buckets) are not advantageous.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      24,
+      60
+     ]
+    },
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      145,
+      205
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1",
+    "P2"
+   ],
+   "line_or_measure": "Hand height at the end of the takeaway: clubhead brought to hand height by a little vertical hinge, not by lifting the hands; an alignment stick down the lead thigh checks it.",
+   "in_our_points": "hand_height_vs_address at P2 (metrics.py, DTL) from the wrist midpoint, in torso lengths. Dom gives no number; use the golfer's own good swing as the baseline.",
+   "good": "Dom: hands stay low and 'covering the outer parts of my lead thigh' with the club head at hand height.",
+   "fault": "Dom: 'your hands are going to lift up' and 'out and away', which also leaves the golfer short of leverage and late-hinging at the top.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      0,
+      45
+     ]
+    },
+    {
+     "yt": "OduF7TzHk_M",
+     "ksi": "ksi_01a225a1-e8b5-7ed2-aafc-93db17454938",
+     "t": [
+      0,
+      30
+     ]
+    },
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      70,
+      121
+     ]
+    },
+    {
+     "yt": "ZWo8QarFUL8",
+     "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+     "t": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P4"
+   ],
+   "line_or_measure": "Shaft against the line at the top: laid off with the shaft on the left of the line, or pointing too far right with the trail arm up and out.",
+   "in_our_points": "Shaft direction from club.py at P4 against the target line, which needs a camera-angle estimate; partly measurable.",
+   "good": "Dom: lead arm matching the shoulder plane, hands over the heels, shaft on the plane.",
+   "fault": "Dom: hands out and away and lifting 'cause you to get into a laid off position at the top' with the shaft on the left of the line; or the shaft 'pointing too far to right field' when the trail arm is up and out.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "ZWo8QarFUL8",
+     "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+     "t": [
+      0,
+      30
+     ]
+    },
+    {
+     "yt": "affa8gQSfW0",
+     "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+     "t": [
+      20,
+      35
+     ]
+    },
+    {
+     "yt": "affa8gQSfW0",
+     "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+     "t": [
+      117,
+      150
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Dom: lifted hands lack leverage in the shaft, force a late hinge at the top while the body waits, then a steeper downswing on top of the plane and a flip.",
+   "sources": [
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      0,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dom: even when the hands drop back down, the shaft still steepens and points inside the ball, so the golfer drops the club under the plane late and throws the trail hand.",
+   "sources": [
+    {
+     "yt": "ZWo8QarFUL8",
+     "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+     "t": [
+      0,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bryce: hands outside at P2 put the golfer into compensations later to get back on plane.",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      181,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bryce: a trail elbow behind the shirt seam at P3 pushes the lead wrist into extension, opens the face, and leaves the shaft too vertical in the backswing and steep in the downswing.",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      329,
+      352
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Starting the backswing with the hands and arms rather than the pivot.",
+   "sources": [
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      45,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Getting the clubhead to hand height by lifting the hands because the wrist hinge is missing.",
+   "sources": [
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      0,
+      12
+     ]
+    },
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      70,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Lead-wrist bow in the takeaway after being told to cup less, with the hand shoved away from the body.",
+   "sources": [
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      34,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Wrong setup (rounded, tall, close), which sends the hands up when the hips open at once.",
+   "sources": [
+    {
+     "yt": "-881MfPwiHI",
+     "ksi": "ksi_01a225a2-5a47-7320-b3cb-2177f0269ec0",
+     "t": [
+      0,
+      30
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Alignment stick down the lead thigh",
+   "how": "Run a stick along the seven-iron shaft down the lead thigh as the club goes back; the hands stay low and the clubhead hinges to hand height.",
+   "fixes": "lifting hands",
+   "sources": [
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      91,
+      121
+     ]
+    },
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      57,
+      90
+     ]
+    },
+    {
+     "yt": "affa8gQSfW0",
+     "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+     "t": [
+      66,
+      108
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stick behind the hands",
+   "how": "Stick two feet behind the hands at hand height; cheating means the hands go out and away and smash it.",
+   "fixes": "hands out and away",
+   "sources": [
+    {
+     "yt": "ZWo8QarFUL8",
+     "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+     "t": [
+      38,
+      76
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      105,
+      148
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Towel or glove under the trail armpit",
+   "how": "A towel under the trail armpit, high up; it falls out if the trail arm goes up and out. Dom warns this drill is easy to overdo.",
+   "fixes": "trail arm up and out",
+   "sources": [
+    {
+     "yt": "affa8gQSfW0",
+     "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+     "t": [
+      109,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Scott Hamilton junior-club flip",
+   "how": "Lead hand only on a light club, flip it up over the hands, not under.",
+   "fixes": "bowed wrist, club too far behind, rolling open",
+   "sources": [
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      149,
+      206
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Rory McIlroy (Dom's breakdown)",
+   "what_to_see": "Hands working right through the bicep with the club just barely outside the hands.",
+   "sources": [
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      38,
+      58
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "amateur (Dom's student, before)",
+   "what_to_see": "Hands super high at address and working out; clubhead behind the hands halfway back; wide open face at the top.",
+   "sources": [
+    {
+     "yt": "HdmGDYs9_6c",
+     "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+     "t": [
+      0,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Trail arm bends and hands lift; hands go through the middle of the chest and are over the toes at the top.",
+   "sources": [
+    {
+     "yt": "affa8gQSfW0",
+     "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+     "t": [
+      0,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Hands and arms lift to bring the clubhead to hand height; late hinge, trail arm trapped, a flip.",
+   "sources": [
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      0,
+      45
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "Is the problem the hands or the clubhead",
+   "sides": [
+    {
+     "says": "Dom: hands out and away or lifting is the fault; keep the clubhead up and outside the hands.",
+     "sources": [
+      {
+       "yt": "hdviAL-3E9A",
+       "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+       "t": [
+        45,
+        70
+       ]
+      },
+      {
+       "yt": "ZWo8QarFUL8",
+       "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+       "t": [
+        0,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Bryce: either can be off; hands outside is bad with the clubhead inside or outside, and only hands slightly inside with the head slightly outside is half acceptable.",
+     "sources": [
+      {
+       "yt": "rkMz2ts0Hks",
+       "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+       "t": [
+        145,
+        205
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: describes it through the lead wrist (bowing early and shoving the hands away) and says the takeaway patterns chain into later problems such as lowering the arm.",
+     "sources": [
+      {
+       "yt": "ViTMbWPLXwI",
+       "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+       "t": [
+        34,
+        146
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "takeaway_club_inside",
+  "loss_of_width_in_takeaway",
+  "clubface_at_takeaway",
+  "poor_setup_posture",
+  "steep_downswing"
+ ],
+ "evidence": {
+  "videos": 11,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "medium"
+ }
+}

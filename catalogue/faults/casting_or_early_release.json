@@ -1,0 +1,621 @@
+{
+  "slug": "casting_or_early_release",
+  "name": "Casting or early release (flip, scoop, dumping the angles)",
+  "aliases": [
+    "casting",
+    "flipping",
+    "scooping",
+    "early release",
+    "dumping the lag",
+    "losing lag",
+    "throwing the trail arm and trail hand",
+    "chicken wing"
+  ],
+  "what_it_is": "The wrist angle is let out too early or from the wrong place: the hands are still behind the trail thigh when the club is already releasing, or the trail arm and hand are thrown at the ball while rotation stalls. The coaches do not share one definition. Dom treats it as the trail arm and hand throwing through with stalled rotation. AthleticMotion says uncocking is normal, and the fault is where the hands and body are when it happens.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P6",
+        "P7",
+        "P8"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P6"
+      ],
+      "line_or_measure": "AthleticMotion's 'useful lag' check: at the downswing frame where the shaft is parallel to the ground (about 0.04 s before impact), where the hands are relative to the trail thigh. The pro's hands are in front of the trail thigh; the amateur's are well behind it and he is already dumping the angles.",
+      "in_our_points": "Face-on, the downswing frame where the shaft is horizontal (needs src/club.py for the shaft): hand x (mid of wrists) minus right_hip / right_knee x, in torso lengths, positive toward the target. Without the club, use the frame where the lead arm is at hip height.",
+      "good": "hands in front of the trail thigh at shaft parallel: the classic lag look",
+      "fault": "arm so far behind the trail leg at delivery; he's already dumping all those lag angles",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            177.0,
+            215.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            640.0,
+            700.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            752.0,
+            860.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "AthleticMotion cautions that the lead-arm-to-shaft angle seen face-on is deceptive: both pro and amateur increase it into impact and nobody holds it. What matters is where the arm and hands are. The pro's lead arm moves only about 18 degrees across the chest from address to the top (the amateur 43) and ends ahead of its address position at shaft parallel.",
+      "in_our_points": "Face-on: angle between lead arm (left_shoulder to left_wrist) and shaft (hands to clubhead, src/club.py) at P4, P5, P6. Lead arm across the chest: angle of left_shoulder to left_wrist from its address direction at P4 and at shaft parallel. Coach's numbers are from 3D (GEARS) and will not match a 2D projection.",
+      "good": "the lead arm moves back ahead of where it was at address by shaft parallel; the best players add 15, 20, some 30 degrees to the lead arm-shaft angle in the downswing",
+      "fault": "lead arm 43 degrees across the chest at the top and still short of address at delivery; trying to hold the angle all the way down",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            144.0,
+            176.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            533.0,
+            700.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            150.0,
+            203.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P8"
+      ],
+      "line_or_measure": "AthleticMotion's release check just after impact: as the club goes back up the plane its butt should point back at the middle of the body, with the shaft having passed the hands. The common fault shows the handle pulled well inside so the shaft never reaches the hands. Hogan's frame of the same position is their picture of the standard.",
+      "in_our_points": "DTL or face-on at the frame after impact where the shaft is parallel to the ground (needs src/club.py): angle between the shaft line (clubhead through hands, extended past the hands) and the line from the hands to mid_hip. Pointing at the belly is good; a shaft leaning backward or never reaching the hands is a scoop or flip.",
+      "good": "the butt of the club should be pointed back at the middle of your body",
+      "fault": "handle way inside and the shaft never made it to my hands; the shaft leaning backwards at impact (a scoop)",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            100.0,
+            125.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            360.0,
+            376.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            405.0,
+            450.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            524.0,
+            545.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "line_or_measure": "Dom's read: the trail arm and trail hand throw at the ball, the lead arm chicken-wings after impact, and rotation stalls because the hands did not come down in front of the body. He gives no line; his feedback is a stick three or four feet in front of the golfer that a flip would hit.",
+      "in_our_points": "Face-on P6 to P8: right elbow angle (right_shoulder, right_elbow, right_wrist) straightening before the hips are open, lead_elbow_angle_deg from metrics.py bending after P7 (chicken wing), and pelvis opening stalling after P6 (hip width). No coach gives a number.",
+      "good": "release the club down the plane and rotate around the arc, controlling the club face",
+      "fault": "throw this trail arm trail hand, scoop through and chicken wing; stalling rotation",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            0.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "MpqDM4z6XBQ",
+          "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+          "t": [
+            45.0,
+            78.0
+          ]
+        },
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            0.0,
+            40.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Energy is let out before impact instead of onto the ball; the face and rotation have to be rescued with a throw and a stall.",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            88.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "MpqDM4z6XBQ",
+          "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+          "t": [
+            45.0,
+            66.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Trying hard not to cast or flip makes it worse: golfers hold the angle, hit it so badly they want to quit, and block or slice. Not letting the club pass the hands is the kiss of death.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            60.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            340.0,
+            362.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "A hosel lagging into the ball is the start of a shank when the club face is open coming down.",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            380.0,
+            410.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Hands too far across the chest at the top and a weak (open) club face from the top to shaft parallel; the arm then cannot get ahead of its address spot in 0.23 s.",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            289.0,
+            360.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            533.0,
+            700.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Getting quick from the top or shortening the backswing, so the hands, arms and club are left stuck behind.",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            0.0,
+            32.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Setup and body: shoulders too level, lead shoulder in front of the lead hip, swaying off the ball in the backswing then sliding down; no channel for the hands to fall in front of the body.",
+      "sources": [
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            0.0,
+            62.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Body not in the right place at the right time: golfers drag the handle down to avoid hitting behind the ball, or stand up to avoid the ground.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            254.0,
+            296.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Fear of the 'F word': trying to keep the angle and take the hands down and forward.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            60.0,
+            92.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Hit and hold",
+      "how": "Stick 3-4 feet in front. At the top pump the hands and arms down twice, then on the third swing release everything onto the ball and stop before the stick. Half speed, 7-iron chips.",
+      "fixes": "flip or scoop; learning release down the plane",
+      "sources": [
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            14.0,
+            66.0
+          ]
+        },
+        {
+          "yt": "MpqDM4z6XBQ",
+          "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+          "t": [
+            78.0,
+            128.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tap and whack",
+      "how": "Lead foot against a wall; tap the wall at the top, then whack a bag. Sets when to start down.",
+      "fixes": "getting quick from the top, early release",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            38.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick two feet from the trail hip",
+      "how": "Shift into the stick going back, then gap away from it so there is daylight at the top; the hands can then fall in front of the body with the lag kept.",
+      "fixes": "swaying off the ball then sliding with an early release",
+      "sources": [
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            40.0,
+            74.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Put the brakes on",
+      "how": "Make an easy swing and stop on the way down to check the angle kept, lead arm connected to trail arm and side, shaft pitched back on plane, face straight up and down, knees square before the hands get below the belt.",
+      "fixes": "casting",
+      "sources": [
+        {
+          "yt": "Jw5aWP49PGA",
+          "ksi": "ksi_01a225a2-d5f4-7680-be38-e29749c5c866",
+          "t": [
+            14.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shaft in my hands",
+      "how": "After impact, put the shaft into a partner's hands (or stop it): the club passes the hands and points at the belly. The opposite of the rib-cracker or punch drill.",
+      "fixes": "holding the angle, never releasing",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            405.0,
+            470.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lead-hand-only half swings",
+      "how": "One hand on the club; cock up and uncock on a half swing and let the weight of the club swing. Coach says to watch the video afterwards.",
+      "fixes": "manipulating the release",
+      "sources": [
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            117.0,
+            200.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "six tour pros (AthleticMotion 3D data, unnamed)",
+      "what_to_see": "Lead arm moves little across the chest at the top (18-21 degrees) and ends ahead of its address spot at shaft parallel; hands in front of the trail thigh.",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            560.0,
+            700.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            752.0,
+            860.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Ben Hogan",
+      "what_to_see": "On the rubber tee at the post-impact spot, the club is pointing back at his body, 'five o'clock'.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            524.0,
+            548.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (AthleticMotion lag video)",
+      "what_to_see": "Same swing time (0.23 s) as the pro; cupped lead wrist with an open face, 43 degrees across the chest at the top; at delivery the arm is behind the trail leg and the angles are already dumped.",
+      "sources": [
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            289.0,
+            360.0
+          ]
+        },
+        {
+          "yt": "4FllwDHWGxk",
+          "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+          "t": [
+            640.0,
+            700.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Shoulders level, lead shoulder in front of the lead hip, sway off the ball, then slide and early release.",
+      "sources": [
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            0.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Gets the club back on the plane but cannot release down it and rotate; stalls and throws the trail arm and hand.",
+      "sources": [
+        {
+          "yt": "MpqDM4z6XBQ",
+          "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+          "t": [
+            36.0,
+            66.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "What counts as casting, and whether uncocking early is wrong.",
+      "sides": [
+        {
+          "says": "Dom: the fault is the trail arm and hand thrown and the club flipped while rotation stalls; his fix is to release down the plane and rotate hard, and in one video to keep 'a lot of the lag' while the hands fall in front of the body.",
+          "sources": [
+            {
+              "yt": "MpqDM4z6XBQ",
+              "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+              "t": [
+                45.0,
+                78.0
+              ]
+            },
+            {
+              "yt": "BIc45gLQli8",
+              "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+              "t": [
+                58.0,
+                74.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: uncocking is in every good swing and golfers are afraid of it; the lag angle (lead arm to shaft) is increased by 15-30 degrees by good players; nobody holds it. Trying to hold the angle is the kiss of death.",
+          "sources": [
+            {
+              "yt": "ywoXOvM9X4c",
+              "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+              "t": [
+                60.0,
+                92.0
+              ]
+            },
+            {
+              "yt": "ywoXOvM9X4c",
+              "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+              "t": [
+                170.0,
+                205.0
+              ]
+            },
+            {
+              "yt": "4FllwDHWGxk",
+              "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+              "t": [
+                270.0,
+                290.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Whether the face-on lag angle is the thing to look at.",
+      "sides": [
+        {
+          "says": "Common view they report: lead arm to shaft angle at the top of the downswing is 'the lag'.",
+          "sources": [
+            {
+              "yt": "4FllwDHWGxk",
+              "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+              "t": [
+                144.0,
+                176.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: it is deceptive; look at where the hands are relative to the trail thigh at shaft parallel. A pro can show less angle but a stronger position.",
+          "sources": [
+            {
+              "yt": "4FllwDHWGxk",
+              "ksi": "ksi_01a2259e-6df6-7852-b133-41b011548d7c",
+              "t": [
+                811.0,
+                835.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "flipping_at_impact",
+    "steep_downswing",
+    "too_shallow_or_stuck",
+    "upper_body_starting_the_downswing",
+    "spinning_out_hips",
+    "clubface_at_top"
+  ],
+  "evidence": {
+    "videos": 8,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf"
+    ],
+    "confidence": "medium"
+  }
+}

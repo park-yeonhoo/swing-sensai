@@ -1,0 +1,390 @@
+{
+  "slug": "backswing_sway",
+  "name": "Backswing sway (pelvis or head drifting off the ball)",
+  "aliases": [
+    "sway",
+    "swaying off the ball",
+    "hips drifting away from the target",
+    "reverse K (tilt-away version)"
+  ],
+  "what_it_is": "The pelvis and chest slide away from the target on the way back and stay there, so the downswing starts from the trail side. Athletic Motion says a small early shift away is normal and healthy; the fault is staying there at the top, or fixing it by freezing.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P2",
+        "P4"
+      ],
+      "line_or_measure": "Centre of pelvis (and centre of chest) relative to where each started at address, measured with Gears 3D 'sway' numbers. Coach draws it as a number, a vertical line at the address position works the same way.",
+      "in_our_points": "pelvis_sway_toward_target = (mid_hip x at P_n minus P1) / torso length, and head_sway_toward_target. Sign: take the P1 target direction, away is the opposite sign. Coach numbers are inches, divide by torso length (shoulder midpoint to hip midpoint, about 20 in on an adult, my conversion, not a coach number) to compare.",
+      "good": "Athletic Motion tour winner: 'one to one and a half inch range' shift away early in the backswing, centres back to 'zero zero' at the top. Dom: some shift into the trail side, then a gap between hip and a stick set 1-2 inches off the trail hip at the top.",
+      "fault": "Centres still well to the trail side at the top (amateur in the video moves further and is 'camped out on the back foot'). Dom: hips swaying off the ball with a weak grip.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "TvrmhTogZa0",
+          "ksi": "ksi_01a225a2-c492-7ce0-a6c1-3af5b8f237f7",
+          "t": [
+            186.0,
+            340.0
+          ]
+        },
+        {
+          "yt": "STPpm6xtL0M",
+          "ksi": "ksi_01a225a2-770e-7d70-ab92-b009c32d5dbc",
+          "t": [
+            434.0,
+            516.0
+          ]
+        },
+        {
+          "yt": "m4Qncd2aeck",
+          "ksi": "ksi_01a225a2-c720-7411-ad5b-e7c79cb2ca8c",
+          "t": [
+            37.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            27.0,
+            62.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Upper-body centre vs pelvis centre ('reverse K' check). Athletic Motion: pros keep the two stacked in the backswing; the amateur who built the reverse K had his upper centre well right of his pelvis centre.",
+      "in_our_points": "mid_shoulder x minus mid_hip x in torso lengths at P2-P4, compared with P1.",
+      "good": "Upper and lower centres 'stacked over each other' through the backswing.",
+      "fault": "Upper centre right of lower centre throughout the swing, 'tilts the upper body way to the right'.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            100.0,
+            160.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: sway off the ball in the backswing leads to sliding and early release as you come down.",
+      "sources": [
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            27.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: trying hard not to sway leaves golfers to 'bounce to the right' near the end of the backswing and start the downswing deep on the trail side.",
+      "sources": [
+        {
+          "yt": "STPpm6xtL0M",
+          "ksi": "ksi_01a225a2-770e-7d70-ab92-b009c32d5dbc",
+          "t": [
+            40.0,
+            72.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: when the hips drift forward in the backswing (rotating around the ankles to get more hip turn) the golfer starts sliding before the downswing even begins.",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            183.0,
+            205.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Dom: weak grip with open face and level shoulders at setup; he fixes setup first (grip trainer, tilt upper body back, bump lead hip toward target).",
+      "sources": [
+        {
+          "yt": "dqZtl-JuDaQ",
+          "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+          "t": [
+            0.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: chasing more hip turn rotates the golfer around the ankles.",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            183.0,
+            205.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: pressure never moves, golfer locks knees and heels to avoid swaying, then has to move late.",
+      "sources": [
+        {
+          "yt": "vxfz1bi-MNo",
+          "ksi": "ksi_01a225a2-74ef-7672-9746-ff84704af373",
+          "t": [
+            113.0,
+            200.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Stick one to two inches off the trail hip",
+      "how": "Shift into the trail side and touch the stick, then gap away from it so there is daylight at the top. This opens the channel for hands, arms and club to fall in front of the body.",
+      "fixes": "staying on the trail side at the top",
+      "sources": [
+        {
+          "yt": "m4Qncd2aeck",
+          "ksi": "ksi_01a225a2-c720-7411-ad5b-e7c79cb2ca8c",
+          "t": [
+            31.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            40.0,
+            62.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lighten the lead heel, let the knees change",
+      "how": "Athletic Motion: a golfer who locked his knees to stop swaying swayed worse; lightening lead-heel pressure and letting the knees move removed the sway.",
+      "fixes": "freezing the lower body",
+      "sources": [
+        {
+          "yt": "vxfz1bi-MNo",
+          "ksi": "ksi_01a225a2-74ef-7672-9746-ff84704af373",
+          "t": [
+            153.0,
+            200.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Tour winner on Gears (unnamed)",
+      "what_to_see": "Shifts 1-1.5 in away right after takeaway, centres drift back to zero by the top, then fall forward onto the lead foot.",
+      "sources": [
+        {
+          "yt": "TvrmhTogZa0",
+          "ksi": "ksi_01a225a2-c492-7ce0-a6c1-3af5b8f237f7",
+          "t": [
+            186.0,
+            340.0
+          ]
+        },
+        {
+          "yt": "STPpm6xtL0M",
+          "ksi": "ksi_01a225a2-770e-7d70-ab92-b009c32d5dbc",
+          "t": [
+            434.0,
+            516.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur",
+      "what_to_see": "Reverse K amateur: upper centre far right of pelvis through the backswing, chest catches up only in the finish.",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Sways off the ball with a weak grip and wide open face.",
+      "sources": [
+        {
+          "yt": "dqZtl-JuDaQ",
+          "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+          "t": [
+            16.0,
+            40.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Is moving away from the target in the backswing a fault?",
+      "sides": [
+        {
+          "says": "Athletic Motion: some shift away early is normal in every great swing they measured ('swaying has got to be kind of a dirty word'); the aim is to be back to centre at the top, and the thing to avoid is not-moving then bouncing late.",
+          "sources": [
+            {
+              "yt": "STPpm6xtL0M",
+              "ksi": "ksi_01a225a2-770e-7d70-ab92-b009c32d5dbc",
+              "t": [
+                24.0,
+                72.0
+              ]
+            },
+            {
+              "yt": "TvrmhTogZa0",
+              "ksi": "ksi_01a225a2-c492-7ce0-a6c1-3af5b8f237f7",
+              "t": [
+                219.0,
+                275.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Dom and Bryce name sway off the ball as a fault to fix with setup and a stick (Bryce: make sure you're 'not swaying away from your target'); neither says how far is too far.",
+          "sources": [
+            {
+              "yt": "m4Qncd2aeck",
+              "ksi": "ksi_01a225a2-c720-7411-ad5b-e7c79cb2ca8c",
+              "t": [
+                44.0,
+                70.0
+              ]
+            },
+            {
+              "yt": "UvvFbJvHR8I",
+              "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+              "t": [
+                165.0,
+                180.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Tilt away from the target: how much and when?",
+      "sides": [
+        {
+          "says": "Dom and Bryce want the spine tilted away from the target at address and impact (Dom: 'ideally you have some tilt away from the target' in the stick drill; Bryce: spine tilted away at address).",
+          "sources": [
+            {
+              "yt": "m4Qncd2aeck",
+              "ksi": "ksi_01a225a2-c720-7411-ad5b-e7c79cb2ca8c",
+              "t": [
+                44.0,
+                70.0
+              ]
+            },
+            {
+              "yt": "Rop5V4VJwYc",
+              "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+              "t": [
+                448.0,
+                480.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion: the reverse K idea of keeping the upper centre right of the pelvis through the swing is something pros do not do; tilting away to start the downswing is 'a bad idea'.",
+          "sources": [
+            {
+              "yt": "_YPm-zQjN4M",
+              "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+              "t": [
+                60.0,
+                100.0
+              ]
+            },
+            {
+              "yt": "TvrmhTogZa0",
+              "ksi": "ksi_01a225a2-c492-7ce0-a6c1-3af5b8f237f7",
+              "t": [
+                319.0,
+                334.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "reverse_spine_tilt",
+    "restricted_backswing_turn",
+    "early_extension",
+    "hips_toward_ball_in_backswing",
+    "hip_slide_in_downswing",
+    "hanging_back",
+    "head_movement"
+  ],
+  "evidence": {
+    "videos": 10,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

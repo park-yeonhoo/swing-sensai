@@ -1,0 +1,364 @@
+{
+  "slug": "chicken_wing_and_poor_release",
+  "name": "Chicken wing and poor release",
+  "aliases": [
+    "chicken wing",
+    "lead elbow folding through impact",
+    "collapsing lead arm",
+    "blocked or held-off release",
+    "poor release"
+  ],
+  "what_it_is": "The lead elbow bends sharply after impact. AthleticMotion's measured case shows it comes from over-straightening the lead arm at impact, then folding in the finish; Dom lumps it with scooping and flipping after the hands were left stuck behind.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P7",
+        "P8",
+        "P9"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4",
+        "P6",
+        "P7",
+        "P9"
+      ],
+      "line_or_measure": "Lead elbow bend in degrees (0 = straight) from address to the finish: address, shaft parallel back, top, shaft parallel down, impact, finish with shaft parallel.",
+      "in_our_points": "lead_elbow_angle_deg in src/metrics.py (180 = straight) at P7 and P9; bend = 180 minus that. Face-on 2D understates bends of a few degrees, so trust only large differences (the finish gap is about 16 degrees).",
+      "good": "Pro: address -3.5 (slightly hyperextended), about straight shaft parallel in the backswing, 5.5 at the top, 6 shaft parallel down, impact 8 (his maximum), finish shaft parallel 4.5. Screen reads Left Elbow Bend = 8 at impact.",
+      "fault": "A 2-handicap who tried to keep the arm straight: 9 at the top, hyperextended to -1.5 shaft parallel down, -1.3 at impact (screen), then 20.9 in the finish ('there's your chicken wing in all of its glory'). Impact gap ~9.3 degrees, with a left shoulder shrug and hands much higher in the finish.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            30.0,
+            135.0
+          ]
+        },
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            138.0,
+            200.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P8"
+      ],
+      "line_or_measure": "After impact, trail arm parallel to the ground: trail arm and shaft one line, arms extended toward the target, clubhead outside the hands, face matching spine angle.",
+      "in_our_points": "Needs src/club.py: shaft line vs trail elbow-to-hands line at P8. Lead-arm side: lead_elbow_angle_deg at P8.",
+      "good": "'A lot of extension in your arms toward the target, and your trail arm and shaft make one line.'",
+      "fault": "Lead elbow folds out and up instead (chicken wing), club turns over.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            86.0,
+            110.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P9"
+      ],
+      "line_or_measure": "Hand height with the shaft parallel in the finish: the amateur's hands are 'much higher' as he undoes the extension he held at impact.",
+      "in_our_points": "hand_height_above_hips at P9 vs a comparison swing; lead_elbow_angle_deg at P9.",
+      "good": "Lead arm back near straight (4.5 degrees) with hands lower.",
+      "fault": "Hands much higher, lead arm 21 degrees bent.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            186.0,
+            205.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "The left shoulder shrug that comes with holding the arm straight is 'a big killer for speed for clubhead speed'.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            182.0,
+            196.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom links the chicken wing to fat shots and to stalling so the hands are thrown through.",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            40.0,
+            70.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Trying to keep the lead arm straight: 'one of his swing thoughts'.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            70.0,
+            95.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Drills that train the opposite of tour release: punch shots with a rod-straight arm ('rib-cracker') led one coach to block drivers.",
+      "sources": [
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            404.0,
+            425.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hands stuck behind after a spin or an extension, then the trail hand is thrown through (Dom's family of scoop, flip and chicken wing).",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            30.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "WdEGRNqUOng",
+          "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+          "t": [
+            100.0,
+            125.0
+          ]
+        },
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            0.0,
+            22.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Lead-hand-only half swings",
+      "how": "One hand, half swings, let the club cock up and cock down and swivel past the hand without holding the hands low; chest-high finishes, then add the other hand.",
+      "fixes": "Holding the arm or the hands to avoid a flip",
+      "sources": [
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            115.0,
+            200.0
+          ]
+        },
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            430.0,
+            445.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick in front, hit and hold",
+      "how": "Stick 2-3 ft in front; at half speed release everything and stop before hitting it.",
+      "fixes": "Throwing the trail hand",
+      "sources": [
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            14.0,
+            80.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "AthleticMotion PGA Tour winner (unnamed)",
+      "what_to_see": "Lead elbow adds flex into impact (8 degrees at its maximum) and is nearly straight again by the finish.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            30.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            138.0,
+            205.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Tiger Woods (Dom's model)",
+      "what_to_see": "Extension toward the target, trail arm and shaft one line.",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            86.0,
+            110.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur, 2 handicap (AthleticMotion)",
+      "what_to_see": "Left arm at -1.3 at impact, 20.9 degrees bent when the shaft is parallel in the finish.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            70.0,
+            135.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Five feet behind the ball and a chicken wing through; hands stuck behind, lower body spun.",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            0.0,
+            62.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Merge with flipping?",
+      "sides": [
+        {
+          "says": "Dom treats flip, scoop and chicken wing as one pattern with one cause.",
+          "sources": [
+            {
+              "yt": "Qg4AHdva9KY",
+              "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+              "t": [
+                0.0,
+                22.0
+              ]
+            },
+            {
+              "yt": "WdEGRNqUOng",
+              "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+              "t": [
+                100.0,
+                125.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion measures the chicken wing separately: it is lead-arm flexion and the result of holding the arm straight.",
+          "sources": [
+            {
+              "yt": "HF4qSlVgvKs",
+              "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+              "t": [
+                70.0,
+                215.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "flipping_at_impact",
+    "casting_or_early_release",
+    "spinning_out_hips",
+    "early_extension",
+    "poor_finish_balance"
+  ],
+  "evidence": {
+    "videos": 6,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf"
+    ],
+    "confidence": "medium"
+  }
+}

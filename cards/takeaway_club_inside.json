@@ -1,0 +1,93 @@
+{
+ "slug": "takeaway_club_inside",
+ "work": {
+  "rank": "P1 to P3 Takeaway · side view",
+  "title": "Your club goes back inside the line it should follow",
+  "lede": "Halfway back, your clubhead sits well below the lines set at address. Rory's stays on them.",
+  "measure": {
+   "v": "about {you_cm} cm",
+   "u": "({you_in} in) inside the address lines, setup to halfway back · Rory about {rory_cm} cm ({rory_in} in) {rory_side}"
+  },
+  "badges": [
+   {
+    "cls": "sev-high",
+    "text": "Work on this"
+   },
+   {
+    "cls": "conf-med",
+    "text": "Fairly sure: the club is traced from the side and your camera is close to straight behind you"
+   }
+  ],
+  "sowhat": [
+   "<p>Bryce says a clubhead under the plane line and behind your hands at P2 is in the wrong slot. Something then has to compensate later, and he says the most common compensation is to throw the clubhead over the top. <i>Clip 1</i></p>",
+   "<p><b>Why it happens:</b> Dom says your hands work out and away and lift, while you roll your hands and forearms open. <i>Clip 2</i></p>",
+   "<p><b>Try:</b> put a stick about two feet (60 cm) behind you and keep your hands under it on the way back. If you would smash it, you did it wrong. <i>Clip 2</i></p>",
+   "<p><b>Coaches disagree</b> on how far the hands should go inside. Dom wants them working inside and around your turn. AthleticMotionGolf says they do not go in until past lead-arm parallel, and cites Rory. <i>Clips 2 and 3</i></p>"
+  ],
+  "clips_title": "Coach clips &amp; what to try",
+  "clips": [
+   {
+    "id": "tk_plane",
+    "label": "Clip 1.",
+    "text": "Draw a plane line from the ball through your trail elbow. At P2 the clubhead should be “tracking on or very near this plane line”. Under it and behind your hands is under plane, which puts the swing in the wrong slot.",
+    "channel": "brycemooneygolf",
+    "video": "How to Ball Strike So Consistently People Think \"Damn He's Good\"",
+    "t": "1:40",
+    "yt": "iZF7JxklyBQ",
+    "ts": 100,
+    "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+    "dur": 33
+   },
+   {
+    "id": "tk_roll",
+    "label": "Clip 2.",
+    "text": "The cause is a takeaway where your hands work out and lift and you are “rolling your hands and forearms open”. His fix: put a stick “out two feet behind you” and keep your hand “under the stick”; he says you would smash it if you did it wrong.",
+    "channel": "DomCaminitiGolf",
+    "video": "Flat backswing = steep downswing",
+    "t": "1:10",
+    "yt": "EndND0Uq2Ro",
+    "ts": 70,
+    "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+    "dur": 50
+   },
+   {
+    "id": "tk_hands",
+    "label": "Clip 3.",
+    "text": "They say the hands are not working inward on the way back until beyond lead-arm parallel: “the hands aren't working in they're working up” while the body turns.",
+    "channel": "AthleticMotionGolf",
+    "video": "Most Golfers Do This Wrong! This Drill Helps Fix Your Takeaway",
+    "t": "5:26",
+    "yt": "ViTMbWPLXwI",
+    "ts": 326,
+    "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+    "dur": 23
+   }
+  ],
+  "details": {
+   "note": "How far your clubhead runs from the two lines set at address, from setup (P1) to halfway back (P3), over the stretches where it was clearly visible. Negative is closer to you (inside, below the line); positive is further out. Raw figures are fractions of your shoulder-to-hip length (taken as about 50 cm): cm = fraction × 50, fraction in brackets.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Shaft-plane line (through your hands)",
+     "{shaft_cm_signed} cm ({shaft_frac})",
+     "{rshaft_cm_signed} cm ({rshaft_frac})"
+    ],
+    [
+     "Belly-button line",
+     "{belly_cm_signed} cm ({belly_frac})",
+     "{rbelly_cm_signed} cm ({rbelly_frac})"
+    ],
+    [
+     "Stretch clearly seen",
+     "{seen_pct}%",
+     ""
+    ]
+   ],
+   "foot": "The verdict uses the less-inside of the two lines, so both must say inside. It is only given when your side camera is within 15° of straight behind you, because a camera off to the side shifts where the club sits against a line."
+  }
+ }
+}

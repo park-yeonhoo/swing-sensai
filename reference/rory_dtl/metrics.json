@@ -1,0 +1,387 @@
+{
+  "video": "rory_dtl",
+  "view": "dtl",
+  "backend": "rtmpose",
+  "torso_px_at_address": 398.3,
+  "units": "distances in torso lengths at address; angles in degrees",
+  "positions": {
+    "P1": {
+      "frame": 15,
+      "t": 0.5,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 36.506,
+          "min_conf": 0.604
+        },
+        "head_dx_toward_ball": {
+          "value": 0.0,
+          "min_conf": 0.975
+        },
+        "head_dy_up": {
+          "value": -0.0,
+          "min_conf": 0.975
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": 0.0,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.0,
+          "min_conf": 0.604
+        },
+        "lead_knee_flex_deg": {
+          "value": 21.132,
+          "min_conf": 0.604
+        },
+        "trail_knee_flex_deg": {
+          "value": 26.74,
+          "min_conf": 0.633
+        },
+        "hand_height_above_hips": {
+          "value": -0.272,
+          "min_conf": 0.604
+        },
+        "hand_height_vs_address": {
+          "value": 0.0,
+          "min_conf": 0.757
+        }
+      }
+    },
+    "P2": {
+      "frame": 37,
+      "t": 1.233,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 29.389,
+          "min_conf": 0.768
+        },
+        "head_dx_toward_ball": {
+          "value": -0.017,
+          "min_conf": 0.975
+        },
+        "head_dy_up": {
+          "value": -0.049,
+          "min_conf": 0.975
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": -0.08,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.076,
+          "min_conf": 0.768
+        },
+        "lead_knee_flex_deg": {
+          "value": 32.185,
+          "min_conf": 0.768
+        },
+        "trail_knee_flex_deg": {
+          "value": 25.419,
+          "min_conf": 0.769
+        },
+        "hand_height_above_hips": {
+          "value": 0.214,
+          "min_conf": 0.768
+        },
+        "hand_height_vs_address": {
+          "value": 0.353,
+          "min_conf": 0.862
+        }
+      }
+    },
+    "P3": {
+      "frame": 54,
+      "t": 1.8,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 28.611,
+          "min_conf": 0.757
+        },
+        "head_dx_toward_ball": {
+          "value": 0.021,
+          "min_conf": 0.975
+        },
+        "head_dy_up": {
+          "value": -0.07,
+          "min_conf": 0.975
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": -0.072,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.097,
+          "min_conf": 0.757
+        },
+        "lead_knee_flex_deg": {
+          "value": 34.518,
+          "min_conf": 0.757
+        },
+        "trail_knee_flex_deg": {
+          "value": 23.737,
+          "min_conf": 0.766
+        },
+        "hand_height_above_hips": {
+          "value": 0.973,
+          "min_conf": 0.757
+        },
+        "hand_height_vs_address": {
+          "value": 1.102,
+          "min_conf": 0.776
+        }
+      }
+    },
+    "P4": {
+      "frame": 77,
+      "t": 2.567,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 30.747,
+          "min_conf": 0.821
+        },
+        "head_dx_toward_ball": {
+          "value": 0.078,
+          "min_conf": 0.975
+        },
+        "head_dy_up": {
+          "value": -0.122,
+          "min_conf": 0.975
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": -0.101,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.095,
+          "min_conf": 0.821
+        },
+        "lead_knee_flex_deg": {
+          "value": 40.782,
+          "min_conf": 0.821
+        },
+        "trail_knee_flex_deg": {
+          "value": 21.714,
+          "min_conf": 0.863
+        },
+        "hand_height_above_hips": {
+          "value": 1.461,
+          "min_conf": 0.821
+        },
+        "hand_height_vs_address": {
+          "value": 1.575,
+          "min_conf": 1.008
+        }
+      }
+    },
+    "P5": {
+      "frame": 97,
+      "t": 3.233,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 35.184,
+          "min_conf": 0.742
+        },
+        "head_dx_toward_ball": {
+          "value": 0.012,
+          "min_conf": 0.975
+        },
+        "head_dy_up": {
+          "value": -0.28,
+          "min_conf": 0.975
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": -0.1,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.05,
+          "min_conf": 0.742
+        },
+        "lead_knee_flex_deg": {
+          "value": 44.458,
+          "min_conf": 0.742
+        },
+        "trail_knee_flex_deg": {
+          "value": 43.339,
+          "min_conf": 0.748
+        },
+        "hand_height_above_hips": {
+          "value": 0.691,
+          "min_conf": 0.742
+        },
+        "hand_height_vs_address": {
+          "value": 0.754,
+          "min_conf": 0.826
+        }
+      }
+    },
+    "P6": {
+      "frame": 106,
+      "t": 3.533,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 36.871,
+          "min_conf": 0.591
+        },
+        "head_dx_toward_ball": {
+          "value": -0.075,
+          "min_conf": 0.865
+        },
+        "head_dy_up": {
+          "value": -0.297,
+          "min_conf": 0.865
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": 0.034,
+          "min_conf": 0.62
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.001,
+          "min_conf": 0.591
+        },
+        "lead_knee_flex_deg": {
+          "value": 22.62,
+          "min_conf": 0.591
+        },
+        "trail_knee_flex_deg": {
+          "value": 29.178,
+          "min_conf": 0.62
+        },
+        "hand_height_above_hips": {
+          "value": -0.186,
+          "min_conf": 0.591
+        },
+        "hand_height_vs_address": {
+          "value": 0.025,
+          "min_conf": 0.78
+        }
+      }
+    },
+    "P7": {
+      "frame": 108,
+      "t": 3.6,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 34.039,
+          "min_conf": 0.602
+        },
+        "head_dx_toward_ball": {
+          "value": -0.088,
+          "min_conf": 0.892
+        },
+        "head_dy_up": {
+          "value": -0.273,
+          "min_conf": 0.892
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": 0.09,
+          "min_conf": 0.608
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.008,
+          "min_conf": 0.602
+        },
+        "lead_knee_flex_deg": {
+          "value": 19.402,
+          "min_conf": 0.602
+        },
+        "trail_knee_flex_deg": {
+          "value": 22.685,
+          "min_conf": 0.608
+        },
+        "hand_height_above_hips": {
+          "value": -0.222,
+          "min_conf": 0.602
+        },
+        "hand_height_vs_address": {
+          "value": -0.014,
+          "min_conf": 0.719
+        }
+      }
+    },
+    "P8": {
+      "frame": 116,
+      "t": 3.867,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 31.113,
+          "min_conf": 0.74
+        },
+        "head_dx_toward_ball": {
+          "value": -0.079,
+          "min_conf": 0.878
+        },
+        "head_dy_up": {
+          "value": -0.222,
+          "min_conf": 0.878
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": 0.161,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.046,
+          "min_conf": 0.74
+        },
+        "lead_knee_flex_deg": {
+          "value": 10.333,
+          "min_conf": 0.785
+        },
+        "trail_knee_flex_deg": {
+          "value": 17.187,
+          "min_conf": 0.74
+        },
+        "hand_height_above_hips": {
+          "value": 0.17,
+          "min_conf": 0.732
+        },
+        "hand_height_vs_address": {
+          "value": 0.313,
+          "min_conf": 0.732
+        }
+      }
+    },
+    "P10": {
+      "frame": 141,
+      "t": 4.7,
+      "metrics": {
+        "spine_angle_deg": {
+          "value": 23.505,
+          "min_conf": 0.895
+        },
+        "head_dx_toward_ball": {
+          "value": -0.093,
+          "min_conf": 0.894
+        },
+        "head_dy_up": {
+          "value": 0.064,
+          "min_conf": 0.894
+        },
+        "trail_hip_dx_toward_ball": {
+          "value": 0.284,
+          "min_conf": 0.633
+        },
+        "mid_hip_dx_toward_ball": {
+          "value": 0.153,
+          "min_conf": 0.895
+        },
+        "lead_knee_flex_deg": {
+          "value": 1.115,
+          "min_conf": 0.929
+        },
+        "trail_knee_flex_deg": {
+          "value": 12.992,
+          "min_conf": 0.895
+        },
+        "hand_height_above_hips": {
+          "value": 1.576,
+          "min_conf": 0.895
+        },
+        "hand_height_vs_address": {
+          "value": 1.72,
+          "min_conf": 1.02
+        }
+      }
+    }
+  }
+}

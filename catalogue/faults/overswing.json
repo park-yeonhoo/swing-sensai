@@ -1,0 +1,352 @@
+{
+  "slug": "overswing",
+  "name": "Overswing (running off at the top)",
+  "aliases": [
+    "too long at the top",
+    "run-off",
+    "late hinge",
+    "loose backswing"
+  ],
+  "what_it_is": "The body stops turning but hands, arms and club keep travelling, so the club gets long and the golfer must rescue it in transition. Both Dom and Athletic Motion say the cure is not 'make the backswing shorter'.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P3",
+        "P4"
+      ],
+      "line_or_measure": "Whether the club keeps moving after the body has finished turning. Athletic Motion's worked example: halfway back about 45 degrees of upper-body turn and 22 of lower body, in step with the club; the amateur is already at 75-80 with the club 'still way down'. Dom: from a good top position 'if you were to stop right there', then the golfer 'lay hinges and gets a little too long and runs off hands and arms'.",
+      "in_our_points": "Hand height and club angle still rising after shoulder-turn and hip-turn have peaked: find the frame of peak shoulder width change (face-on) or peak turn, then the hand-height gain from that frame to P4. Shaft angle past horizontal at P4 needs club.py (shaft line from SAM mask).",
+      "good": "Athletic Motion: the club 'sets quietly' as the turn finishes, 'hang laundry on his club at the top'. Dom: lead arm matches shoulder plane, hands over heels, shaft on the plane at the top.",
+      "fault": "Athletic Motion: 'a lot of overswings, really loose backswings with a lot of runoff', club 'bouncing all around'. Dom: running off the hands and arms, over-rotating, late hinging.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            8.0,
+            62.0
+          ]
+        },
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            100.0,
+            140.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            21.0,
+            50.0
+          ]
+        },
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            0.0,
+            25.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: the golfer then 'loops and drops the hands back and behind', leaves hands, arms and club stuck behind, throws the trail arm, releases early.",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            8.0,
+            35.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: from a long top the club comes down steeper because the shaft wants to steepen in transition.",
+      "sources": [
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            40.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: the golfer has to 'unfold all of that in the downswing, and it's a messy mess'.",
+      "sources": [
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            151.0,
+            162.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Dom: not enough leverage stored in the shaft (shallow takeaway), so the golfer searches for it late in the backswing.",
+      "sources": [
+        {
+          "yt": "6vVkCcum0LQ",
+          "ksi": "ksi_01a225a3-c838-7e91-9ec9-05e48ffe7b58",
+          "t": [
+            30.0,
+            50.0
+          ]
+        },
+        {
+          "yt": "WdEGRNqUOng",
+          "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+          "t": [
+            67.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: turn runs out of range of motion while the arms are still low, big arm lift, camped on the back foot after a maximum sway.",
+      "sources": [
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            117.0,
+            162.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom and Athletic Motion: telling the golfer to 'shorten the backswing' makes it quick from the top and does not hold under pressure.",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            194.0,
+            215.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Tap the wall and whack the bag",
+      "how": "Lead foot against a wall, go to the top, tap the wall, then hit a duffle bag of towels where the ball would be. Start slow with a 7-iron. It sets the time to start down; do not think of it as shortening the swing.",
+      "fixes": "run-off, getting quick from the top",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            35.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            67.0,
+            128.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sync the arms to the turn, recentre early",
+      "how": "Athletic Motion: finish the turn and the club together, and move pressure and weight back toward the lead side earlier so the club stops naturally; shorten the swing 'with dynamics', and make the turn with the shoulder rather than throwing the club back.",
+      "fixes": "range-of-motion run-off",
+      "sources": [
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            163.0,
+            192.0
+          ]
+        },
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            462.0,
+            515.0
+          ]
+        },
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            190.0,
+            215.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Pros on Tour",
+      "what_to_see": "Athletic Motion: beautiful-length backswings with a quiet club at the top.",
+      "sources": [
+        {
+          "yt": "Il9psAww86k",
+          "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+          "t": [
+            8.0,
+            62.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "Scottie Scheffler (Dom's review, in his words)",
+      "what_to_see": "Dom: Scheffler's too-shallow takeaway means he over-rotates, runs off hands and arms and gets 'too long at the top with a bent lead arm'.",
+      "sources": [
+        {
+          "yt": "6vVkCcum0LQ",
+          "ksi": "ksi_01a225a3-c838-7e91-9ec9-05e48ffe7b58",
+          "t": [
+            30.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Good top position, then lays hinge and gets a little too long.",
+      "sources": [
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            21.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Bryson DeChambeau (Dom's review)",
+      "what_to_see": "Too long and across the line at the top with a wide open face.",
+      "sources": [
+        {
+          "yt": "U87ZrcIRNx0",
+          "ksi": "ksi_01a225a3-6e73-7f82-b87a-f5d4f6ca6942",
+          "t": [
+            64.0,
+            80.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "What actually fixes a long backswing?",
+      "sides": [
+        {
+          "says": "Dom: do not shorten; time the start of the downswing sooner (pause-and-tap drill) and keep the transition smooth.",
+          "sources": [
+            {
+              "yt": "Td7v6W1nue4",
+              "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+              "t": [
+                93.0,
+                100.0
+              ]
+            },
+            {
+              "yt": "GkOJCGo82zQ",
+              "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+              "t": [
+                63.0,
+                78.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion: build a body-driven change of direction (recentre, lead-side shift) so the club is pulled in by the sequence; trying to stop it by feel works on the range and fails 'when the gun drops'.",
+          "sources": [
+            {
+              "yt": "Il9psAww86k",
+              "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+              "t": [
+                194.0,
+                215.0
+              ]
+            },
+            {
+              "yt": "Il9psAww86k",
+              "ksi": "ksi_01a225a2-556d-7042-b54f-b85f703f3a01",
+              "t": [
+                488.0,
+                515.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "lead_arm_collapse_at_top",
+    "restricted_backswing_turn",
+    "backswing_sway",
+    "across_the_line_or_laid_off_at_top",
+    "casting_or_early_release",
+    "upper_body_starting_the_downswing"
+  ],
+  "evidence": {
+    "videos": 7,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf"
+    ],
+    "confidence": "high"
+  }
+}

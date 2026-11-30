@@ -1,0 +1,647 @@
+{
+  "slug": "early_extension",
+  "name": "Early extension",
+  "aliases": [
+    "standing up",
+    "losing posture",
+    "hips toward the ball",
+    "thrusting / humping the hips",
+    "losing the tush line",
+    "coming off the butt line"
+  ],
+  "what_it_is": "The rear end moves off its address line toward the ball and the torso stands up, so the golfer loses space for the arms and club. Dom and AthleticMotion both say the move is a symptom that starts before the downswing, but they disagree on what to fix.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P7"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P1",
+        "P3",
+        "P4",
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Vertical butt line (a 'pane of glass') set behind the rear end at address; does the rear end stay on it or move toward the ball/target line.",
+      "in_our_points": "Rearmost point of the person mask at hip height (from the mask, not a joint) vs its P1 value, in torso lengths. Keypoint proxy only: trail_hip_dx_toward_ball and mid_hip_dx_toward_ball vs P1 in src/metrics.py. Hip joints sit in front of the butt, so use the change from P1, never the absolute value.",
+      "good": "Pro keeps his rear end against the glass ('keeping his tush line'); AthleticMotion's pro 'maintained or added depth' at impact while the right hip swept back and around. Dom ideal: stays in posture through impact.",
+      "fault": "Hips float toward the target line. AthleticMotion amateur 'comes off that tush line four inches' in the downswing; a second amateur's hip centre had moved 'two inches forward' by the end of the takeaway.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            37.0,
+            52.0
+          ]
+        },
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            182.0,
+            192.0
+          ]
+        },
+        {
+          "yt": "M-8bk1zvTX8",
+          "ksi": "ksi_01a224ec-2dee-73f3-918f-8a0dae3407fe",
+          "t": [
+            18.0,
+            55.0
+          ]
+        },
+        {
+          "yt": "M-8bk1zvTX8",
+          "ksi": "ksi_01a224ec-2dee-73f3-918f-8a0dae3407fe",
+          "t": [
+            540.0,
+            556.0
+          ]
+        },
+        {
+          "yt": "0IxllCJRKS4",
+          "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+          "t": [
+            395.0,
+            445.0
+          ]
+        },
+        {
+          "yt": "UvvFbJvHR8I",
+          "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+          "t": [
+            172.0,
+            178.0
+          ]
+        },
+        {
+          "yt": "0ySA4F9c1UU",
+          "ksi": "ksi_01a225a2-805c-7e13-915e-87dc55ce9829",
+          "t": [
+            93.0,
+            112.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Head position against its address spot (Dom draws a line at head height and one at the butt): how far the head dips toward the ball in the backswing.",
+      "in_our_points": "head_dy_up at P4 vs P1 (negative = dip), head_dx_toward_ball, in torso lengths from src/metrics.py. Dom's size is in inches, so convert only with a known body scale.",
+      "good": "Head stays near its address height; Dom's noodle drill wants the golfer 'not moving into the noodle as much' going back. No number given.",
+      "fault": "'Your head is going to dip extremely far down towards the golf ball, good four to six inches or maybe even more.' Then the body must extend to make room.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            0.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Dom's root-cause check: hands lift and the shaft points inside the ball from the top, so the club arrives steep and the golfer extends to drop it back onto the plane late.",
+      "in_our_points": "Needs the club (src/club.py): shaft line from the hands at P5/P6 vs the address shaft plane through the hands (over the line = steep). Body side: hand_height_vs_address at P3 and P4.",
+      "good": "Club works up the plane going back; at P6 the shaft sits on or just under the plane and the hands then release down it without the body standing up.",
+      "fault": "Hands lift going back, club comes down steep, golfer moves head back and hips toward the ball, drops the club under the plane, then throws the trail hand.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "cBpHsSdL2nY",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            0.0,
+            66.0
+          ]
+        },
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            0.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "Nx5UJ4LWa_o",
+          "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+          "t": [
+            0.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P1",
+        "P4",
+        "P5"
+      ],
+      "line_or_measure": "Pressure under the lead heel: for the pro it falls in the backswing as the right hip presses the glass, then returns; the amateur's rises and he then rocks onto his toes.",
+      "in_our_points": "Not available. A force plate is needed; no keypoint proxy is trusted.",
+      "good": "Pressure leaves the lead heel going back and returns to it as the left hip pressures the glass.",
+      "fault": "Heel pressure increases going back, then 'rock forward... out on his hooves', thrust toward the ball.",
+      "measurable_from_one_phone": "no",
+      "sources": [
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            51.0,
+            112.0
+          ]
+        },
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            117.0,
+            182.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Loses space between body and ball, so the golfer must raise the handle (toe strikes) or crowd the ball (heel strikes and shanks).",
+      "sources": [
+        {
+          "yt": "M-8bk1zvTX8",
+          "ksi": "ksi_01a224ec-2dee-73f3-918f-8a0dae3407fe",
+          "t": [
+            53.0,
+            125.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Inhibits rotation, raises the handle, and makes face and path hard to control, giving 'a really nasty array of bad shots'.",
+      "sources": [
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            182.0,
+            200.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In one case study the early extender was 18 degrees open at the hips and 14 open at the chest at impact, with shoulders 15 closed.",
+      "sources": [
+        {
+          "yt": "0IxllCJRKS4",
+          "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+          "t": [
+            485.0,
+            500.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "With a closed face at the top, Dom says the golfer would hit it 'miles left' if he did not extend, so the extension is a rescue that then needs a late trail-hand throw.",
+      "sources": [
+        {
+          "yt": "Nx5UJ4LWa_o",
+          "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+          "t": [
+            0.0,
+            40.0
+          ]
+        },
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            26.0,
+            60.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Head and upper body dip toward the ball in the backswing; the golfer then has to extend to find room.",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            0.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hands lift going back, little stored energy, then the lower body spins and the club comes down steep.",
+      "sources": [
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            0.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "cBpHsSdL2nY",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            0.0,
+            66.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pivoting around the right hip in the takeaway sends the hip centre straight at the ball; the golfer extends later but the move began early.",
+      "sources": [
+        {
+          "yt": "0IxllCJRKS4",
+          "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+          "t": [
+            395.0,
+            445.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hyperactive left hip in the backswing (often chasing more hip turn), then a left hip that blocks the right.",
+      "sources": [
+        {
+          "yt": "M-8bk1zvTX8",
+          "ksi": "ksi_01a224ec-2dee-73f3-918f-8a0dae3407fe",
+          "t": [
+            160.0,
+            330.0
+          ]
+        },
+        {
+          "yt": "nMa2LJbhCJE",
+          "ksi": "ksi_01a225a2-0da6-7d00-bd55-f7e797b2178c",
+          "t": [
+            318.0,
+            345.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pushing pressure into the back of the right heel on the way down: 'the first thing you're going to do from there is early extend and hop'.",
+      "sources": [
+        {
+          "yt": "vxfz1bi-MNo",
+          "ksi": "ksi_01a225a2-74ef-7672-9746-ff84704af373",
+          "t": [
+            699.0,
+            727.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Noodle at the forehead",
+      "how": "Put a pool noodle against the forehead at address; take the club back without pushing into it. Wrong = hits the noodle.",
+      "fixes": "Head dip in the backswing",
+      "sources": [
+        {
+          "yt": "a0w4OmWP17I",
+          "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+          "t": [
+            56.0,
+            80.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick behind you on the address plane",
+      "how": "Square the face first. Stick 2-3 ft behind, just under the address shaft plane. From the top rest the shaft on it, hit 10-20 yd shots slowly.",
+      "fixes": "Dropping the club under the plane late",
+      "sources": [
+        {
+          "yt": "Nx5UJ4LWa_o",
+          "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+          "t": [
+            40.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alignment stick down the lead thigh + towel under trail armpit",
+      "how": "Run the stick down the lead thigh on takeaway so the hands go through the bicep halfway back; keep the towel or glove connected but do not overdo it.",
+      "fixes": "Hands lifting and steep arm structure",
+      "sources": [
+        {
+          "yt": "cBpHsSdL2nY",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            66.0,
+            160.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick along the belt loops",
+      "how": "At transition, pump the hands, arms and club down in front of the stick while shifting into the lead side.",
+      "fixes": "Spinning and coming down steep",
+      "sources": [
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            70.0,
+            92.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pivot without a club, watch the right hip",
+      "how": "Lay the club across the shoulders and focus on the right hip moving back and around; then add the club, slowly.",
+      "fixes": "Left-hip-dominant pivot",
+      "sources": [
+        {
+          "yt": "M-8bk1zvTX8",
+          "ksi": "ksi_01a224ec-2dee-73f3-918f-8a0dae3407fe",
+          "t": [
+            607.0,
+            665.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pivot around the middle of the pelvis",
+      "how": "Feel the lead hip stay where it is while the trail side comes around to it.",
+      "fixes": "Pivoting around the right hip",
+      "sources": [
+        {
+          "yt": "0IxllCJRKS4",
+          "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+          "t": [
+            625.0,
+            650.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "AthleticMotion tour-winning pro (unnamed)",
+      "what_to_see": "Rear end stays on the glass through the swing and the pressure trace unloads and reloads the lead heel.",
+      "sources": [
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            30.0,
+            112.0
+          ]
+        },
+        {
+          "yt": "M-8bk1zvTX8",
+          "ksi": "ksi_01a224ec-2dee-73f3-918f-8a0dae3407fe",
+          "t": [
+            344.0,
+            545.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom swing review)",
+      "what_to_see": "Dom calls his swing efficient: he shallows from a good top and releases while staying in posture, 'whereas most of you watching this video would have stood up'.",
+      "sources": [
+        {
+          "yt": "0ySA4F9c1UU",
+          "ksi": "ksi_01a225a2-805c-7e13-915e-87dc55ce9829",
+          "t": [
+            70.0,
+            115.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Early extends in transition, drops the club under the plane very late; flat lead wrist and a dead-shut face at the top.",
+      "sources": [
+        {
+          "yt": "Nx5UJ4LWa_o",
+          "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+          "t": [
+            0.0,
+            30.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Trail arm bends and hands lift going back; hands over the toes at the top; extends to bring the club back onto the plane.",
+      "sources": [
+        {
+          "yt": "cBpHsSdL2nY",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            0.0,
+            66.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur",
+      "what_to_see": "Pelvis thrusts toward the ball, off the tush line by 4 inches.",
+      "sources": [
+        {
+          "yt": "sYvJ-xvE3Yk",
+          "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+          "t": [
+            117.0,
+            195.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Whether to work on the extension itself.",
+      "sides": [
+        {
+          "says": "Do not fix the extension yet: it is the best response to a steep arrival. Fix the head dip, the hand lift and the steep arms first; 'stay taller' or 'keep your head still' cues give no feedback, so force it with a noodle.",
+          "sources": [
+            {
+              "yt": "a0w4OmWP17I",
+              "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+              "t": [
+                0.0,
+                60.0
+              ]
+            },
+            {
+              "yt": "cBpHsSdL2nY",
+              "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+              "t": [
+                0.0,
+                66.0
+              ]
+            },
+            {
+              "yt": "Eq2XjV__0t4",
+              "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+              "t": [
+                0.0,
+                60.0
+              ]
+            },
+            {
+              "yt": "Nx5UJ4LWa_o",
+              "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+              "t": [
+                0.0,
+                40.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "The move starts in the takeaway (pivoting around the right hip). The coach cannot recall an early extender who did not start it in the backswing, or one who recovered from it. Train the pivot itself.",
+          "sources": [
+            {
+              "yt": "0IxllCJRKS4",
+              "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+              "t": [
+                395.0,
+                490.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "How to hold the hips back.",
+      "sides": [
+        {
+          "says": "Keep the butt on the line; the early-extension fix is to stay in posture.",
+          "sources": [
+            {
+              "yt": "Nx5UJ4LWa_o",
+              "ksi": "ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016",
+              "t": [
+                0.0,
+                40.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Over-holding the hips in an 'awkward position' is the common wrong turn. Let the knees switch and let the right side of the rear end leave the wall so the right leg can get into the hitting area.",
+          "sources": [
+            {
+              "yt": "Vxd63khryuU",
+              "ksi": "ksi_01a224eb-eece-7a12-ad31-a0b1394ad13b",
+              "t": [
+                0.0,
+                32.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Keeping weight in the heels all swing to avoid early extension is a mistake; a heel-to-toe pressure pattern is wanted, but not a push into the back of the right heel.",
+          "sources": [
+            {
+              "yt": "vxfz1bi-MNo",
+              "ksi": "ksi_01a225a2-74ef-7672-9746-ff84704af373",
+              "t": [
+                114.0,
+                150.0
+              ]
+            },
+            {
+              "yt": "vxfz1bi-MNo",
+              "ksi": "ksi_01a225a2-74ef-7672-9746-ff84704af373",
+              "t": [
+                699.0,
+                735.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "head_movement",
+    "spinning_out_hips",
+    "hip_slide_in_downswing",
+    "hanging_back",
+    "flipping_at_impact",
+    "steep_downswing",
+    "losing_posture_in_backswing",
+    "shallowing_done_right"
+  ],
+  "evidence": {
+    "videos": 12,
+    "channels": [
+      "DomCaminitiGolf",
+      "AthleticMotionGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

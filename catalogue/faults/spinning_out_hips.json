@@ -1,0 +1,480 @@
+{
+  "slug": "spinning_out_hips",
+  "name": "Spinning out the hips",
+  "aliases": [
+    "spin out",
+    "spinning",
+    "rotating from the top",
+    "spinning the lower body",
+    "getting quick from the top",
+    "hip launch (AthleticMotion)"
+  ],
+  "what_it_is": "The lower body starts rotating open from the top before pressure and mass have gone into the lead side, so the hands, arms and club are left stuck behind. Dom says the club then comes down steep, drops under the plane, and the golfer stalls and throws the trail hand.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5"
+      ],
+      "line_or_measure": "Hand height when the thighs (hip line) reach square to the target line.",
+      "in_our_points": "hand_height_above_hips at the first frame where the hip line is square (hip width in the image is at its widest, or hip tilt/turn crosses square). Shoulder level vs belt level in coach terms.",
+      "good": "Hands 'closer to the level of your belt' when the thighs reach square (Dom). AthleticMotion's pro has hands at least belt high and usually below when the hips level out.",
+      "fault": "Hands 'at the level of your shoulder' when the thighs are square: arms did not get back down in front of the body.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "b850L1jbcDI",
+          "ksi": "ksi_01a225a1-bc77-7920-94fa-4e953bfaa73b",
+          "t": [
+            37.0,
+            66.0
+          ]
+        },
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            30.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            329.0,
+            395.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Order of pelvis motion: pressure and pelvis shift toward the lead foot first, then rotation. The spinner rotates straight away.",
+      "in_our_points": "pelvis_sway_toward_target at P5 (small) together with hip turn already open (hip width ratio widening before the sway). Pressure itself is not measurable.",
+      "good": "'Shift into your lead side' with weight on the lead foot, then drop the hands and arms in front of the belt-loop stick. Bryce: transfer the energy into the lead leg before the shoulders open or the hands drop.",
+      "fault": "'Spin out those hips extremely fast' in transition; 'you are just going to spin right away'.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "3qPIxrFY9Nk",
+          "ksi": "ksi_01a224eb-8537-73c0-9c82-f532aadb4ff3",
+          "t": [
+            0.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            26.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "UvvFbJvHR8I",
+          "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+          "t": [
+            178.0,
+            200.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Whole-body rotation from the top: trail leg kicks out, trail heel comes off the ground, body too open before impact and standing out of posture.",
+      "in_our_points": "right_ankle y rise from P5 to P7 (face-on); hip turn angle at P7; spine_angle change from P1 (DTL).",
+      "good": "Back stays facing the target longer as the hands drop; impact bag swivels out to the right of the object.",
+      "fault": "'Trail leg is kicking out. Trail heel's coming completely off of the ground, and right before impact your entire body is too open, you've stood up and out of your posture.'",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            0.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Club side: shaft points inside the ball and the club stays on top of the original plane, then drops under.",
+      "in_our_points": "Needs src/club.py: shaft line vs address plane line at P5/P6.",
+      "good": "Club shallows back onto the original plane as the golfer shifts into the lead side.",
+      "fault": "'Stay a little bit more on top of the original plane... throw this club head outside of your hands.'",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            36.0,
+            98.0
+          ]
+        },
+        {
+          "yt": "3qPIxrFY9Nk",
+          "ksi": "ksi_01a224eb-8537-73c0-9c82-f532aadb4ff3",
+          "t": [
+            0.0,
+            30.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Steep arrival, club drops under the plane, hard to time, shots start left and go left; spinners stall and flip.",
+      "sources": [
+        {
+          "yt": "3qPIxrFY9Nk",
+          "ksi": "ksi_01a224eb-8537-73c0-9c82-f532aadb4ff3",
+          "t": [
+            0.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            36.0,
+            98.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hands left behind means the golfer must stall and throw the trail hand to square the club.",
+      "sources": [
+        {
+          "yt": "b850L1jbcDI",
+          "ksi": "ksi_01a225a1-bc77-7920-94fa-4e953bfaa73b",
+          "t": [
+            37.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion says the same launch of the right hip straight at the ball 'usually comes down this way and gets really steep'.",
+      "sources": [
+        {
+          "yt": "nMa2LJbhCJE",
+          "ksi": "ksi_01a225a2-0da6-7d00-bd55-f7e797b2178c",
+          "t": [
+            346.0,
+            372.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Hands lift going back, so the golfer lacks stored energy; the lower body spins to make up for it.",
+      "sources": [
+        {
+          "yt": "Eq2XjV__0t4",
+          "ksi": "ksi_01a225a3-c918-70f0-8653-fcf6473fa9ea",
+          "t": [
+            0.0,
+            30.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hip rotation chosen as the first move down instead of a weight shift. Bryce: 'don't start your hips in the down swing until your back swing is completely finished at the top', and move energy fully into the lead leg before the shoulders open or the hands drop.",
+      "sources": [
+        {
+          "yt": "3qPIxrFY9Nk",
+          "ksi": "ksi_01a224eb-8537-73c0-9c82-f532aadb4ff3",
+          "t": [
+            24.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "rvMBQ4S45Zs",
+          "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+          "t": [
+            20.0,
+            34.0
+          ]
+        },
+        {
+          "yt": "UvvFbJvHR8I",
+          "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+          "t": [
+            178.0,
+            200.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Left hip blocks: it fails to get 'deeper than where it started', so the right hip launches at the ball.",
+      "sources": [
+        {
+          "yt": "nMa2LJbhCJE",
+          "ksi": "ksi_01a225a2-0da6-7d00-bd55-f7e797b2178c",
+          "t": [
+            318.0,
+            400.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Belt-loop stick with a water bottle under the lead foot",
+      "how": "Stick down the belt loops, go to the top, shift into the lead side (smash the bottle), then drop hands and arms down in front of the stick; spinners spin the stick out.",
+      "fixes": "Spinning instead of shifting",
+      "sources": [
+        {
+          "yt": "3qPIxrFY9Nk",
+          "ksi": "ksi_01a224eb-8537-73c0-9c82-f532aadb4ff3",
+          "t": [
+            24.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "4USLLa9Xi_Y",
+          "ksi": "ksi_01a225a2-8446-7710-a700-ff15f6914abf",
+          "t": [
+            24.0,
+            70.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick down the shaft, shift then drop",
+      "how": "Stick along the 7-iron shaft; shift into the lead side, drop the hands down in front of the stick; slow 50-100 yd shots first.",
+      "fixes": "Hands stuck behind",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            57.0,
+            95.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Impact bag swivelled to the right",
+      "how": "Bag where the ball would be, an object in front; at the top pump hands and arms down twice, third time run the bag out to the right. Exaggerate.",
+      "fixes": "Rotating from the top",
+      "sources": [
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            26.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "l5c5t5siGkc",
+          "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+          "t": [
+            51.0,
+            76.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "amateur (Dom swing review)",
+      "what_to_see": "Shifts weight into the lead side and rotates while staying in posture; releases down the plane.",
+      "sources": [
+        {
+          "yt": "0ySA4F9c1UU",
+          "ksi": "ksi_01a225a2-805c-7e13-915e-87dc55ce9829",
+          "t": [
+            70.0,
+            115.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Back foot kicks out, trail heel off the ground, body too open before impact.",
+      "sources": [
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            0.0,
+            26.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Thighs square with hands at shoulder level; manageable because the club is later dropped onto the plane.",
+      "sources": [
+        {
+          "yt": "b850L1jbcDI",
+          "ksi": "ksi_01a225a1-bc77-7920-94fa-4e953bfaa73b",
+          "t": [
+            37.0,
+            72.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "How open the hips should be at impact.",
+      "sides": [
+        {
+          "says": "A spinning golfer is 'too open' before impact and stands out of posture; fix the order (shift first).",
+          "sources": [
+            {
+              "yt": "OzwHHEFWDcY",
+              "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+              "t": [
+                0.0,
+                26.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "The common fault is not enough hip opening: the left hip is a blocker. One golfer's hips went from 18 to 33 degrees open at impact and he gained nine mph; a pro was 'twice as open' as the amateur at impact.",
+          "sources": [
+            {
+              "yt": "nMa2LJbhCJE",
+              "ksi": "ksi_01a225a2-0da6-7d00-bd55-f7e797b2178c",
+              "t": [
+                318.0,
+                345.0
+              ]
+            },
+            {
+              "yt": "0IxllCJRKS4",
+              "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+              "t": [
+                485.0,
+                500.0
+              ]
+            },
+            {
+              "yt": "0IxllCJRKS4",
+              "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+              "t": [
+                785.0,
+                845.0
+              ]
+            },
+            {
+              "yt": "V9aci4kWn-A",
+              "ksi": "ksi_01a225a2-e524-7322-86ad-5d7f784f7486",
+              "t": [
+                490.0,
+                556.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Is rotation itself the problem.",
+      "sides": [
+        {
+          "says": "Dom: 'Stop rotating' from the top; make the club shallow first.",
+          "sources": [
+            {
+              "yt": "OzwHHEFWDcY",
+              "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+              "t": [
+                0.0,
+                100.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "The pro's rotation is continuous: shift, rotate, shift, rotate; the pelvis keeps turning while it shifts.",
+          "sources": [
+            {
+              "yt": "0IxllCJRKS4",
+              "ksi": "ksi_01a2259e-2cc7-7a22-8cd4-7edda846501c",
+              "t": [
+                570.0,
+                628.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "early_extension",
+    "hip_slide_in_downswing",
+    "hanging_back",
+    "flipping_at_impact",
+    "steep_downswing",
+    "upper_body_starting_the_downswing"
+  ],
+  "evidence": {
+    "videos": 15,
+    "channels": [
+      "DomCaminitiGolf",
+      "AthleticMotionGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "medium"
+  }
+}

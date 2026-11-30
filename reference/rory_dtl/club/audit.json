@@ -1,0 +1,1637 @@
+{
+ "clip": "rory_dtl",
+ "events": {
+  "P1": 15,
+  "P2": 36,
+  "P3": 54,
+  "P4": 77,
+  "P5": 97,
+  "P6": 104,
+  "P7": 108
+ },
+ "how": "Every frame P1..P7 viewed on contact sheets (left: frame with grip=cyan ring, head=red ring, shaft line; right: zoom on the head ring). right = ring on the clubhead (for rory_dtl the tracker point is the hosel/heel, counted right); wrong = ring off the head; cant_see = head blurred, faded, hidden or out of frame. backswing = P1..P4 inclusive, downswing = P4+1..P7.",
+ "counts": {
+  "backswing": {
+   "right": 39,
+   "wrong": 1,
+   "cant_see": 23
+  },
+  "downswing": {
+   "right": 28,
+   "cant_see": 3
+  }
+ },
+ "frames": [
+  {
+   "frame": 15,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    911.7,
+    1657.4
+   ],
+   "tracker_grip": [
+    613.2,
+    1200.0
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 16,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    913.7,
+    1661.8
+   ],
+   "tracker_grip": [
+    615.0,
+    1201.5
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 17,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    913.9,
+    1661.9
+   ],
+   "tracker_grip": [
+    617.3,
+    1201.3
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 18,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    913.5,
+    1661.6
+   ],
+   "tracker_grip": [
+    618.9,
+    1200.9
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 19,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    913.1,
+    1660.4
+   ],
+   "tracker_grip": [
+    621.7,
+    1200.9
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 20,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    911.0,
+    1657.8
+   ],
+   "tracker_grip": [
+    623.2,
+    1199.7
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 21,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    908.8,
+    1654.3
+   ],
+   "tracker_grip": [
+    626.1,
+    1199.2
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 22,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    912.1,
+    1661.2
+   ],
+   "tracker_grip": [
+    627.6,
+    1196.7
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 23,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    915.0,
+    1664.0
+   ],
+   "tracker_grip": [
+    629.2,
+    1193.1
+   ],
+   "sheet": "audit_01.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 24,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "wrong",
+   "note": "marker on the ball; head is above and to the right",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    916.5,
+    1668.8
+   ],
+   "tracker_grip": [
+    629.5,
+    1188.3
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 25,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    884.0,
+    1583.9
+   ],
+   "tracker_grip": [
+    630.2,
+    1183.3
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 26,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    874.6,
+    1558.0
+   ],
+   "tracker_grip": [
+    630.9,
+    1176.8
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 27,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    863.3,
+    1530.1
+   ],
+   "tracker_grip": [
+    631.3,
+    1169.0
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 28,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    848.4,
+    1493.7
+   ],
+   "tracker_grip": [
+    630.3,
+    1157.8
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 29,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    832.9,
+    1454.7
+   ],
+   "tracker_grip": [
+    629.5,
+    1147.3
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 30,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    815.8,
+    1411.7
+   ],
+   "tracker_grip": [
+    627.7,
+    1134.1
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 31,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    797.9,
+    1365.2
+   ],
+   "tracker_grip": [
+    625.6,
+    1118.7
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 32,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    773.4,
+    1305.0
+   ],
+   "tracker_grip": [
+    622.9,
+    1101.6
+   ],
+   "sheet": "audit_02.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 33,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    748.8,
+    1244.6
+   ],
+   "tracker_grip": [
+    621.3,
+    1086.7
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 34,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "none",
+   "tracker_head": [
+    748.3,
+    1165.1
+   ],
+   "tracker_grip": [
+    624.5,
+    1071.5
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 35,
+   "phase_from": "P1",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "none",
+   "tracker_head": [
+    719.7,
+    1083.8
+   ],
+   "tracker_grip": [
+    624.7,
+    1050.4
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 36,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "none",
+   "tracker_head": [
+    688.4,
+    977.8
+   ],
+   "tracker_grip": [
+    640.9,
+    1030.9
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 37,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "none",
+   "tracker_head": [
+    649.5,
+    890.5
+   ],
+   "tracker_grip": [
+    637.1,
+    962.9
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 38,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "none",
+   "tracker_head": [
+    605.6,
+    798.4
+   ],
+   "tracker_grip": [
+    602.9,
+    870.0
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 39,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "none",
+   "tracker_head": [
+    568.6,
+    710.3
+   ],
+   "tracker_grip": [
+    574.5,
+    846.3
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 40,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    530.4,
+    621.8
+   ],
+   "tracker_grip": [
+    563.0,
+    826.7
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 41,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    489.9,
+    546.9
+   ],
+   "tracker_grip": [
+    555.2,
+    809.3
+   ],
+   "sheet": "audit_03.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 42,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    453.6,
+    466.3
+   ],
+   "tracker_grip": [
+    548.7,
+    790.1
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 43,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    419.7,
+    397.1
+   ],
+   "tracker_grip": [
+    543.5,
+    772.8
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 44,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    388.5,
+    326.6
+   ],
+   "tracker_grip": [
+    537.3,
+    753.5
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 45,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    366.2,
+    293.5
+   ],
+   "tracker_grip": [
+    531.8,
+    737.2
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 46,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    341.0,
+    230.4
+   ],
+   "tracker_grip": [
+    524.3,
+    715.0
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 47,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    318.3,
+    172.7
+   ],
+   "tracker_grip": [
+    517.1,
+    691.4
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 48,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    298.8,
+    122.2
+   ],
+   "tracker_grip": [
+    510.6,
+    670.3
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 49,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    272.1,
+    35.4
+   ],
+   "tracker_grip": [
+    500.5,
+    641.9
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 50,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head faded into fog/blur, only a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    268.8,
+    42.3
+   ],
+   "tracker_grip": [
+    491.6,
+    615.1
+   ],
+   "sheet": "audit_04.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 51,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    267.1,
+    31.4
+   ],
+   "tracker_grip": [
+    482.6,
+    586.9
+   ],
+   "sheet": "audit_05.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 52,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 53,
+   "phase_from": "P2",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 54,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 55,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 56,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 57,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 58,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 59,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_05.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 60,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "high",
+   "tracker_head": null,
+   "tracker_grip": [
+    418.0,
+    403.3
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 61,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "high",
+   "tracker_head": null,
+   "tracker_grip": [
+    412.3,
+    389.9
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 62,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "high",
+   "tracker_head": null,
+   "tracker_grip": [
+    407.3,
+    377.9
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 63,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_06.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 64,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "high",
+   "tracker_head": null,
+   "tracker_grip": [
+    398.2,
+    358.2
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 65,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "cant_see",
+   "note": "head above the top edge of the frame (no head position given)",
+   "tracker_confidence": "high",
+   "tracker_head": null,
+   "tracker_grip": [
+    393.9,
+    348.1
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 66,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    319.7,
+    33.1
+   ],
+   "tracker_grip": [
+    390.1,
+    340.6
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 67,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    328.4,
+    47.6
+   ],
+   "tracker_grip": [
+    385.6,
+    332.3
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 68,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    338.0,
+    62.3
+   ],
+   "tracker_grip": [
+    382.8,
+    328.4
+   ],
+   "sheet": "audit_06.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 69,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    346.4,
+    76.4
+   ],
+   "tracker_grip": [
+    379.9,
+    325.3
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 70,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    355.5,
+    90.3
+   ],
+   "tracker_grip": [
+    378.0,
+    323.6
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 71,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    363.3,
+    103.6
+   ],
+   "tracker_grip": [
+    375.6,
+    323.3
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 72,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    370.1,
+    115.9
+   ],
+   "tracker_grip": [
+    374.0,
+    322.9
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 73,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    378.0,
+    129.4
+   ],
+   "tracker_grip": [
+    373.0,
+    321.0
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 74,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    384.7,
+    142.7
+   ],
+   "tracker_grip": [
+    372.0,
+    320.0
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 75,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    388.2,
+    148.1
+   ],
+   "tracker_grip": [
+    370.9,
+    319.9
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 76,
+   "phase_from": "P3",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    391.0,
+    155.9
+   ],
+   "tracker_grip": [
+    370.4,
+    321.1
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 77,
+   "phase_from": "P4",
+   "segment": "backswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    393.9,
+    161.2
+   ],
+   "tracker_grip": [
+    368.3,
+    325.4
+   ],
+   "sheet": "audit_07.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 78,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    395.3,
+    167.1
+   ],
+   "tracker_grip": [
+    367.6,
+    327.8
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 79,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    395.2,
+    169.6
+   ],
+   "tracker_grip": [
+    366.6,
+    331.8
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 80,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    394.9,
+    172.4
+   ],
+   "tracker_grip": [
+    365.1,
+    334.5
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 81,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    392.9,
+    174.2
+   ],
+   "tracker_grip": [
+    364.0,
+    339.6
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 82,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    389.7,
+    175.0
+   ],
+   "tracker_grip": [
+    361.4,
+    343.0
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 83,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    384.9,
+    174.1
+   ],
+   "tracker_grip": [
+    359.1,
+    347.9
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 84,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    379.0,
+    170.6
+   ],
+   "tracker_grip": [
+    357.5,
+    351.7
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 85,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    371.7,
+    167.7
+   ],
+   "tracker_grip": [
+    355.3,
+    358.0
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 86,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    363.6,
+    164.4
+   ],
+   "tracker_grip": [
+    354.0,
+    368.1
+   ],
+   "sheet": "audit_08.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 87,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    354.5,
+    160.1
+   ],
+   "tracker_grip": [
+    351.8,
+    375.2
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 88,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    343.1,
+    154.7
+   ],
+   "tracker_grip": [
+    350.7,
+    385.9
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 89,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    331.0,
+    149.8
+   ],
+   "tracker_grip": [
+    351.0,
+    399.2
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 90,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    317.8,
+    145.3
+   ],
+   "tracker_grip": [
+    351.7,
+    413.8
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 91,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    303.7,
+    143.1
+   ],
+   "tracker_grip": [
+    354.7,
+    431.1
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 92,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    287.8,
+    138.1
+   ],
+   "tracker_grip": [
+    358.7,
+    455.3
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 93,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    271.0,
+    135.7
+   ],
+   "tracker_grip": [
+    363.6,
+    483.9
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 94,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    254.1,
+    135.8
+   ],
+   "tracker_grip": [
+    370.6,
+    514.5
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 95,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    237.3,
+    139.6
+   ],
+   "tracker_grip": [
+    379.7,
+    548.5
+   ],
+   "sheet": "audit_09.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 96,
+   "phase_from": "P4",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    222.6,
+    150.1
+   ],
+   "tracker_grip": [
+    391.8,
+    591.1
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 97,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    210.3,
+    166.8
+   ],
+   "tracker_grip": [
+    414.3,
+    654.6
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 98,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    201.7,
+    193.2
+   ],
+   "tracker_grip": [
+    437.0,
+    715.6
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 99,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    200.6,
+    236.3
+   ],
+   "tracker_grip": [
+    462.3,
+    778.5
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 4
+  },
+  {
+   "frame": 100,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    211.4,
+    306.4
+   ],
+   "tracker_grip": [
+    490.1,
+    843.5
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 5
+  },
+  {
+   "frame": 101,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    243.0,
+    418.3
+   ],
+   "tracker_grip": [
+    513.5,
+    898.8
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 6
+  },
+  {
+   "frame": 102,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "cant_see",
+   "note": "head blurred into a ghost above the shaft end",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    283.3,
+    538.4
+   ],
+   "tracker_grip": [
+    532.3,
+    944.8
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 7
+  },
+  {
+   "frame": 103,
+   "phase_from": "P5",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    345.8,
+    691.3
+   ],
+   "tracker_grip": [
+    543.3,
+    984.7
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 8
+  },
+  {
+   "frame": 104,
+   "phase_from": "P6",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    435.5,
+    832.0
+   ],
+   "tracker_grip": [
+    535.9,
+    1007.0
+   ],
+   "sheet": "audit_10.jpg",
+   "cell": 9
+  },
+  {
+   "frame": 105,
+   "phase_from": "P6",
+   "segment": "downswing",
+   "mark": "cant_see",
+   "note": "blur at impact, no head position given",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_11.jpg",
+   "cell": 1
+  },
+  {
+   "frame": 106,
+   "phase_from": "P6",
+   "segment": "downswing",
+   "mark": "cant_see",
+   "note": "blur at impact, no head position given",
+   "tracker_confidence": "none",
+   "tracker_head": null,
+   "tracker_grip": null,
+   "sheet": "audit_11.jpg",
+   "cell": 2
+  },
+  {
+   "frame": 107,
+   "phase_from": "P6",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    791.6,
+    1513.6
+   ],
+   "tracker_grip": [
+    634.3,
+    1182.1
+   ],
+   "sheet": "audit_11.jpg",
+   "cell": 3
+  },
+  {
+   "frame": 108,
+   "phase_from": "P7",
+   "segment": "downswing",
+   "mark": "right",
+   "note": "",
+   "tracker_confidence": "high",
+   "tracker_head": [
+    877.2,
+    1650.3
+   ],
+   "tracker_grip": [
+    635.3,
+    1195.9
+   ],
+   "sheet": "audit_11.jpg",
+   "cell": 4
+  }
+ ]
+}

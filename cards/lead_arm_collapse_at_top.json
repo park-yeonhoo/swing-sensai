@@ -1,0 +1,127 @@
+{
+ "slug": "lead_arm_collapse_at_top",
+ "work": {
+  "rank": "P4 Top · front view",
+  "title": "Your lead arm bends a lot at the top",
+  "lede": "Your lead arm bends a lot at the top. Rory's stays almost straight.",
+  "measure": {
+   "v": "{you_deg}°",
+   "u": "elbow angle at the top (180° is straight) · Rory {rory_deg}°"
+  },
+  "badges": [
+   {
+    "cls": "sev-high",
+    "text": "Work on this"
+   },
+   {
+    "cls": "conf-med",
+    "text": "Fairly sure: the front view makes arms look a bit more bent"
+   }
+  ],
+  "image": {
+   "asset": "p4_keypoints",
+   "alt": "Body points at the top, lead arm bent"
+  },
+  "sowhat": [
+   "<p>We found no coach in our library who says a bent lead arm at the top costs you distance or accuracy by itself. They say the bend is a symptom: it usually comes from pulling your hand across your chest with the arm. <i>Clip 1</i></p>",
+   "<p><b>Try:</b> feel your lead shoulder blade slide forward around your chest, as tour players do, so the arm doesn't need to bend. Watch the shoulder in the loop below: the arm keeps its shape while the shoulder carries it across the chest. <i>Clip 2</i></p>"
+  ],
+  "loop": {
+   "video": "arm_blade_loop.mp4",
+   "poster": "arm_blade_loop.jpg",
+   "label": "Coach's 3D body model: the arm swings across the chest while the shoulder blade slides forward",
+   "caption": "A coach's 3D body model of the move · AthleticMotionGolf, 5:30 · full clip under Coach clips",
+   "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+   "ts": 330,
+   "dur": 5.6
+  },
+  "sowhat_after": [
+   "<p><b>But don't force it straight.</b> A 2-handicap who did shrugged his lead shoulder, which the coach calls a big killer for clubhead speed. Golfers with a thick chest or short arms often can't keep it straight. <i>Clips 3 and 4</i></p>"
+  ],
+  "compare": {
+   "image": "cmp_fo_P4",
+   "alt": "You and Rory at the top, front view",
+   "label": "You vs Rory · same view",
+   "verdict": "Rory's lead arm is about {gap_deg}° straighter than yours at the top."
+  },
+  "clips_title": "Coach clips &amp; what to try",
+  "clips": [
+   {
+    "id": "arm_break",
+    "label": "Clip 1.",
+    "text": "When golfers pull the hand across the chest using the arm, the elbow breaks down. That is very common.",
+    "channel": "AthleticMotionGolf",
+    "video": "Pros vs Ams: Shoulder Rotation and Arm Depth",
+    "t": "5:08",
+    "yt": "hjyGU-9bgf8",
+    "ts": 308,
+    "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+    "dur": 19.5
+   },
+   {
+    "id": "arm_blade",
+    "label": "Clip 2.",
+    "text": "Pros move the hand across the chest with no arm movement at all. The shoulder blade slides forward, away from the spine.",
+    "channel": "AthleticMotionGolf",
+    "video": "Pros vs Ams: Shoulder Rotation and Arm Depth",
+    "t": "5:28",
+    "yt": "hjyGU-9bgf8",
+    "ts": 326.4,
+    "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+    "dur": 21
+   },
+   {
+    "id": "arm_shrug",
+    "label": "Clip 3.",
+    "text": "The amateur who tries to keep his lead arm straight through impact shrugs his lead shoulder, a big speed killer.",
+    "channel": "AthleticMotionGolf",
+    "video": "Left Arm Bend: Pros vs Ams",
+    "t": "3:02",
+    "yt": "HF4qSlVgvKs",
+    "ts": 176,
+    "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+    "dur": 16.5
+   },
+   {
+    "id": "arm_limit",
+    "label": "Clip 4.",
+    "text": "Golfers with a lot of mass between the shoulders, or shorter arms, find a straight lead arm very hard. There is a limit to it; the arms only go up and across a little.",
+    "channel": "AthleticMotionGolf",
+    "video": "This Is Why Your Backswing Gets Stuck!",
+    "t": "0:56",
+    "yt": "SX5o-W5IwAc",
+    "ts": 56,
+    "ksi": "ksi_01a224eb-8bf9-7453-97b9-7998a9c00f18",
+    "dur": 26
+   },
+   {
+    "id": "arm_pro",
+    "label": "",
+    "text": "The tour winner's lead arm is dead straight when the club is parallel to the ground, bent about 5½° at the top, 6° coming down and 8° at impact.",
+    "channel": "AthleticMotionGolf",
+    "video": "Left Arm Bend: Pros vs Ams",
+    "t": "0:39",
+    "yt": "HF4qSlVgvKs",
+    "ts": 35.5,
+    "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+    "dur": 21.5
+   }
+  ],
+  "details": {
+   "note": "Elbow angle from body points on the front-view video; 180° is perfectly straight.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Lead elbow angle at the top",
+     "{you_deg}°",
+     "{rory_deg}°"
+    ]
+   ],
+   "foot": "In 3D, a tour winner's lead arm at the top is about 174°, so a front-view picture reads about 10° low for everyone. The gap is still large."
+  }
+ }
+}

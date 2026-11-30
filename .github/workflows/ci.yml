@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - name: Lint
+        run: uvx ruff@0.17.6 check .
+      # The decision tests import only NumPy and OpenCV, so CI skips the multi-GB model stack
+      # (torch, SAM 2.1, MediaPipe) that a full `uv sync` would install.
+      - name: Tests
+        run: uv run --isolated --no-project --python 3.12 --with pytest --with numpy --with opencv-python-headless pytest

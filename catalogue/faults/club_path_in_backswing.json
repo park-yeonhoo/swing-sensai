@@ -1,0 +1,642 @@
+{
+  "slug": "club_path_in_backswing",
+  "name": "Club path in the backswing (on, above or below the plane line)",
+  "aliases": [
+    "flat backswing",
+    "shallow takeaway",
+    "inside takeaway",
+    "club too far behind the hands",
+    "over-plane or under-plane takeaway",
+    "shaft pointing outside the ball halfway back",
+    "takeaway veering off the plane line"
+  ],
+  "what_it_is": "Where the clubhead travels going back, judged against a plane line on down-the-line. Dom checks that the shaft halfway back points back at the ball or slightly inside; Bryce checks whether the clubhead tracks up near the line through the ball and trail elbow, above it (over plane) or below it (under plane). The backswing plane sets up the downswing: a flat or inside path tends to come down steep, and Bryce notes many golfers' backswing is the opposite plane of their downswing.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P3",
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P3"
+      ],
+      "line_or_measure": "Dom, halfway back (shaft about parallel to the ground): draw a line along the shaft and see where it lands against the ball. His frames also show the line running through the trail forearm and bicep when it is right. His address reference is the green line from the ball through the hands.",
+      "in_our_points": "Needs src/club.py. At P2/P3 on DTL: line from the clubhead through the hands, extended to ball height; signed offset from the address clubhead (the ball) in torso lengths, positive = outside the ball (flat), at or slightly inside = good. Also the shaft's angle from horizontal against the address shaft line.",
+      "good": "the shaft pointing right back at the golf ball or slightly inside (Dom: 99.9 percent of PGA tour players); hands going right through the bicep",
+      "fault": "the shaft is pointing super shallow outside the golf ball; the club head too far behind your hands",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            0.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            12.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            6.0,
+            28.0
+          ]
+        },
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            0.0,
+            15.0
+          ]
+        },
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            145.0,
+            170.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "line_or_measure": "Bryce: on his plane line from the ball through the trail elbow at address, watch the clubhead in the takeaway and backswing. Above the line is over plane, below is under plane. A takeaway veering off the line is a sign of path trouble. He says the line should look neutral in the takeaway because that improves the path into the ball.",
+      "in_our_points": "Needs src/club.py. Clubhead perpendicular distance above or below the line through the address clubhead and right_elbow at P1, at P2, P3 and P4, in torso lengths. Needs a near-true DTL camera: elbow height and parallel to the target line, as far back as possible.",
+      "good": "takeaway neutral on the plane line; either way you don't want your swing plane to be too far in one direction or the other",
+      "fault": "takeaway veering one way or the other compared with the line; an under-plane backswing sets an over-plane downswing",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            386.0,
+            403.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            276.0,
+            299.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            130.0,
+            160.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2"
+      ],
+      "line_or_measure": "Dom: hands work inside and around the turn while the clubhead stays up and outside the hands, at about the height of the hands. A hands-inside doorframe or a stick two feet behind (end between shoulder and elbow) shows it. Too much exaggeration puts the golfer too far inside.",
+      "in_our_points": "DTL P2: clubhead y (src/club.py) against hands y (clubhead near hand height is good, clearly lower is 'too low'); hands x against the stick position (two feet behind the ball line at shoulder-to-elbow height) is not in our data. Face-on: trail elbow tucked or pulled behind (right_elbow x).",
+      "good": "hands working inside and around the turn, club head up and outside of your hands, the height of your hands",
+      "fault": "trail arm pulled in and behind, club head behind the hands and a little too low; hands working out and away, lifting up and rolling the forearms open",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            12.0,
+            75.0
+          ]
+        },
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            59.0,
+            150.0
+          ]
+        },
+        {
+          "yt": "TmVxw-_GhPM",
+          "ksi": "ksi_01a225a3-0b87-78c2-b94d-cc55bd17c6d3",
+          "t": [
+            31.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P3",
+        "P4"
+      ],
+      "line_or_measure": "Width: how far the hands are from the body at shaft parallel and at the top. Dom wants more width; AthleticMotion sets it in front of the body, not behind it; Bryce rates Bryson as having the most width at shaft parallel.",
+      "in_our_points": "Face-on P3 and P4: distance from hands (mid of wrists) to mid_shoulder in torso lengths; trail elbow angle. No coach gives a number.",
+      "good": "width: how far your hands are away from your body; arms out in front, not pulled behind",
+      "fault": "lacking width: hands very close to the body, trail arm trapped behind the body",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            35.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            24.0,
+            38.0
+          ]
+        },
+        {
+          "yt": "J3yo0-oDG1k",
+          "ksi": "ksi_01a225a1-ca68-78c2-b8fc-cedcbc8e269c",
+          "t": [
+            0.0,
+            49.0
+          ]
+        },
+        {
+          "yt": "gduwn49i71o",
+          "ksi": "ksi_01a225a0-a5ce-7312-bf37-756c443ea685",
+          "t": [
+            0.0,
+            12.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "A too-flat backswing (shaft shallow and outside the ball halfway back) wants to steepen on the way down. The golfer either releases from a steep position (pulls, banana slice) or early-extends and drops the club late.",
+      "sources": [
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            16.0,
+            63.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Many golfers' backswing plane is the opposite of the downswing plane: an over-plane downswing often comes from an under-plane backswing, so changing the backswing can fix the downswing.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            276.0,
+            299.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "If the takeaway is neutral on the plane line the path into the ball is 'drastically' improved; many path problems come from a certain takeaway.",
+      "sources": [
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            378.0,
+            403.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "When the clubhead is behind the hands and too low, the club is dumped under the plane later and the trail arm and hand are thrown.",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            12.0,
+            45.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Hands working out and away and lifting up, rolling the hands and forearms open.",
+      "sources": [
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            66.0,
+            86.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Club face wide open and the club too far behind the hands; lacking width.",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            12.0,
+            56.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Trail arm pulled in and behind the body in the takeaway.",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            12.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Shoulder turn too flat, which sucks the club in behind the golfer; the arms then lift out of sequence.",
+      "sources": [
+        {
+          "yt": "TcvdHivLJes",
+          "ksi": "ksi_01a225a2-c4ec-7a52-9e7e-b49f6fd266dc",
+          "t": [
+            77.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Not enough hip turn (about 45 degrees) and too much knee bend at setup.",
+      "sources": [
+        {
+          "yt": "FMYak3efuWc",
+          "ksi": "ksi_01a225a3-b1aa-7cb1-819c-e645404b141e",
+          "t": [
+            0.0,
+            36.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standing close to the ball makes the plane steeper; farther away, shallower.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            229.0,
+            237.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Stick two feet behind, end between shoulder and elbow",
+      "how": "DTL, stick out two feet behind you; the hands stay under the stick as the club goes back. Hitting it tells you straight away that you did it wrong.",
+      "fixes": "hands out and away; flat takeaway",
+      "sources": [
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            86.0,
+            150.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grip trainer, stick and ball between the arms",
+      "how": "Grip trainer to square the face, a stick two feet behind at hand height (do not smash it in the takeaway), a ball between the arms for width. The shaft should point slightly inside the ball at the top.",
+      "fixes": "open face, flat takeaway, no width",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            94.0,
+            168.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Doorframe drill",
+      "how": "Hands work inside the doorframe while the club head stays outside it; add a little vertical hinge so the head is at hand height. Repeat until you cannot do it wrong.",
+      "fixes": "clubhead behind and below the hands",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            43.0,
+            100.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wall drill",
+      "how": "Backside on the wall; the club head must not smash into the wall going back; at the top the back of the trail arm, hand and shaft are on the wall. A steeper takeaway with the shaft looking inside the ball.",
+      "fixes": "flat backswing with no hip turn",
+      "sources": [
+        {
+          "yt": "FMYak3efuWc",
+          "ksi": "ksi_01a225a3-b1aa-7cb1-819c-e645404b141e",
+          "t": [
+            112.0,
+            158.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Take the club to P2 and check the line",
+      "how": "Start the swing at P2 with the arm and club making a straight line toward the target (a drill Bryce sees Justin Thomas do), and check against the plane line.",
+      "fixes": "takeaway veering off the line",
+      "sources": [
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            374.0,
+            403.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stand up, remove the pivot",
+      "how": "At the top, stand up and take the chest rotation out. The arms should sit out in front of the body, not behind it.",
+      "fixes": "pulling the arms behind for depth",
+      "sources": [
+        {
+          "yt": "J3yo0-oDG1k",
+          "ksi": "ksi_01a225a1-ca68-78c2-b8fc-cedcbc8e269c",
+          "t": [
+            0.0,
+            49.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Scottie Scheffler",
+      "what_to_see": "Dom: halfway back the shaft points right back at the ball or slightly inside.",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            19.0,
+            36.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Tiger Woods, Tommy Fleetwood, Rory McIlroy",
+      "what_to_see": "Dom: lead arm matching shoulder plane, hands over heels, shaft on plane at the top, reached by working the club up the plane.",
+      "sources": [
+        {
+          "yt": "TmVxw-_GhPM",
+          "ksi": "ksi_01a225a3-0b87-78c2-b94d-cc55bd17c6d3",
+          "t": [
+            48.0,
+            59.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Adam Scott",
+      "what_to_see": "Bryce: backswing and downswing almost retrace the ball-through-trail-elbow line.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            102.0,
+            118.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Jake Knapp",
+      "what_to_see": "Bryce praises really good width with an over-plane takeaway that lets him sink into transition.",
+      "sources": [
+        {
+          "yt": "ZfMvH_TB21I",
+          "ksi": "ksi_01a224eb-94d4-7702-bb93-57bfcf98b847",
+          "t": [
+            0.0,
+            24.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Shaft pointing super shallow outside the ball halfway back, hands working out and away and rolling open; comes down steep.",
+      "sources": [
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            0.0,
+            86.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom, Over the top explained)",
+      "what_to_see": "Shaft pointing outside the ball, club face wide open, club too far behind the hands, lacking width; rolls the hands open and works the club under the plane, then spins out and comes over the top.",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            0.0,
+            76.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Trail arm pulled in behind, club head behind the hands and too low; dumps under the plane later.",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            12.0,
+            45.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Chasing depth at the top.",
+      "sides": [
+        {
+          "says": "Dom: lacking depth (hands over the toes, lead arm above shoulder plane) makes it hard to shallow; wants hands deeper over the heels.",
+          "sources": [
+            {
+              "yt": "d0ZiC9wWVXs",
+              "ksi": "ksi_01a225a1-ca1e-7ad3-82c4-39138485026b",
+              "t": [
+                0.0,
+                26.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: getting depth by pulling the trail arm behind (trail shoulder abduction) makes the arm-wrestle pull-down; arms should sit out in front.",
+          "sources": [
+            {
+              "yt": "YfvVnWwhQFc",
+              "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+              "t": [
+                663.0,
+                696.0
+              ]
+            },
+            {
+              "yt": "J3yo0-oDG1k",
+              "ksi": "ksi_01a225a1-ca68-78c2-b8fc-cedcbc8e269c",
+              "t": [
+                7.0,
+                49.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Which line the backswing is judged against.",
+      "sides": [
+        {
+          "says": "Dom: shaft extended to the ball, with the address line from the ball through the hands as the reference.",
+          "sources": [
+            {
+              "yt": "EndND0Uq2Ro",
+              "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+              "t": [
+                0.0,
+                16.0
+              ]
+            },
+            {
+              "yt": "_2eP4VLyLFc",
+              "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+              "t": [
+                12.0,
+                36.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Bryce: ball through the trail elbow at address; address shaft line is not best because of shaft droop.",
+          "sources": [
+            {
+              "yt": "acMD9ZIIp4Y",
+              "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+              "t": [
+                62.0,
+                100.0
+              ]
+            },
+            {
+              "yt": "C6vgG0vxCmk",
+              "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+              "t": [
+                150.0,
+                170.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "steep_downswing",
+    "too_shallow_or_stuck",
+    "shallowing_done_right",
+    "takeaway_club_inside",
+    "takeaway_club_outside",
+    "loss_of_width_in_takeaway"
+  ],
+  "evidence": {
+    "videos": 15,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

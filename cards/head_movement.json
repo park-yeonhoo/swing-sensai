@@ -1,0 +1,73 @@
+{
+ "slug": "head_movement",
+ "fine": {
+  "summary": "Your head drops a little at impact, like Rory's: normal.",
+  "rank": "P7 Impact · {view_name}",
+  "title": "Your head drops a little at impact",
+  "lede": "Your head ends up lower at impact than at address. Rory's does too, by about the same amount. That's normal.",
+  "measure": {
+   "v": "about {you_cm} cm",
+   "u": "({you_in} in) lower than at address · Rory about {rory_cm} cm ({rory_in} in)"
+  },
+  "badges": [
+   {
+    "cls": "ok-rory",
+    "text": "Fine (Rory does it too)"
+   }
+  ],
+  "thumb": {
+   "asset": "freeze_{view}_P7",
+   "alt": "Impact freeze, head below the address crosshair"
+  },
+  "compare": {
+   "image": "cmp_{view}_P7",
+   "alt": "You and Rory at impact",
+   "cmpimg": true,
+   "label": "You vs Rory · same view",
+   "verdict": "Rory's head drops {as_much} yours, and his chest and hips are lower at impact too. Watching the head alone is a poor test. The real test is whether your hips and chest start rising while your head keeps dropping, and we don't measure that."
+  },
+  "clips_title": "What coaches check instead",
+  "clips": [
+   {
+    "id": "head_bench",
+    "label": "",
+    "text": "Watching the pro's head on video is a poor benchmark.",
+    "channel": "AthleticMotionGolf",
+    "video": "The Correct Downswing Sequence",
+    "t": "4:20",
+    "yt": "RPVQpj5CcMk",
+    "ts": 258,
+    "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+    "dur": 19
+   },
+   {
+    "id": "head_body",
+    "label": "",
+    "text": "Coming down, the pro's body drops only a little; then his hips and chest start to rise while his head is still going down.",
+    "channel": "AthleticMotionGolf",
+    "video": "The Correct Downswing Sequence",
+    "t": "5:12",
+    "yt": "RPVQpj5CcMk",
+    "ts": 310.5,
+    "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+    "dur": 24.5
+   }
+  ],
+  "details": {
+   "note": "Heights measured from body points on the video as fractions of your shoulder-to-hip length (taken as about 50 cm): cm = fraction × 50, raw fraction in brackets; − means lower than at address.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Head height vs address, {view_name}",
+     "{you_signed_cm} cm ({you_frac_signed})",
+     "{rory_signed_cm} cm ({rory_frac_signed})"
+    ]
+   ],
+   "foot": ""
+  }
+ }
+}

@@ -1,0 +1,362 @@
+{
+  "slug": "trail_elbow_position_at_top",
+  "name": "Trail elbow position in the backswing (flying elbow / trapped behind)",
+  "aliases": [
+    "flying trail elbow",
+    "trail arm trapped behind",
+    "lawnmower move",
+    "false depth",
+    "pinned trail elbow",
+    "chicken wing in the backswing"
+  ],
+  "what_it_is": "Renamed from flying_trail_elbow. Textbook 'flying elbow' (elbow pointing out and up) is not what these coaches teach. They all warn about the opposite: the trail elbow pulled behind the body (behind the shirt seam), or too narrow and bent. Dom also warns against pinning it to the side. The good position is a bent trail arm (about 90 or less) with the elbow off the body and under the hand, tricep roughly level to the ground.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P3",
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P3"
+      ],
+      "line_or_measure": "Bryce: at lead arm parallel the trail elbow stays in front of the shirt seam. Athletic Motion: a right elbow 'way behind that shirt seam early in the takeaway' is the lawnmower move.",
+      "in_our_points": "Trail elbow x vs trail shoulder x at P3 on DTL, in torso lengths; the elbow behind the shoulder line (toward the camera-far side relative to P1) is the fault. Sign needs the DTL direction check.",
+      "good": "Bryce: trail elbow 'in front of my shirt seam' at P3. Plane line drawn from the ball through the trail elbow at address, clubhead traces it back and down.",
+      "fault": "Trail elbow behind the seam: 'shoves my lead wrist angle into extreme extension, opening my clubface', shaft too vertical in the backswing, steep in the downswing (Bryce).",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            329.0,
+            352.0
+          ]
+        },
+        {
+          "yt": "jxLl6sAJgKQ",
+          "ksi": "ksi_01a225a2-a777-7940-8123-4b9efac52377",
+          "t": [
+            70.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            205.0,
+            225.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ],
+      "line_or_measure": "Athletic Motion: trail upper arm level to the ground with the elbow bend 90 degrees or less; Dom: space between elbow and side, a little connection under the armpit, not pinned.",
+      "in_our_points": "right_elbow angle shoulder-elbow-wrist at P4 (interior angle, aim at or above about 90 degrees interior, i.e. flex of 90 or less), and elbow height vs shoulder height (elbow y not far below the shoulder y).",
+      "good": "'No more bent than about ninety degrees, the vast majority of the database is ninety or less'; 'tricep area fairly level with the ground' from down the line; 'elbow bend right around ninety degrees'.",
+      "fault": "'If it gets narrow, this right arm bend gets super narrow and you pull on it, that's usually a steepener.' Dom: trail arm 'pinned' to the side and trapped behind the body.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "TKrY7PlKZgc",
+          "ksi": "ksi_01a225a0-2d64-7142-9353-2b20f0c7dc48",
+          "t": [
+            72.0,
+            110.0
+          ]
+        },
+        {
+          "yt": "TKrY7PlKZgc",
+          "ksi": "ksi_01a225a0-2d64-7142-9353-2b20f0c7dc48",
+          "t": [
+            236.0,
+            300.0
+          ]
+        },
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            940.0,
+            965.0
+          ]
+        },
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            112.0,
+            130.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: trail arm trapped behind the body at the top makes the club dump under the plane in transition, so the golfer has to throw the trail arm and trail hand.",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            26.0,
+            43.0
+          ]
+        },
+        {
+          "yt": "kuHasK2ghIE",
+          "ksi": "ksi_01a225a3-5e65-7be3-8f5f-6acaf462e9e3",
+          "t": [
+            40.0,
+            56.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: pulling the trail arm in and behind creates 'false depth': hands look deep but hands, arms and club are already stuck behind, so the club comes down steep.",
+      "sources": [
+        {
+          "yt": "Um01J9XaH_E",
+          "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+          "t": [
+            0.0,
+            35.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: when the arm is pulled behind there is 'not much time to get it back in place', the elbow stays up and the pull-down move starts, and the trail arm stays far from the body.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            663.0,
+            710.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bryce: elbow behind the seam opens the face and verticalises the shaft.",
+      "sources": [
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            337.0,
+            352.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Athletic Motion: under-turning, the right shoulder has not moved so the golfer pulls the right elbow behind him to get the club there.",
+      "sources": [
+        {
+          "yt": "jxLl6sAJgKQ",
+          "ksi": "ksi_01a225a2-a777-7940-8123-4b9efac52377",
+          "t": [
+            159.0,
+            200.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: chasing depth by 'overly abducting the trail shoulder'.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            663.0,
+            680.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: takeaway with the trail arm pulling in and behind and the lead arm pulled across the chest.",
+      "sources": [
+        {
+          "yt": "Um01J9XaH_E",
+          "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+          "t": [
+            0.0,
+            25.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Wall on the trail side",
+      "how": "Trail side against a wall, back of trail arm, hand and shaft near the wall at the top, keep a little space between elbow and trail side.",
+      "fixes": "trapped or pinned trail arm",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            77.0,
+            128.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ball between the forearms",
+      "how": "Bryce: a small ball between the forearms just before the elbows, full swing keeping both forearms in contact.",
+      "fixes": "elbow behind the seam",
+      "sources": [
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            381.0,
+            395.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lower the arm to reconnect, don't drive the elbow in",
+      "how": "Athletic Motion: from the top lower the right arm to reconnect the upper arm to the torso, keep it wide, do not drive the elbow in front of the body.",
+      "fixes": "narrow right arm bend",
+      "sources": [
+        {
+          "yt": "TKrY7PlKZgc",
+          "ksi": "ksi_01a225a0-2d64-7142-9353-2b20f0c7dc48",
+          "t": [
+            487.0,
+            515.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "amateur (Athletic Motion shallowing demo)",
+      "what_to_see": "Neutral top: trail elbow not too far from the side, club close to horizontal, elbow bend about 90 degrees.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            939.0,
+            965.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Trail arm pulls in and behind early, trapped behind the body at the top.",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            15.0,
+            43.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Jon Rahm (Dom's review, in his words)",
+      "what_to_see": "Dom says the trail arm is 'super trapped behind' with a bowed lead wrist and laid-off shaft.",
+      "sources": [
+        {
+          "yt": "kuHasK2ghIE",
+          "ksi": "ksi_01a225a3-5e65-7be3-8f5f-6acaf462e9e3",
+          "t": [
+            10.0,
+            56.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "How close should the trail elbow be to the body?",
+      "sides": [
+        {
+          "says": "Dom: some connection under the armpit but not pinned; keep a little space between elbow and side (think of throwing a football).",
+          "sources": [
+            {
+              "yt": "XlcbHGgbI7I",
+              "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+              "t": [
+                112.0,
+                138.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion: the elbow should be off the body so the tricep is level with the ground, and the fault is the opposite problem of a narrow, over-bent arm pulled in.",
+          "sources": [
+            {
+              "yt": "TKrY7PlKZgc",
+              "ksi": "ksi_01a225a0-2d64-7142-9353-2b20f0c7dc48",
+              "t": [
+                72.0,
+                110.0
+              ]
+            },
+            {
+              "yt": "TKrY7PlKZgc",
+              "ksi": "ksi_01a225a0-2d64-7142-9353-2b20f0c7dc48",
+              "t": [
+                236.0,
+                300.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "restricted_backswing_turn",
+    "clubface_at_top",
+    "across_the_line_or_laid_off_at_top",
+    "lead_arm_collapse_at_top",
+    "false_depth_in_backswing",
+    "loss_of_width_in_takeaway",
+    "steep_downswing"
+  ],
+  "evidence": {
+    "videos": 8,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

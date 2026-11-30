@@ -1,0 +1,76 @@
+{
+  "type": "object",
+  "properties": {
+    "content_kind": {
+      "type": "string",
+      "enum": ["fault_diagnosis", "pro_vs_amateur", "drill", "swing_breakdown", "concept_explainer", "raw_swing", "other"],
+      "granularity": "video",
+      "description": "What kind of golf instruction this whole video is."
+    },
+    "swing_topic": {
+      "type": "string",
+      "enum": ["setup_posture", "grip", "takeaway", "backswing_turn", "top_position", "transition", "shallowing", "lag", "early_extension", "over_the_top", "sway_slide", "weight_shift_pressure", "hip_rotation", "arm_structure", "clubface_control", "impact", "release", "follow_through", "tempo", "short_game", "putting", "other"],
+      "granularity": "video",
+      "description": "The main full-swing topic the video teaches or shows."
+    },
+    "swing_position": {
+      "type": "string",
+      "enum": ["P1_address", "P2_takeaway_shaft_parallel", "P3_lead_arm_parallel_back", "P4_top", "P5_lead_arm_parallel_down", "P6_shaft_parallel_down", "P7_impact", "P8_shaft_parallel_through", "P9_trail_arm_parallel_through", "P10_finish", "full_motion", "no_golfer"],
+      "granularity": "shot",
+      "description": "Which swing position the golfer is at in this shot, or full_motion if the swing plays through, or no_golfer."
+    },
+    "camera_view": {
+      "type": "string",
+      "enum": ["down_the_line", "face_on", "rear", "three_d_avatar", "talking_head", "other"],
+      "granularity": "shot",
+      "description": "Camera angle on the golfer in this shot."
+    },
+    "overlay_lines": {
+      "type": "array",
+      "items": {"type": "string", "enum": ["spine_line", "butt_line", "head_box_or_circle", "shaft_plane_line", "shoulder_plane_line", "hip_turn_box", "shoulder_turn_box", "lead_arm_line", "knee_or_shin_line", "arm_hang_line", "hand_path_trace", "club_path_trace", "arrow", "angle_number", "side_by_side_comparison", "none"]},
+      "granularity": "shot",
+      "description": "Lines, shapes and graphics drawn over the golfer in this shot."
+    },
+    "golfer_level": {
+      "type": "string",
+      "enum": ["tour_pro", "coach_demo", "amateur_student", "unknown"],
+      "granularity": "shot",
+      "description": "Who is swinging in this shot."
+    },
+    "golfer_name": {
+      "type": "string",
+      "granularity": "shot",
+      "description": "Name of the golfer if shown on screen or said, else empty."
+    },
+    "shown_as": {
+      "type": "string",
+      "enum": ["good_model", "fault_example", "before", "after", "neutral"],
+      "granularity": "shot",
+      "description": "Whether this shot presents the move as the good model to copy, as a fault, as a before or after, or neutrally."
+    },
+    "fault_named": {
+      "type": "string",
+      "granularity": "shot",
+      "modality": "audio",
+      "description": "The swing fault the coach names while this shot plays, in a few words, else empty."
+    },
+    "why_it_matters": {
+      "type": "string",
+      "granularity": "shot",
+      "modality": "audio",
+      "description": "What the coach says the move causes or prevents (ball flight, contact, consistency, injury), else empty."
+    },
+    "check_or_measure": {
+      "type": "string",
+      "granularity": "shot",
+      "modality": "audio",
+      "description": "The visual check or number the coach uses to judge the move (which line, which angle, what good looks like), else empty."
+    },
+    "drill_named": {
+      "type": "string",
+      "granularity": "shot",
+      "modality": "audio",
+      "description": "The drill or feel the coach prescribes while this shot plays, else empty."
+    }
+  }
+}

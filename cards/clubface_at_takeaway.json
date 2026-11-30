@@ -1,0 +1,37 @@
+{
+ "slug": "clubface_at_takeaway",
+ "fine": {
+  "summary": "The club face at the start of the backswing reads open, like Rory's: fine.",
+  "rank": "P2 Takeaway · side view",
+  "title": "The club face reads open at the start of the backswing",
+  "lede": "Our read says the face is open for you and for Rory. That's a rough reading, and since Rory does it too, it isn't something to work on.",
+  "measure": {
+   "v": "about {you_deg}°",
+   "u": "open from square · Rory about {rory_deg}°"
+  },
+  "badges": [
+   {
+    "cls": "ok-rory",
+    "text": "Fine (Rory does it too)"
+   }
+  ],
+  "solo": true,
+  "clips": [],
+  "details": {
+   "note": "Coaches call the face square when the club's leading edge runs parallel to your spine angle; open means it tilts toward vertical. We measure the leading edge on the clubhead and compare it with your spine line. The clubhead is small and turned away from the camera here (Rory's shaft points almost at the camera), so treat the numbers as rough.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Face vs spine angle at takeaway",
+     "+{you_deg}° open",
+     "+{rory_deg}° open"
+    ]
+   ],
+   "foot": ""
+  }
+ }
+}

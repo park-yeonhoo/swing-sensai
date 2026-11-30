@@ -1,0 +1,754 @@
+{
+  "slug": "upper_body_starting_the_downswing",
+  "name": "Upper body starting the downswing (rotating from the top)",
+  "aliases": [
+    "rotating from the top",
+    "spinning out",
+    "getting quick from the top",
+    "opening the shoulders too soon",
+    "starting down with the chest and shoulders",
+    "arm wrestling / leaving the arms up and turning",
+    "backswing and downswing as two separate events"
+  ],
+  "what_it_is": "The downswing starts with the body turning open (shoulders, chest, whole torso) instead of the pressure shifting first and the arms lowering. The shoulders open before the hands and club have dropped in front of the body, so the club stays on top of the plane and the golfer has to wait for the hands to catch up. Dom calls it rotating from the top; Bryce talks about opening the shoulders too quickly; AthleticMotion calls the amateur version using the left shoulder to drop the arms.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5"
+      ],
+      "line_or_measure": "Order of events at the change of direction. AthleticMotion measures with force plates and 3D: the ground (pressure, then the lower body) changes direction first, a fraction before the club changes direction, and the arms lowering and the club come last. Bryce reads the same as re-centering the hips before the shoulders turn.",
+      "in_our_points": "Face-on: the frame where mid-hip x first moves back toward the target after its backswing sway (pelvis_sway_toward_target in metrics.py) against the frame of the top of the backswing (hand height peak, P4). Pro pattern: the pelvis turns around before the hands reach their top. Coach gives no number.",
+      "good": "lower body starts to rotate toward the target just a fraction before the club changes direction; re-center before rotating the shoulders",
+      "fault": "parked on the right leg and the club starts down before the shifting occurs: 'it's too late'; backswing and downswing treated as two separate events",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "CXizHuAHTEA",
+          "ksi": "ksi_01a224eb-b5bc-7573-b95b-343061560a3f",
+          "t": [
+            16.0,
+            52.0
+          ]
+        },
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            30.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            150.0,
+            190.0
+          ]
+        },
+        {
+          "yt": "8P0W5A_KNOA",
+          "ksi": "ksi_01a225a1-e4d5-7661-8a32-3c55a65005f7",
+          "t": [
+            6.0,
+            21.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Bryce and Dom: how open the shoulders are when the lead foot lands and the hands drop. Bryson's shoulders are still closed at front foot strike ('nobody's shoulders are closed that long'). Dom wants the back kept facing the target while the hands, arms and club fall in front of the body.",
+      "in_our_points": "Face-on: projected shoulder width (left_shoulder to right_shoulder) against its address width, and against hip width, at P5 and P6; widening early = shoulders open. Hip width ratio the same way. Compare within one golfer, no coach number.",
+      "good": "shoulders still closed at front foot strike; keep your back facing the target as you shift into your lead side",
+      "fault": "rotating immediately: the lower body spins out fast, hands, arms and club stuck behind; opening the shoulders too quickly brings the hands over plane",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "gduwn49i71o",
+          "ksi": "ksi_01a225a0-a5ce-7312-bf37-756c443ea685",
+          "t": [
+            12.0,
+            23.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            296.0,
+            310.0
+          ]
+        },
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            0.0,
+            26.0
+          ]
+        },
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            32.0,
+            56.0
+          ]
+        },
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            0.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "AthleticMotion trace of the left shoulder: in the pro the left shoulder travels down while the arms lower on their own; in the amateur the arrow turns up and the left shoulder pops up to drop the arms, upper left arm pinned to the chest, shoulder above the ear line at impact.",
+      "in_our_points": "Face-on P4 to P7: left_shoulder y (up is positive) against its P4 value; distance from left_shoulder to the head/ear point; shoulder_tilt_deg (metrics.py). Rising lead shoulder = fault.",
+      "good": "the pro is dropping the arms as he lowers that left shoulder; arms come out from under the bill of his cap sooner",
+      "fault": "using the left shoulder to drop the arms: pop that left shoulder up; upper arm stays pinned across the chest",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            94.0,
+            130.0
+          ]
+        },
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            180.0,
+            290.0
+          ]
+        },
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            300.0,
+            350.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Dom's consequence check of spinning out: the hips move in toward the ball, the golfer stands up and out of posture, the head moves up, the trail heel comes off the ground and the body is too open before impact.",
+      "in_our_points": "DTL: mid_hip_dx_toward_ball, trail_hip_dx_toward_ball, head_dy_up and spine_angle_deg from metrics.py at P5, P6, P7 against P1. See early_extension for the numbers.",
+      "good": "hands, arms and club back down in front of your body with posture kept",
+      "fault": "hips move in toward the ball, stall rotation, head moves up and out of posture",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            4.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            7.0,
+            26.0
+          ]
+        },
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            19.0,
+            32.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "The club stays on top of the plane; the golfer has to wait for the hands, arms and club to catch up, stalls rotation, the hips move toward the ball and the face rotates a lot through impact.",
+      "sources": [
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            4.0,
+            32.0
+          ]
+        },
+        {
+          "yt": "-6LfLfy_pt0",
+          "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+          "t": [
+            24.0,
+            36.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Opening the shoulders too quickly at the top brings the hands over the plane line to start the downswing.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            296.0,
+            310.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Amateurs who use the left shoulder to drop the arms show big hooks and blocks, and the left arm holds on while the shoulder blocks rotation.",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            254.0,
+            266.0
+          ]
+        },
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            338.0,
+            350.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "An over-rotated top plus the same 0.23 s downswing means much more work: the amateur finished late, with a late slide and a rapidly straightening right elbow.",
+      "sources": [
+        {
+          "yt": "ClWzOq4YJSU",
+          "ksi": "ksi_01a225a0-9414-7a71-90d2-cc1f4086ac87",
+          "t": [
+            100.0,
+            232.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Strong chest and shoulder muscles used to create speed in transition; they are strong but slow and keep the club on top of the original plane.",
+      "sources": [
+        {
+          "yt": "s6x7fXMDXTY",
+          "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+          "t": [
+            50.0,
+            66.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hands and arms high with a lead arm above shoulder plane and a flat lower body: spinning is the only thing left once the hands beeline down.",
+      "sources": [
+        {
+          "yt": "-6LfLfy_pt0",
+          "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+          "t": [
+            0.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            3.0,
+            32.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Getting quick from the top (running off the arms at the top, shortening the backswing, looping the hands behind you).",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            0.0,
+            32.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            27.0,
+            66.0
+          ]
+        },
+        {
+          "yt": "NE29tIb2D8w",
+          "ksi": "ksi_01a225a3-23b9-7d93-8e77-484e28a8f505",
+          "t": [
+            0.0,
+            28.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Trying to get more turn in the backswing, so the top is over-rotated and the downswing has more to undo.",
+      "sources": [
+        {
+          "yt": "ClWzOq4YJSU",
+          "ksi": "ksi_01a225a0-9414-7a71-90d2-cc1f4086ac87",
+          "t": [
+            100.0,
+            160.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The 'stay connected' idea: arms and chest overly intact, so the left shoulder has to pop up to get the club down.",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            180.0,
+            215.0
+          ]
+        },
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            380.0,
+            398.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Thinking back and down are two separate events, parked on the right leg until the club stops.",
+      "sources": [
+        {
+          "yt": "RPVQpj5CcMk",
+          "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+          "t": [
+            30.0,
+            70.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Bag swivel",
+      "how": "Impact bag or duffle bag where the ball would be, a stick in front. Swivel the bag out to the right. Go to the top, pump the hands and arms down twice and run the bag right on the third. Dom does not mind if it is too shallow because speed will bring the spin back.",
+      "fixes": "spinning from the top",
+      "sources": [
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            32.0,
+            56.0
+          ]
+        },
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            36.0,
+            98.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick two feet behind, above the hands",
+      "how": "On DTL swing under the stick; coming down over it breaks it.",
+      "fixes": "rotating from the top",
+      "sources": [
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            58.0,
+            84.0
+          ]
+        },
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            79.0,
+            104.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tap and whack",
+      "how": "Lead foot against a wall; tap the wall at the top, then whack the bag. Slow to start. Moves the thought from shortening the backswing to when to start down.",
+      "fixes": "getting quick from the top",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            38.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "NE29tIb2D8w",
+          "ksi": "ksi_01a225a3-23b9-7d93-8e77-484e28a8f505",
+          "t": [
+            39.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            67.0,
+            122.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Square shoulders and aim sticks",
+      "how": "Alignment sticks down: one aimed at the target with the club face, one with feet, knees, hips and shoulders parallel to the target line. Soften the trail arm.",
+      "fixes": "open shoulders in the setup feeding the spin",
+      "sources": [
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            32.0,
+            79.0
+          ]
+        },
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            17.0,
+            35.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Bryson DeChambeau",
+      "what_to_see": "Hips already re-centered at lead arm parallel; at front foot strike his shoulders are still closed; trail elbow tucked in.",
+      "sources": [
+        {
+          "yt": "gduwn49i71o",
+          "ksi": "ksi_01a225a0-a5ce-7312-bf37-756c443ea685",
+          "t": [
+            0.0,
+            26.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Joey Cold Cuts",
+      "what_to_see": "Re-centers before rotating the shoulders to start down, so the hands drop under plane and he swings in-to-out.",
+      "sources": [
+        {
+          "yt": "8P0W5A_KNOA",
+          "ksi": "ksi_01a225a1-e4d5-7661-8a32-3c55a65005f7",
+          "t": [
+            6.0,
+            21.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Jake Knapp",
+      "what_to_see": "Sinks into the transition using the ground, then drops the club under plane and turns.",
+      "sources": [
+        {
+          "yt": "ZfMvH_TB21I",
+          "ksi": "ksi_01a224eb-94d4-7702-bb93-57bfcf98b847",
+          "t": [
+            15.0,
+            30.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "AthleticMotion tour pro (unnamed)",
+      "what_to_see": "Left shoulder travels down and forward into the lead leg; lowers the arms independently; arms slide down the chest.",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            100.0,
+            260.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "two amateurs (Dom reviews)",
+      "what_to_see": "Rotate the whole body from the top: trail leg kicks out, trail heel off the ground, body too open at impact, stands out of posture.",
+      "sources": [
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            0.0,
+            32.0
+          ]
+        },
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            0.0,
+            28.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (AthleticMotion timing video)",
+      "what_to_see": "Big extra turn at the top, right elbow collapsed, club across the line; impact comes when the pro has finished the swing.",
+      "sources": [
+        {
+          "yt": "ClWzOq4YJSU",
+          "ksi": "ksi_01a225a0-9414-7a71-90d2-cc1f4086ac87",
+          "t": [
+            100.0,
+            232.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "When rotation starts.",
+      "sides": [
+        {
+          "says": "Dom: never rotate from the top. Shift into the lead side, keep the back facing the target, and let the hands fall; rotate after.",
+          "sources": [
+            {
+              "yt": "doZNMN2Uchs",
+              "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+              "t": [
+                32.0,
+                56.0
+              ]
+            },
+            {
+              "yt": "-6LfLfy_pt0",
+              "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+              "t": [
+                53.0,
+                82.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: the lower body starts to rotate toward the target just a fraction before the club changes direction; there is some rotation of pelvis and torso along with the pressure shift, and the club start down last.",
+          "sources": [
+            {
+              "yt": "CXizHuAHTEA",
+              "ksi": "ksi_01a224eb-b5bc-7573-b95b-343061560a3f",
+              "t": [
+                43.0,
+                52.0
+              ]
+            },
+            {
+              "yt": "RPVQpj5CcMk",
+              "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+              "t": [
+                356.0,
+                375.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Which body part leads the fault.",
+      "sides": [
+        {
+          "says": "Dom: the lower body spins out fast and the trail shoulder stays high.",
+          "sources": [
+            {
+              "yt": "doZNMN2Uchs",
+              "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+              "t": [
+                4.0,
+                20.0
+              ]
+            },
+            {
+              "yt": "l5c5t5siGkc",
+              "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+              "t": [
+                18.0,
+                40.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Bryce: the shoulders open too quickly at the top; Bryson's shoulders stay closed at front foot strike.",
+          "sources": [
+            {
+              "yt": "acMD9ZIIp4Y",
+              "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+              "t": [
+                296.0,
+                310.0
+              ]
+            },
+            {
+              "yt": "gduwn49i71o",
+              "ksi": "ksi_01a225a0-a5ce-7312-bf37-756c443ea685",
+              "t": [
+                12.0,
+                23.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: the upper body fault is the left shoulder popping up and arms pinned to the chest; the body concepts (rotate only, shift only) are steepeners without arm movement.",
+          "sources": [
+            {
+              "yt": "h66RmoC9lxc",
+              "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+              "t": [
+                180.0,
+                215.0
+              ]
+            },
+            {
+              "yt": "YfvVnWwhQFc",
+              "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+              "t": [
+                761.0,
+                802.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Head and body drop at the change of direction.",
+      "sides": [
+        {
+          "says": "AthleticMotion: the head keeps dropping while the body drops only about a quarter of an inch and then starts back up; head movement is a poor benchmark for squatting.",
+          "sources": [
+            {
+              "yt": "RPVQpj5CcMk",
+              "ksi": "ksi_01a2259f-6e1a-7f52-a31c-83a5e70fbfda",
+              "t": [
+                260.0,
+                334.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Dom: the head moving up and out of posture while rotating is a sign of the spin-out.",
+          "sources": [
+            {
+              "yt": "doZNMN2Uchs",
+              "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+              "t": [
+                14.0,
+                26.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "steep_downswing",
+    "too_shallow_or_stuck",
+    "casting_or_early_release",
+    "early_extension",
+    "spinning_out_hips"
+  ],
+  "evidence": {
+    "videos": 18,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "medium"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "slug": "lead_arm_collapse_at_top",
+  "name": "Lead arm collapse at the top (bent lead arm)",
+  "aliases": [
+    "bent lead arm",
+    "left arm bend",
+    "broken lead elbow at the top",
+    "chicken wing (when the bend shows in the finish)"
+  ],
+  "what_it_is": "The lead elbow is bent at the top. The coaches disagree on whether that is a fault by itself: Dom lists a bent lead arm among the signs of a long, high top; Athletic Motion's Gears data shows pros are close to straight at the top and add flex in the downswing, and that golfers who force it straight pay for it.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P4"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "line_or_measure": "Left elbow flex in degrees from Gears (0 = straight, negative = hyperextended).",
+      "in_our_points": "lead_elbow_angle_deg at P4 (interior angle shoulder-elbow-wrist; 180 = straight), flex = 180 minus that. Compare P4, P5, P7 to see whether the golfer straightens in the downswing.",
+      "good": "Athletic Motion tour winner: -3.5 at address, 'dead straight' at the top, 5.5 at shaft-parallel down, 6 coming in, 8 at impact (maximum flex through the hitting zone).",
+      "fault": "Amateur who tries to keep it straight: about 9 degrees at the top, then hyperextends to minus 1.5 in the downswing with a left shoulder shrug, and 21 degrees of bend in the finish.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            30.0,
+            135.0
+          ]
+        },
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            137.0,
+            215.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ],
+      "line_or_measure": "Dom: lead arm vs shoulder plane at the top (a bent lead arm sits above the plane with hands over the toes).",
+      "in_our_points": "Lead arm line (shoulder to wrist) angle to the spine line at P4 and lead_elbow_angle_deg; shoulder plane = about 90 degrees to the spine.",
+      "good": "Lead arm matches shoulder plane, about 90 degrees to the spine, hands directly over heels.",
+      "fault": "Lead arm bent and above shoulder plane, hands over toes.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "affa8gQSfW0",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            20.0,
+            35.0
+          ]
+        },
+        {
+          "yt": "6vVkCcum0LQ",
+          "ksi": "ksi_01a225a3-c838-7e91-9ec9-05e48ffe7b58",
+          "t": [
+            30.0,
+            50.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: a bent lead arm and high hands from a long, over-rotated top means coming down steep, then extending to recover.",
+      "sources": [
+        {
+          "yt": "affa8gQSfW0",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            20.0,
+            65.0
+          ]
+        },
+        {
+          "yt": "6vVkCcum0LQ",
+          "ksi": "ksi_01a225a3-c838-7e91-9ec9-05e48ffe7b58",
+          "t": [
+            30.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: forcing the lead arm straight causes a left shoulder shrug at impact, 'a big killer for clubhead speed', and a bent arm in the early finish.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            182.0,
+            200.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Athletic Motion: getting depth by pulling the hand across the chest with shoulder adduction; 'the elbow breaks down when the upper arm runs into the chest'.",
+      "sources": [
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            295.0,
+            320.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: golfers think the arms go across the body because that is what the swing looks like on video; wrapping the arms around the body also traps the trail arm. 'A limit to that': it will hurt the shoulder or bend the arm.",
+      "sources": [
+        {
+          "yt": "SX5o-W5IwAc",
+          "ksi": "ksi_01a224eb-8bf9-7453-97b9-7998a9c00f18",
+          "t": [
+            13.0,
+            70.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: over-rotating, running off the hands and arms and late hinging.",
+      "sources": [
+        {
+          "yt": "6vVkCcum0LQ",
+          "ksi": "ksi_01a225a3-c838-7e91-9ec9-05e48ffe7b58",
+          "t": [
+            30.0,
+            50.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Let the shoulder blade carry the arm across (protraction)",
+      "how": "Athletic Motion: the lead arm moves across the chest mostly from shoulder-blade protraction with no elbow bend; the arm-adduction angle should rise in the first half of the backswing. Practise the feel without the club, then add turn, club, ball.",
+      "fixes": "elbow collapse from pulling the hand across the chest",
+      "sources": [
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            324.0,
+            370.0
+          ]
+        },
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            385.0,
+            400.0
+          ]
+        },
+        {
+          "yt": "hjyGU-9bgf8",
+          "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+          "t": [
+            835.0,
+            880.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arms go up and across a little, trail arm level to the ground",
+      "how": "Athletic Motion: from the address posture, do the arms alone with no chest turn; they 'go up and across a little', trail arm comes level to the ground, club sits between the elbows.",
+      "fixes": "false picture of how the arm moves",
+      "sources": [
+        {
+          "yt": "SX5o-W5IwAc",
+          "ksi": "ksi_01a224eb-8bf9-7453-97b9-7998a9c00f18",
+          "t": [
+            70.0,
+            93.0
+          ]
+        },
+        {
+          "yt": "56JleDxO46Y",
+          "ksi": "ksi_01a224eb-d4ec-7982-9211-40c191d347c1",
+          "t": [
+            0.0,
+            56.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Open the lower body to 45 (Dom's route to the same position)",
+      "how": "Dom's fix for the top position is lower-body opening and hands inside the stick, not straightening the arm.",
+      "fixes": "high hands, lead arm above plane",
+      "sources": [
+        {
+          "yt": "Um01J9XaH_E",
+          "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+          "t": [
+            55.0,
+            100.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "PGA Tour winner on Gears (unnamed)",
+      "what_to_see": "Straight at the top, adds flex coming down, peak flex at impact.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            30.0,
+            70.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur two-handicap on Gears",
+      "what_to_see": "Keeps it straight on purpose, ends with hyperextension at impact and 21 degrees of bend in the finish.",
+      "sources": [
+        {
+          "yt": "HF4qSlVgvKs",
+          "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+          "t": [
+            70.0,
+            135.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Lead arm bent and above shoulder plane at the top, hands over toes.",
+      "sources": [
+        {
+          "yt": "affa8gQSfW0",
+          "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+          "t": [
+            20.0,
+            35.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Is a bent lead arm at the top a fault?",
+      "sides": [
+        {
+          "says": "Dom lists a bent lead arm with high hands and a long top as part of a bad top position.",
+          "sources": [
+            {
+              "yt": "affa8gQSfW0",
+              "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+              "t": [
+                20.0,
+                35.0
+              ]
+            },
+            {
+              "yt": "6vVkCcum0LQ",
+              "ksi": "ksi_01a225a3-c838-7e91-9ec9-05e48ffe7b58",
+              "t": [
+                39.0,
+                48.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion: pros hold about straight at the top but 'add flex' in the downswing, and amateurs who try to keep it straight hyperextend, shrug and lose speed; they do not say a few degrees of bend at the top is the problem.",
+          "sources": [
+            {
+              "yt": "HF4qSlVgvKs",
+              "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+              "t": [
+                30.0,
+                70.0
+              ]
+            },
+            {
+              "yt": "HF4qSlVgvKs",
+              "ksi": "ksi_01a2259e-af53-77a0-b8fe-4c1672231c4a",
+              "t": [
+                159.0,
+                200.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "overswing",
+    "restricted_backswing_turn",
+    "trail_elbow_position_at_top",
+    "false_depth_in_backswing"
+  ],
+  "evidence": {
+    "videos": 7,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf"
+    ],
+    "confidence": "medium"
+  }
+}

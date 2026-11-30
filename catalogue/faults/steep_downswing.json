@@ -1,0 +1,1119 @@
+{
+  "slug": "steep_downswing",
+  "name": "Steep downswing (over the top)",
+  "aliases": [
+    "over the top",
+    "coming over the top",
+    "steep and over the top",
+    "over plane downswing",
+    "out-to-in path",
+    "steep out of the top",
+    "pull-down / arm-wrestling move",
+    "staying on top of the original plane"
+  ],
+  "what_it_is": "From the top the club comes down on a steeper line than the plane it went up on. Coaches see the shaft pointing inside the ball and running through the trail shoulder, or the clubhead sitting above the plane line into impact, with the path out-to-in. Dom and Bryce treat 'steep' and 'over the top' as the same fault, so over_the_top is merged into this entry.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ],
+      "line_or_measure": "Dom's top-of-swing test for whether a steep drop is coming: lead arm against the shoulder plane (the line at 90 degrees to the spine), hands over the heels or over the toes, shaft on the plane.",
+      "in_our_points": "P4 DTL: angle between the lead-arm line (left_shoulder to left_wrist) and the line at right angles to the spine (mid_hip to mid_shoulder); hands x minus ankle x in torso lengths (+x is toward the ball, so hands over the toes reads more positive than over the heels). 'Shaft on the plane' needs src/club.py (shaft line). The lead arm is foreshortened near 90 degrees of turn, so the angle is a rough guide only.",
+      "good": "lead arm matching shoulder plane ('ninety degrees to your spine'), hands over your heels, shaft right on the plane",
+      "fault": "lead arm above shoulder plane, hands high and over the middle of the foot or the toes, so the hands beeline down and the club stays on top of the plane",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "0TYBBDAuczI",
+          "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+          "t": [
+            18.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "0TYBBDAuczI",
+          "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+          "t": [
+            59.0,
+            84.0
+          ]
+        },
+        {
+          "yt": "X3meedOJ2DA",
+          "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+          "t": [
+            7.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "X3meedOJ2DA",
+          "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+          "t": [
+            71.0,
+            99.0
+          ]
+        },
+        {
+          "yt": "d0ZiC9wWVXs",
+          "ksi": "ksi_01a225a1-ca1e-7ad3-82c4-39138485026b",
+          "t": [
+            5.0,
+            26.0
+          ]
+        },
+        {
+          "yt": "0aZuNOZVM2c",
+          "ksi": "ksi_01a225a3-3462-74f3-be02-1f2c47cf21fa",
+          "t": [
+            0.0,
+            14.0
+          ]
+        },
+        {
+          "yt": "nqwfPaC-XAA",
+          "ksi": "ksi_01a225a3-9edd-7b01-9e8d-1dcdb687c7d5",
+          "t": [
+            6.0,
+            26.0
+          ]
+        },
+        {
+          "yt": "A_YMd3g6Cv8",
+          "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+          "t": [
+            49.0,
+            62.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Dom draws a line along the shaft just after the transition and reads where it runs through the body. Through the trail forearm is the shallow, good delivery. Through the trail shoulder is steep. Through the ear is very steep. At P5 the same test asks whether the shaft points inside the ball.",
+      "in_our_points": "Needs src/club.py: line from clubhead through the hands, extended up the body. Signed distance of right_shoulder from that line, in torso lengths, at P5 and P6 (shoulder on the line = steep; line passing near right_elbow or right_wrist = good). Also the angle of the shaft from horizontal against the address shaft angle.",
+      "good": "the shaft is going through your trail forearm",
+      "fault": "the shaft is going through your trail shoulder (very steep: through your ear), pointing inside the ball",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "mdh2J-2YbqQ",
+          "ksi": "ksi_01a224eb-71e6-7132-b9cf-20ea9b0b6ae2",
+          "t": [
+            0.0,
+            12.0
+          ]
+        },
+        {
+          "yt": "mdh2J-2YbqQ",
+          "ksi": "ksi_01a224eb-71e6-7132-b9cf-20ea9b0b6ae2",
+          "t": [
+            54.0,
+            64.0
+          ]
+        },
+        {
+          "yt": "FMYak3efuWc",
+          "ksi": "ksi_01a225a3-b1aa-7cb1-819c-e645404b141e",
+          "t": [
+            38.0,
+            55.0
+          ]
+        },
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            9.0,
+            20.0
+          ]
+        },
+        {
+          "yt": "NE29tIb2D8w",
+          "ksi": "ksi_01a225a3-23b9-7d93-8e77-484e28a8f505",
+          "t": [
+            9.0,
+            20.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            40.0,
+            65.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Bryce's plane line: from the ball through the trail elbow at address, drawn on a down-the-line view with the camera at elbow height behind the elbow. In the moments leading into impact he watches where the clubhead is: above the line is over the plane and out-to-in, below it is under plane and in-to-out.",
+      "in_our_points": "Needs src/club.py. Take the address clubhead as the ball point and right_elbow at P1; line through them. Perpendicular distance of the clubhead above or below that line, in torso lengths, at P6 and the frame before P7. Needs a near-true DTL camera; our side clips are about 10-32 degrees off, so compare only against the golfer's own clips from the same spot.",
+      "good": "club path 'within a three degree variation': one and a half degrees in-to-out to one and a half out-to-in for a straight shot; Adam Scott's backswing and downswing almost retrace the line",
+      "fault": "club head above that plane line leading into impact: the path is trending out-to-in",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            33.0,
+            68.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            95.0,
+            118.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            165.0,
+            200.0
+          ]
+        },
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            142.0,
+            186.0
+          ]
+        },
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            228.0,
+            243.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P2",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Dom's 'original plane': a line from the ball through the hands at address, drawn once and kept fixed. He checks that the shaft sits on it at the top and comes back down onto it, not on top of it. TOPGOLFSWING draws the same address shaft line and plays the swing against it.",
+      "in_our_points": "Needs src/club.py: line from address clubhead through address hands. Shaft and clubhead position relative to it at P2, P4, P5, P6, in torso lengths. Without the club: hands only, the hand point above or below the line at P5-P6.",
+      "good": "get the club back down onto the original plane; at the top the shaft is right on the plane",
+      "fault": "you're going to stay on top of the original plane / come down steep and then drop the club back onto the plane at the last second",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "s6x7fXMDXTY",
+          "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+          "t": [
+            14.0,
+            33.0
+          ]
+        },
+        {
+          "yt": "s6x7fXMDXTY",
+          "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+          "t": [
+            36.0,
+            48.0
+          ]
+        },
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            1.0,
+            12.0
+          ]
+        },
+        {
+          "yt": "VimicRm6gec",
+          "ksi": "ksi_01a225a1-82c8-77d3-9f8a-a9a22bc32df6",
+          "t": [
+            2.0,
+            34.0
+          ]
+        },
+        {
+          "yt": "TmVxw-_GhPM",
+          "ksi": "ksi_01a225a3-0b87-78c2-b94d-cc55bd17c6d3",
+          "t": [
+            48.0,
+            75.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "AthleticMotion traces the hand path (where the two hands join) from the top. Pros start the hands back and away from the ball line, then sharply down with little outward move: a steep hand path while the club shallows. Over-the-top starts send the hands out toward the ball or target line, either by leaving the arms up and rotating, or by sending the hands straight at the ball.",
+      "in_our_points": "Hands (mid of the wrists) from P4 to P6 on DTL: outward displacement toward the ball line against the drop, in torso lengths, and dx toward the ball over the first 3-5 frames after P4. No coach gives a number.",
+      "good": "from the top your hands should work down steeper than a direct line out towards the golf ball",
+      "fault": "arms left up then rotate, or hands at the ball: both 'pop the grip out towards the target line' and most golfers come over the top",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "LqSeKpoAajg",
+          "ksi": "ksi_01a2259f-b31b-7041-9aba-e08dffc61af8",
+          "t": [
+            174.0,
+            215.0
+          ]
+        },
+        {
+          "yt": "LqSeKpoAajg",
+          "ksi": "ksi_01a2259f-b31b-7041-9aba-e08dffc61af8",
+          "t": [
+            241.0,
+            360.0
+          ]
+        },
+        {
+          "yt": "1Z9hdbLCpKQ",
+          "ksi": "ksi_01a225a0-e718-72a0-9c4f-c9c7ea64a94a",
+          "t": [
+            0.0,
+            55.0
+          ]
+        },
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            60.0,
+            125.0
+          ]
+        },
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            231.0,
+            265.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Dom watches what the upper body does as the hands drop: trail shoulder staying high on top of the lead shoulder, and the whole body spinning open before the hands and club are in front of the body.",
+      "in_our_points": "Face-on P4 to P6: shoulder_tilt_deg and hip_tilt_deg from metrics.py, and the shoulder-width and hip-width shrink in the frames after P4 (spin-out = widths shrinking before the hands pass the trail thigh). No coach gives a number.",
+      "good": "keep your back facing the target longer, shift into your lead side and get your hands, arms and club back down in front of your body",
+      "fault": "spin out your entire body in transition, trail shoulder staying very high on top of the lead shoulder",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "l5c5t5siGkc",
+          "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+          "t": [
+            18.0,
+            40.0
+          ]
+        },
+        {
+          "yt": "-6LfLfy_pt0",
+          "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+          "t": [
+            24.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            56.0,
+            76.0
+          ]
+        },
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            0.0,
+            26.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "From a steep start the golfer either releases and rotates from the steep position (big pulls, pull-slice, banana slice) or early-extends to make room and drops the club back onto the plane at the last second.",
+      "sources": [
+        {
+          "yt": "EndND0Uq2Ro",
+          "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+          "t": [
+            27.0,
+            63.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Steep delivery forces late compensations: standing out of posture, throwing the trail arm and trail hand, a flip or chicken wing, stalled rotation.",
+      "sources": [
+        {
+          "yt": "s6x7fXMDXTY",
+          "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+          "t": [
+            36.0,
+            58.0
+          ]
+        },
+        {
+          "yt": "mdh2J-2YbqQ",
+          "ksi": "ksi_01a224eb-71e6-7132-b9cf-20ea9b0b6ae2",
+          "t": [
+            8.0,
+            22.0
+          ]
+        },
+        {
+          "yt": "PH_H4LSp3hY",
+          "ksi": "ksi_01a225a3-3843-76b1-b091-c525be5ca2ae",
+          "t": [
+            36.0,
+            65.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Path follows plane: an over-plane downswing with an open face gives a fade, an under-plane one with a closed face gives a draw. Over-plane swingers often hit the heel.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            189.0,
+            229.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            244.0,
+            257.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "A three degree path change can mean a driver miss of up to 30 yards.",
+      "sources": [
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            0.0,
+            8.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Hands and arms too high at the top: lead arm above shoulder plane, hands over the toes, lacking depth. The hands then beeline to the ball and stay on top of the plane.",
+      "sources": [
+        {
+          "yt": "0TYBBDAuczI",
+          "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+          "t": [
+            0.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "X3meedOJ2DA",
+          "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+          "t": [
+            7.0,
+            30.0
+          ]
+        },
+        {
+          "yt": "d0ZiC9wWVXs",
+          "ksi": "ksi_01a225a1-ca1e-7ad3-82c4-39138485026b",
+          "t": [
+            5.0,
+            26.0
+          ]
+        },
+        {
+          "yt": "nqwfPaC-XAA",
+          "ksi": "ksi_01a225a3-9edd-7b01-9e8d-1dcdb687c7d5",
+          "t": [
+            6.0,
+            26.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Not enough hip turn in the backswing (Dom wants about 45 degrees) or too much knee bend, so the channel to bring the hands down in front of the body is closed.",
+      "sources": [
+        {
+          "yt": "jq7Ygg0COcY",
+          "ksi": "ksi_01a225a2-0c97-7c33-be93-a369a568ef34",
+          "t": [
+            0.0,
+            50.0
+          ]
+        },
+        {
+          "yt": "FMYak3efuWc",
+          "ksi": "ksi_01a225a3-b1aa-7cb1-819c-e645404b141e",
+          "t": [
+            0.0,
+            36.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Rotating or spinning out from the top instead of shifting first and keeping the back to the target.",
+      "sources": [
+        {
+          "yt": "-6LfLfy_pt0",
+          "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+          "t": [
+            24.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            3.0,
+            32.0
+          ]
+        },
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            0.0,
+            26.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Not enough leverage in the shaft at the top, then a late hinge and a pull on the handle.",
+      "sources": [
+        {
+          "yt": "PH_H4LSp3hY",
+          "ksi": "ksi_01a225a3-3843-76b1-b091-c525be5ca2ae",
+          "t": [
+            8.0,
+            45.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Open club face and a flat or cupped lead wrist at the top, with the club behind the hands.",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            0.0,
+            45.0
+          ]
+        },
+        {
+          "yt": "A_YMd3g6Cv8",
+          "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+          "t": [
+            0.0,
+            30.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Arms left up while the body rotates (AthleticMotion: the 'arm wrestling' or pull-down move, and hands sent at the ball).",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            231.0,
+            266.0
+          ]
+        },
+        {
+          "yt": "LqSeKpoAajg",
+          "ksi": "ksi_01a2259f-b31b-7041-9aba-e08dffc61af8",
+          "t": [
+            141.0,
+            215.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Opening the shoulders too quickly at the top; a small shoulder turn that leaves the hands over the plane line.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            296.0,
+            324.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standing close to the ball makes the plane steeper; standing farther away makes it shallower.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            229.0,
+            237.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Setup: shoulders open and feet closed to the target line, so the swing follows the body line.",
+      "sources": [
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            32.0,
+            49.0
+          ]
+        },
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            303.0,
+            325.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Stick two feet behind, above the hands",
+      "how": "On DTL set a stick two feet behind you with its end just above your hands. Swing under it and out to the right; coming down over it breaks the stick.",
+      "fixes": "steep delivery, hands on top of the plane",
+      "sources": [
+        {
+          "yt": "s6x7fXMDXTY",
+          "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+          "t": [
+            67.0,
+            92.0
+          ]
+        },
+        {
+          "yt": "-6LfLfy_pt0",
+          "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+          "t": [
+            53.0,
+            82.0
+          ]
+        },
+        {
+          "yt": "lo3KTKc3oXo",
+          "ksi": "ksi_01a225a2-c322-7001-9421-c830cc1d2402",
+          "t": [
+            79.0,
+            104.0
+          ]
+        },
+        {
+          "yt": "PH_H4LSp3hY",
+          "ksi": "ksi_01a225a3-3843-76b1-b091-c525be5ca2ae",
+          "t": [
+            90.0,
+            105.0
+          ]
+        },
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            105.0,
+            175.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ben Hogan's pane of glass",
+      "how": "Stick over the trail shoulder; at the top keep hands, arms and club under it. This puts the lead arm on shoulder plane, hands over the heels and shaft on the plane.",
+      "fixes": "hands too high at the top",
+      "sources": [
+        {
+          "yt": "0TYBBDAuczI",
+          "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+          "t": [
+            59.0,
+            90.0
+          ]
+        },
+        {
+          "yt": "X3meedOJ2DA",
+          "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+          "t": [
+            71.0,
+            100.0
+          ]
+        },
+        {
+          "yt": "nqwfPaC-XAA",
+          "ksi": "ksi_01a225a3-9edd-7b01-9e8d-1dcdb687c7d5",
+          "t": [
+            81.0,
+            141.0
+          ]
+        },
+        {
+          "yt": "d0ZiC9wWVXs",
+          "ksi": "ksi_01a225a1-ca1e-7ad3-82c4-39138485026b",
+          "t": [
+            45.0,
+            126.0
+          ]
+        },
+        {
+          "yt": "mdh2J-2YbqQ",
+          "ksi": "ksi_01a224eb-71e6-7132-b9cf-20ea9b0b6ae2",
+          "t": [
+            85.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bag swivel",
+      "how": "Impact bag or duffle bag where the ball would be, a stick in front. Swivel the bag out to the right, back facing the target longer.",
+      "fixes": "spinning out from the top",
+      "sources": [
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            32.0,
+            56.0
+          ]
+        },
+        {
+          "yt": "OzwHHEFWDcY",
+          "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+          "t": [
+            36.0,
+            98.0
+          ]
+        },
+        {
+          "yt": "l5c5t5siGkc",
+          "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+          "t": [
+            52.0,
+            76.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wall drill",
+      "how": "Backside on the wall; the clubhead must not hit the wall; at the top the back of the trail arm, hand and shaft touch the wall. Forces about 45 degrees of lower-body turn and a steeper takeaway.",
+      "fixes": "no depth or hip turn",
+      "sources": [
+        {
+          "yt": "FMYak3efuWc",
+          "ksi": "ksi_01a225a3-b1aa-7cb1-819c-e645404b141e",
+          "t": [
+            112.0,
+            158.0
+          ]
+        },
+        {
+          "yt": "-6LfLfy_pt0",
+          "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+          "t": [
+            37.0,
+            53.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tap the wall",
+      "how": "Lead foot against a wall; go up, tap the wall, then whack the bag. Gives the time to start down instead of getting quick from the top.",
+      "fixes": "early transition, running off the arms at the top",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            41.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "NE29tIb2D8w",
+          "ksi": "ksi_01a225a3-23b9-7d93-8e77-484e28a8f505",
+          "t": [
+            39.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "Td7v6W1nue4",
+          "ksi": "ksi_01a225a0-3155-7d10-a917-d85d5d918b96",
+          "t": [
+            67.0,
+            122.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Head cover outside and behind the ball",
+      "how": "Swing at about 50 percent without touching the cover; an out-to-in path hits it.",
+      "fixes": "out-to-in path",
+      "sources": [
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            331.0,
+            358.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Rory McIlroy, Tiger Woods, Tommy Fleetwood",
+      "what_to_see": "Top position with lead arm matching shoulder plane, hands over the heels, shaft on the plane (Dom's models for a top that does not come down steep).",
+      "sources": [
+        {
+          "yt": "0TYBBDAuczI",
+          "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+          "t": [
+            27.0,
+            36.0
+          ]
+        },
+        {
+          "yt": "TmVxw-_GhPM",
+          "ksi": "ksi_01a225a3-0b87-78c2-b94d-cc55bd17c6d3",
+          "t": [
+            48.0,
+            59.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Adam Scott",
+      "what_to_see": "Backswing and downswing almost retrace the line through the ball and the trail elbow at address.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            102.0,
+            118.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "AthleticMotion tour data (unnamed)",
+      "what_to_see": "Steep, mostly vertical hand path from the top while the shaft shallows; hands move back and away from the ball line first.",
+      "sources": [
+        {
+          "yt": "1Z9hdbLCpKQ",
+          "ksi": "ksi_01a225a0-e718-72a0-9c4f-c9c7ea64a94a",
+          "t": [
+            0.0,
+            55.0
+          ]
+        },
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            60.0,
+            125.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Touring pros in general",
+      "what_to_see": "Dom says 99 percent of touring professionals bring the club back down onto the original plane.",
+      "sources": [
+        {
+          "yt": "X3meedOJ2DA",
+          "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+          "t": [
+            99.0,
+            108.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "High hands, lead arm above shoulder plane, hands over the middle of the foot; comes down steep and holds the face for a pull-cut. Dom says to change nothing if that is the intended stock shot.",
+      "sources": [
+        {
+          "yt": "X3meedOJ2DA",
+          "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+          "t": [
+            0.0,
+            45.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Good backswing on the plane, then the clubhead is thrown outside the hands, hands swipe left early, flip and chicken wing. Dom puts it on strong chest and shoulder muscles driving transition.",
+      "sources": [
+        {
+          "yt": "s6x7fXMDXTY",
+          "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+          "t": [
+            0.0,
+            66.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (AthleticMotion Pros vs Ams)",
+      "what_to_see": "Arms left up and a big turn carry the hands out toward the ball line, twice as close to it as the pro at left arm parallel.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            306.0,
+            340.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Where the plane line starts.",
+      "sides": [
+        {
+          "says": "Dom and TOPGOLFSWING: ball through the hands at address (the address shaft line), fixed.",
+          "sources": [
+            {
+              "yt": "s6x7fXMDXTY",
+              "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+              "t": [
+                14.0,
+                33.0
+              ]
+            },
+            {
+              "yt": "VimicRm6gec",
+              "ksi": "ksi_01a225a1-82c8-77d3-9f8a-a9a22bc32df6",
+              "t": [
+                2.0,
+                34.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Bryce and AthleticMotion: ball through the trail elbow at address. Bryce says the address shaft line is not the best because of shaft droop (hands are higher at impact than at address), so almost every golfer looks over plane against it.",
+          "sources": [
+            {
+              "yt": "acMD9ZIIp4Y",
+              "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+              "t": [
+                62.0,
+                100.0
+              ]
+            },
+            {
+              "yt": "eN-VKn77xHs",
+              "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+              "t": [
+                264.0,
+                282.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Does the body fix a steep downswing?",
+      "sides": [
+        {
+          "says": "Dom: keep your back facing the target longer and swing under the stick; the root is rotating from the top.",
+          "sources": [
+            {
+              "yt": "-6LfLfy_pt0",
+              "ksi": "ksi_01a225a3-8035-7921-9ba4-65f630aa1644",
+              "t": [
+                53.0,
+                82.0
+              ]
+            },
+            {
+              "yt": "doZNMN2Uchs",
+              "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+              "t": [
+                32.0,
+                56.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: 'the body is a steepener'. Keeping the back to the target while shifting, rotating without a shift, and early side tilt do not shallow the shaft without arm lowering.",
+          "sources": [
+            {
+              "yt": "YfvVnWwhQFc",
+              "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+              "t": [
+                761.0,
+                810.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Trail shoulder high and lead shoulder low in the downswing.",
+      "sides": [
+        {
+          "says": "Dom: the trail shoulder staying very high on top of the lead shoulder keeps you on top of the plane.",
+          "sources": [
+            {
+              "yt": "l5c5t5siGkc",
+              "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+              "t": [
+                18.0,
+                40.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: in pros the lead shoulder stays down, lower than the trail shoulder, deep into the downswing so the hands get under the shoulder turn; level shoulders at lead arm parallel is the amateur pattern.",
+          "sources": [
+            {
+              "yt": "TcvdHivLJes",
+              "ksi": "ksi_01a225a2-c4ec-7a52-9e7e-b49f6fd266dc",
+              "t": [
+                34.0,
+                56.0
+              ]
+            },
+            {
+              "yt": "TcvdHivLJes",
+              "ksi": "ksi_01a225a2-c4ec-7a52-9e7e-b49f6fd266dc",
+              "t": [
+                119.0,
+                215.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "too_shallow_or_stuck",
+    "shallowing_done_right",
+    "club_path_in_backswing",
+    "upper_body_starting_the_downswing",
+    "casting_or_early_release",
+    "early_extension",
+    "hands_high_or_lacking_depth_at_top",
+    "arm_wrestle_pull_down_steep_out_of_top",
+    "takeaway_club_inside",
+    "spinning_out_hips",
+    "across_the_line_or_laid_off_at_top",
+    "clubface_at_top"
+  ],
+  "evidence": {
+    "videos": 32,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "TOPGOLFSWING",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

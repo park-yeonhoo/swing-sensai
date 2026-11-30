@@ -1,0 +1,475 @@
+{
+  "slug": "hip_slide_in_downswing",
+  "name": "Hip slide in the downswing (no end point)",
+  "aliases": [
+    "slide",
+    "sway",
+    "lateral motion",
+    "hip bump",
+    "drift",
+    "surfing",
+    "too much lateral too late"
+  ],
+  "what_it_is": "AthleticMotion defines the fault as too much lateral motion of the pelvis, too late in the downswing, so the lead knee sags out and the hip sits outside the foot at impact. Some lateral motion is wanted; a good slide has an end point, after which the lead hip moves up and rotation takes over.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Vertical line at the ball (set at address) and a line through the centre of the pelvis; where the pelvis centre ends up relative to the ball line, and whether the lead hip stops and then rises.",
+      "in_our_points": "pelvis_sway_toward_target at P5-P7 (mid-hip x minus P1, torso lengths) against the ball x taken from the clubhead at P1 (src/club.py). Lead-hip rise: lead hip y from P6 to P7. Face-on only, because the move lies flat in that view.",
+      "good": "The slide 'has an end and it starts to go up'; that end 'puts the center of their pelvis right over top of the golf ball'.",
+      "fault": "Pelvis centre far past the ball line; 'no end to his left hip movement and never really works up'; he runs out of range of motion.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            159.0,
+            300.0
+          ]
+        },
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            293.0,
+            335.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P5"
+      ],
+      "line_or_measure": "How far the pelvis has moved sideways by left arm parallel, and whether lead hip, knee and ankle stack vertically.",
+      "in_our_points": "pelvis_sway_toward_target at P5 and pelvis_vs_feet_center_stance_widths at P5; lead_hip.x - lead_ankle.x in stance widths (0 = hip over foot). The coach's inches need a body scale (e.g. hip width) to convert.",
+      "good": "'About a club head's width or just make a fist' of lateral hip movement, covered 'very early in the downswing'; hip over knee over foot by left arm parallel. A second talk gives 'four to five inch lateral motion', '4 inches or a fist width'.",
+      "fault": "Knee 'way out', 'really soft kind of saggy left knee' at impact, hip outside the foot.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            40.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            185.0,
+            235.0
+          ]
+        },
+        {
+          "yt": "r58-GltxN2I",
+          "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+          "t": [
+            505.0,
+            590.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Timing: the pelvis shift (and a hip tilt of about 12 degrees at left arm parallel) is done early; hands are belt high or lower when the hips level out.",
+      "in_our_points": "Frame of maximum pelvis x vs the P5 frame (earlier is good); hip_tilt_deg at P5; hand_height_above_hips at the frame where hip_tilt_deg crosses 0.",
+      "good": "Pelvis and upper body fall toward the lead foot together while the backswing is still finishing; 12 degrees of hip tilt at left arm parallel; hands at least belt high, usually below, when the hips level.",
+      "fault": "Late: 'you're late to transfer and you're still on this backside' then lurch forward. Hands above belt level when the hips level out.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            196.0,
+            283.0
+          ]
+        },
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            318.0,
+            395.0
+          ]
+        },
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            85.0,
+            125.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Backswing drift: the hips travel toward the target while the golfer chases more hip turn by pivoting around the ankles.",
+      "in_our_points": "pelvis_sway_toward_target at P4 vs P1. Pro: a small nudge right then back to centre.",
+      "good": "Pelvis stays centred; hip turn about 20 degrees less than the amateur's near-60.",
+      "fault": "Amateur has 'roughly twenty degrees more hip rotation... almost sixty degrees total' and 'a hip slide in a negative way right off the ball'.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            30.0,
+            120.0
+          ]
+        },
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            183.0,
+            205.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Stack of the upper-body centre over the pelvis centre. The 'reverse K' ideal (upper centre right of the pelvis) is what the lab says pros do not do.",
+      "in_our_points": "mid-shoulder x minus mid-hip x at P3-P6 (face-on).",
+      "good": "Upper and lower centres stacked in the backswing; at left arm parallel the upper centre is level with, or slightly ahead of, the lower.",
+      "fault": "Upper body tilted well right of the pelvis, then it 'finally catches up' only in the finish.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            180.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Control of the face becomes 'brutally difficult' and the low point of the club moves; a late slide tilts the upper body back, which pushes the low point behind the ball.",
+      "sources": [
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            57.0,
+            72.0
+          ]
+        },
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            250.0,
+            295.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "With no stopping point for the lead hip the trail hip cannot get through (a 'hip block'); a slide off the back foot also straightens the trail leg.",
+      "sources": [
+        {
+          "yt": "r58-GltxN2I",
+          "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+          "t": [
+            100.0,
+            170.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Coach doubts the extra backswing turn pays off: most golfers will not keep it at the ball 'because of such poor impact alignments that they have to give up'.",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            305.0,
+            335.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "The brain senses it is late at left arm parallel and lurches forward to move the load point; golfer spins around the back foot and is late to transfer.",
+      "sources": [
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            85.0,
+            125.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hip bump at address or at the start of the downswing, sometimes done by pushing off the back foot (pressure goes to the back foot, not the front).",
+      "sources": [
+        {
+          "yt": "r58-GltxN2I",
+          "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+          "t": [
+            27.0,
+            170.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Trying to get more hip turn or to look more tour-like in the backswing.",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            46.0,
+            80.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "'Reverse K' idea (upper centre kept right of the pelvis); the lab says pros do not do this.",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            100.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Barrier a fist-width outside the lead foot",
+      "how": "Put a tour bag, caddy, alignment stick or box about a fist width (~4 in) outside the hip at address; get to it early in the downswing without bumping or backing away; then rotate.",
+      "fixes": "No stopping point for the slide",
+      "sources": [
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            168.0,
+            235.0
+          ]
+        },
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            366.0,
+            400.0
+          ]
+        },
+        {
+          "yt": "r58-GltxN2I",
+          "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+          "t": [
+            516.0,
+            590.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Re-centre then bring the trail side round",
+      "how": "At the top feel the lead hip is as far forward as it will go, then let it stay in space while the trail knee flexes and the trail hip comes round to it.",
+      "fixes": "Hip bump / no end to the lead hip",
+      "sources": [
+        {
+          "yt": "r58-GltxN2I",
+          "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+          "t": [
+            313.0,
+            430.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fall onto the lead foot while the backswing finishes",
+      "how": "Short backswing, then everything shifts at once: arms back, lead leg forward.",
+      "fixes": "Late shift",
+      "sources": [
+        {
+          "yt": "6_cnWdrWIwU",
+          "ksi": "ksi_01a225a2-1fd7-7661-9e64-54fd2b1da2d4",
+          "t": [
+            412.0,
+            470.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "AthleticMotion tour pro (unnamed, 'one of the best ball strikers')",
+      "what_to_see": "Hip tilt early, left hip stops its drift and rises, pelvis centre over the ball at impact; hands below belt when hips level.",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            204.0,
+            290.0
+          ]
+        },
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            17.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            258.0,
+            395.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (AthleticMotion, chasing more hip turn)",
+      "what_to_see": "Rotates around his ankles in the backswing, then his pelvis keeps going toward the target and the left hip never works up.",
+      "sources": [
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            183.0,
+            335.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (reverse K driver)",
+      "what_to_see": "Tilts upper body well right of the pelvis, then needs to close the gap late; pushes and hooks.",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            95.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Hips at address and the start of the downswing.",
+      "sides": [
+        {
+          "says": "Bump the lead hip and hands toward the target at address, 55% of weight on the lead side, spine tilted back and away.",
+          "sources": [
+            {
+              "yt": "eizTOlbmACc",
+              "ksi": "ksi_01a225a3-8566-79c2-b8b1-8b1900a22df6",
+              "t": [
+                59.0,
+                82.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Do not bump the hips forward at address (it raises one hip and tilts the spine); keep the hips level. The first 'hip bump' to avoid.",
+          "sources": [
+            {
+              "yt": "r58-GltxN2I",
+              "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+              "t": [
+                27.0,
+                100.0
+              ]
+            },
+            {
+              "yt": "r58-GltxN2I",
+              "ksi": "ksi_01a225a2-7316-7261-a9cd-b581dd3a504b",
+              "t": [
+                220.0,
+                300.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "hanging_back",
+    "spinning_out_hips",
+    "early_extension",
+    "head_movement",
+    "backswing_sway",
+    "reverse_spine_tilt"
+  ],
+  "evidence": {
+    "videos": 7,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf"
+    ],
+    "confidence": "medium"
+  }
+}

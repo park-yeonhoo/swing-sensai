@@ -1,0 +1,651 @@
+{
+  "slug": "too_shallow_or_stuck",
+  "name": "Too shallow or stuck behind",
+  "aliases": [
+    "under plane",
+    "dropping the club under the plane",
+    "arms up, club out",
+    "hands stuck behind",
+    "club stuck behind you",
+    "over-shallowing",
+    "pro shallowing gone wrong",
+    "laying the club off too much"
+  ],
+  "what_it_is": "The club drops too far under the plane, or the hands and arms are left behind the body in transition. Two versions: AthleticMotion's 'arms up, club out' (the hands go out toward the ball line while the club jack-knifes behind) and Dom's hands stuck behind after a spin-out, so the club is dumped under the plane and then thrown through.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Bryce: on his ball-through-trail-elbow plane line, a clubhead below the line into impact is under plane and in-to-out. Bryce's under-plane downswing has the hands stuck behind the golfer.",
+      "in_our_points": "Needs src/club.py. Clubhead below the line through the address clubhead and right_elbow at P1, perpendicular distance in torso lengths at P6 and the frame before P7. Needs a near-true DTL camera; compare only within a golfer's own clips.",
+      "good": "on plane or slightly under plane for a draw; 'make sure your swing plane is either on plane or slightly underplane'",
+      "fault": "swing plane too far below the line: misses become exaggerated, toe strikes, a block miss right",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            165.0,
+            215.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            276.0,
+            349.0
+          ]
+        },
+        {
+          "yt": "C6vgG0vxCmk",
+          "ksi": "ksi_01a225a2-7888-7411-ab8c-d612176783b8",
+          "t": [
+            169.0,
+            186.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "AthleticMotion's hand-path trace at left arm parallel in the downswing: the grip has moved out toward the ball line. The amateur's grip was twice as close to the ball line as the pro's, with a shallow hand path and a steep club shaft above the start-direction line, then the shaft shallows late.",
+      "in_our_points": "Hands (mid of the wrists) on DTL at the downswing frame where the lead arm is horizontal: horizontal distance from the ball (address clubhead x) in torso lengths, against the same value at P4; the clip owner's own baseline. Shaft steep then late-shallow needs src/club.py. No coach gives a number except the 'twice as close' comparison.",
+      "good": "pro: hands move back and away from the ball line first, steep hand path, club shallows",
+      "fault": "arms up and the hands carried out by the turn; hand path shallow right away; the club jack-knifes behind",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            267.0,
+            340.0
+          ]
+        },
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            186.0,
+            300.0
+          ]
+        },
+        {
+          "yt": "eN-VKn77xHs",
+          "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+          "t": [
+            172.0,
+            250.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Dom: the hands and arms are left stuck behind the body as the lower body spins; the trail arm is trapped behind the body at the top and in transition; the club is dumped under the plane and the trail arm and hand are thrown through.",
+      "in_our_points": "DTL P5-P6: hands x relative to right_hip x in torso lengths (hands behind the trail hip in x = stuck). Face-on: hand x vs trail thigh at shaft parallel. No coach gives a number.",
+      "good": "get your hands, arms and club back down in front of your body",
+      "fault": "hands, arms and club stuck behind; club dumped under the plane; trail arm and hand thrown; rotation stalls",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            37.0,
+            57.0
+          ]
+        },
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            15.0,
+            45.0
+          ]
+        },
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            8.0,
+            32.0
+          ]
+        },
+        {
+          "yt": "doZNMN2Uchs",
+          "ksi": "ksi_01a225a3-330f-73d3-b9cc-7a24d02e35ed",
+          "t": [
+            4.0,
+            26.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Dom: even a good shallow delivery (shaft through the trail forearm) goes bad if the club face is wide open at the top with a flat lead wrist and the toe hanging down; the golfer then has to throw the trail arm to square it.",
+      "in_our_points": "Not measurable from keypoints: face angle and lead-wrist bow/cup are not in our points. Toe direction at P4 from the clubhead, if src/club.py tracks the head orientation. Keep as a prompt for the coach, not an automatic metric.",
+      "good": "at the top the club face matches the lead arm; Dom would not mind it a little closed",
+      "fault": "flat lead wrist and wide open face at the top while shallowing, forcing a late throw and stalled rotation",
+      "measurable_from_one_phone": "no",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            5.0,
+            74.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Under plane brings blocks, hooks, pull-hooks and shanks for the amateurs shown; poor players hit behind the ball.",
+      "sources": [
+        {
+          "yt": "eN-VKn77xHs",
+          "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+          "t": [
+            238.0,
+            252.0
+          ]
+        },
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            186.0,
+            226.0
+          ]
+        },
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            546.0,
+            560.0
+          ]
+        },
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            254.0,
+            266.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "A hand path pushed out toward the ball line loads a shank 'in the chamber' unless several late compensations are made.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            317.0,
+            340.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Under-plane swingers tend to hit the toe and miss right (block); the face has to compensate for the path.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            196.0,
+            229.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            330.0,
+            349.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hands stuck behind leave shots starting left and going left: the club is thrown outside the hands, the trail arm is thrown and the golfer flips.",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            37.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "There is not enough time to undo it: the whole downswing is about a quarter of a second.",
+      "sources": [
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            278.0,
+            296.0
+          ]
+        },
+        {
+          "yt": "eN-VKn77xHs",
+          "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+          "t": [
+            251.0,
+            262.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Trying to 'pro shallow': rotate, go external with the trail shoulder, lay the club down. AthleticMotion says none of their tour winners rotate the trail shoulder externally in the downswing.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            535.0,
+            615.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Starting the downswing by sending the hands out (online advice to shallow the hand path), which gives a steep club.",
+      "sources": [
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            186.0,
+            300.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Spinning right away into the lead side instead of letting the hands fall in front of the body.",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            27.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Trail arm pulled in and behind the body in the backswing, club behind the hands.",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            12.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Hands too low at the top, so they get stuck behind in the downswing (Bryce's under-plane cause).",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            324.0,
+            349.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Getting quick from the top and looping the hands behind you.",
+      "sources": [
+        {
+          "yt": "GkOJCGo82zQ",
+          "ksi": "ksi_01a225a2-eebf-7041-bf41-20b11e29acc2",
+          "t": [
+            0.0,
+            32.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Stick down the shaft",
+      "how": "Alignment stick along the club shaft at the top; shift into the lead side and drop the hands and arms down in front of the stick. Slow, with a 7-iron and 50-100 yard shots first.",
+      "fixes": "hands and arms stuck behind",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            57.0,
+            95.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Swing left at lead arm parallel",
+      "how": "Bryce's feel when his hands got stuck behind: once the arms reach about lead arm parallel in the downswing, feel the swing go left. Also try the hands a little higher at the top.",
+      "fixes": "under plane, block miss right",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            324.0,
+            349.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Left arm parallel, then change direction",
+      "how": "Go to left arm parallel with the club on the plane line, then turn and come back down. Gets the club on plane early so little shallowing is needed.",
+      "fixes": "over-working the shallow",
+      "sources": [
+        {
+          "yt": "eN-VKn77xHs",
+          "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+          "t": [
+            434.0,
+            466.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grip trainer for the face",
+      "how": "Mold-on grip trainer to square the face at the top, while keeping the stick drill.",
+      "fixes": "open face with a shallow delivery",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            53.0,
+            74.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "AthleticMotion tour winners (unnamed)",
+      "what_to_see": "The pro is 'just lowering the shaft'. No movement to lay the club down; hands move back first.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            638.0,
+            650.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (AthleticMotion)",
+      "what_to_see": "Worked for months on 'pro shallowing' (rotate, go external, lay the club down); got blocks and shanks. The club jack-knifes behind him while the hands go out.",
+      "sources": [
+        {
+          "yt": "YfvVnWwhQFc",
+          "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+          "t": [
+            535.0,
+            640.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (AthleticMotion 2 moves to avoid)",
+      "what_to_see": "Pull-hooks; intended to take the hand path shallow from the start. Pink start-line trace is shallow, shaft rides above it.",
+      "sources": [
+        {
+          "yt": "GmCfHU5Ysf4",
+          "ksi": "ksi_01a225a2-9fa7-7953-8eb3-f283de78f6f4",
+          "t": [
+            186.0,
+            300.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Great backswing, but spins into the lead side at once; hands and arms stuck behind; flips; shots start left and go left.",
+      "sources": [
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            0.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom review)",
+      "what_to_see": "Good shallow delivery, shaft through the trail forearm, but flat lead wrist and wide open face at the top; throws the trail arm and stalls rotation.",
+      "sources": [
+        {
+          "yt": "TzcS_3YY2rM",
+          "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+          "t": [
+            0.0,
+            52.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Dropping the club under the plane: fault or goal.",
+      "sides": [
+        {
+          "says": "Dom: the club 'dumped under the plane' with hands stuck behind is a fault that leads to a throw.",
+          "sources": [
+            {
+              "yt": "Yc0bFLU1vZc",
+              "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+              "t": [
+                30.0,
+                45.0
+              ]
+            },
+            {
+              "yt": "q7J3fcVDaOY",
+              "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+              "t": [
+                37.0,
+                57.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Bryce praises Jake Knapp for dropping the club under plane after an over-plane takeaway.",
+          "sources": [
+            {
+              "yt": "ZfMvH_TB21I",
+              "ksi": "ksi_01a224eb-94d4-7702-bb93-57bfcf98b847",
+              "t": [
+                15.0,
+                30.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion warns against dropping the club way under plane after shallowing it at the top; the right way is no extra move at all.",
+          "sources": [
+            {
+              "yt": "eN-VKn77xHs",
+              "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+              "t": [
+                107.0,
+                125.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Hand height at the top as the fix for an under-plane downswing.",
+      "sides": [
+        {
+          "says": "Bryce: for an under-plane swing, try getting the hands a little higher at the top so they do not get stuck behind.",
+          "sources": [
+            {
+              "yt": "acMD9ZIIp4Y",
+              "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+              "t": [
+                324.0,
+                337.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Dom: high hands over the toes make the club come down steep and over the top; he wants hands lower and deeper at the top.",
+          "sources": [
+            {
+              "yt": "0TYBBDAuczI",
+              "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+              "t": [
+                0.0,
+                36.0
+              ]
+            },
+            {
+              "yt": "X3meedOJ2DA",
+              "ksi": "ksi_01a224eb-5405-7430-825d-ef51d0169f76",
+              "t": [
+                7.0,
+                30.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Keeping the back to the target as the shallowing cue.",
+      "sides": [
+        {
+          "says": "Dom: keep your back facing the target longer; he does not mind if the drill is too shallow because speed brings the spin-out back.",
+          "sources": [
+            {
+              "yt": "OzwHHEFWDcY",
+              "ksi": "ksi_01a225a3-1508-7513-84ed-9ff9e515e380",
+              "t": [
+                55.0,
+                95.0
+              ]
+            },
+            {
+              "yt": "q7J3fcVDaOY",
+              "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+              "t": [
+                27.0,
+                60.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "AthleticMotion: that body concept steepens the shaft without arm movement, and the amateurs shown who used it got steep clubs and bad shots.",
+          "sources": [
+            {
+              "yt": "YfvVnWwhQFc",
+              "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+              "t": [
+                761.0,
+                810.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "steep_downswing",
+    "shallowing_done_right",
+    "casting_or_early_release",
+    "upper_body_starting_the_downswing",
+    "early_extension",
+    "spinning_out_hips"
+  ],
+  "evidence": {
+    "videos": 15,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "high"
+  }
+}

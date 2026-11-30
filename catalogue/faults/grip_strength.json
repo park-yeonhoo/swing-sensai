@@ -1,0 +1,517 @@
+{
+ "slug": "grip_strength",
+ "name": "Grip strength (weak or strong) and how it ties to the face",
+ "aliases": [
+  "weak grip",
+  "strong grip",
+  "V's pointing to the wrong shoulder",
+  "hand position on the club"
+ ],
+ "what_it_is": "How the hands are turned on the handle, read from where the V's between thumb and forefinger point and how many knuckles of the lead hand show. A weak lead hand turns the face open through the swing; coaches differ on how strong is too strong.",
+ "shows_in": [
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2",
+    "P4"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Two lines drawn from the V of each hand up toward the shoulders and chin on a face-on view (seen in Dom's setup review).",
+   "in_our_points": "Not measurable with our 17 body keypoints: there are no finger or hand keypoints, and the hands are only a few dozen pixels wide. It would need a hand-pose model or a close-up. Until then, read the consequence at P2 with the club tracking (clubface_at_takeaway).",
+   "good": "Dom: 'the V's of your hands to point to your trail shoulder or in between your trail shoulder and chin'. Athletic Motion: 'this V somewhere towards the right shoulder', about two knuckles of the lead hand visible, maybe a bit of the third, which they call a neutral grip.",
+   "fault": "Weak: V's pointing at the lead shoulder or outside it (Dom, three students). Athletic Motion: 'we really don't see a lot of left hand pointing way out to the left' among good players, while some overly strong grips do show up at a high level.",
+   "measurable_from_one_phone": "no",
+   "sources": [
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      92,
+      99
+     ]
+    },
+    {
+     "yt": "bkXFXStW9gU",
+     "ksi": "ksi_01a225a2-7f59-71e2-8a68-814b6fe964b3",
+     "t": [
+      20,
+      42
+     ]
+    },
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      13,
+      36
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      6,
+      16
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      45,
+      52
+     ]
+    },
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      298,
+      310
+     ]
+    },
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      373,
+      411
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2",
+    "P4"
+   ],
+   "line_or_measure": "Where the face points while the club is parallel to the ground in the backswing, and toe hanging toward the ground at the top: both are how coaches read a weak grip from the video.",
+   "in_our_points": "Face against spine at P2 and against the lead forearm at P4 from src/club.py (club work in progress). Same check as clubface_at_takeaway.",
+   "good": "Bryce: check the face is parallel to the spine at P2 and P6; if it is open against the spine, strengthen the grip first.",
+   "fault": "Dom on a weak grip: 'a wide open club face' with the toe hanging toward the ground at the top. Dom: open face throughout the swing, which golfers then fix by bowing the lead wrist.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "rvMBQ4S45Zs",
+     "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+     "t": [
+      10,
+      26
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      14,
+      45
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      17,
+      40
+     ]
+    },
+    {
+     "yt": "bkXFXStW9gU",
+     "ksi": "ksi_01a225a2-7f59-71e2-8a68-814b6fe964b3",
+     "t": [
+      28,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Bryce defines strength by the back of the lead hand: neutral = back of the hand toward the target; strong = back of the hand toward the sky.",
+   "in_our_points": "Not measurable from body keypoints.",
+   "good": "Bryce: a neutral grip with the back of the lead hand more toward the target.",
+   "fault": "Weak grip is the one every coach faults. No source gives a number for 'too strong'.",
+   "measurable_from_one_phone": "no",
+   "sources": [
+    {
+     "yt": "gbZf-FLD9KM",
+     "ksi": "ksi_01a225a3-134e-7752-bc59-6c8ee1dd6f33",
+     "t": [
+      159,
+      190
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Dom: a weak grip promotes an open face through the swing; if not made up it gives a shot that starts right and goes right, and golfers compensate by bowing the lead wrist, which is the wrong thing to fix first.",
+   "sources": [
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      31,
+      42
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      32,
+      45
+     ]
+    },
+    {
+     "yt": "bkXFXStW9gU",
+     "ksi": "ksi_01a225a2-7f59-71e2-8a68-814b6fe964b3",
+     "t": [
+      30,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Athletic Motion: gripping in the palm cuts wrist motion and leverage and makes the club harder to square; a good grip helps square the face and adds speed and consistency.",
+   "sources": [
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      73,
+      108
+     ]
+    },
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      860,
+      878
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bryce: a strong grip is the quickest way to close the face for a slice, along with slowing the hips.",
+   "sources": [
+    {
+     "yt": "gbZf-FLD9KM",
+     "ksi": "ksi_01a225a3-134e-7752-bc59-6c8ee1dd6f33",
+     "t": [
+      159,
+      190
+     ]
+    },
+    {
+     "yt": "rvMBQ4S45Zs",
+     "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+     "t": [
+      10,
+      26
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Putting the club on the hand after setting up to the ball with the arm in line with the shaft, so the club ends up in the palm and the hand twists.",
+   "sources": [
+    {
+     "yt": "p8qNUsNpx7c",
+     "ksi": "ksi_01a2259e-4b05-73b0-835d-0cbf2c4e9c2f",
+     "t": [
+      0,
+      37
+     ]
+    },
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      690,
+      710
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Holding the club in the palm or lifeline, or loosely like a bird, so it slides.",
+   "sources": [
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      67,
+      100
+     ]
+    },
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      585,
+      630
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Ricky Fowler / Adam Scott lead-hand drill",
+   "how": "Put the clubhead on the ground beside the trail foot, stretch the trail arm out behind, grip with the lead hand there, then bring it in front and add the trail hand. This leaves an offset angle between the lead arm and the club.",
+   "fixes": "club in the palm, hand too in line with the shaft",
+   "sources": [
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      650,
+      735
+     ]
+    },
+    {
+     "yt": "p8qNUsNpx7c",
+     "ksi": "ksi_01a2259e-4b05-73b0-835d-0cbf2c4e9c2f",
+     "t": [
+      0,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Two tees in the grip",
+   "how": "One tee under the trail heel pad, one on top of the lead thumb; swing back and through without dropping either.",
+   "fixes": "hands moving on the club during the swing",
+   "sources": [
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      755,
+      830
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Moldable grip trainer",
+   "how": "A trainer grip that moulds onto the club, worn while training so the V's point toward the trail shoulder; Dom pairs it with sticks for the other faults.",
+   "fixes": "weak grip, open face",
+   "sources": [
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      49,
+      62
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      94,
+      106
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      45,
+      52
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Adam Scott and Rickie Fowler",
+   "what_to_see": "Athletic Motion presents their way of putting the lead hand on the club (club held out in front, offset angle to the arm) as the one to copy.",
+   "sources": [
+    {
+     "yt": "p8qNUsNpx7c",
+     "ksi": "ksi_01a2259e-4b05-73b0-835d-0cbf2c4e9c2f",
+     "t": [
+      8,
+      30
+     ]
+    },
+    {
+     "yt": "12_5Yr-eQ6U",
+     "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+     "t": [
+      664,
+      722
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "amateur (Dom's student, plus-two junior)",
+   "what_to_see": "Lead-hand V pointing outside the lead shoulder; miss is a weak shot to the right.",
+   "sources": [
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      0,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "V's to the lead shoulder, feet straight, ball back, toe hanging down toward the ground with a wide open face.",
+   "sources": [
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      0,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Very weak grip: V's pointing to the lead shoulder.",
+   "sources": [
+    {
+     "yt": "bkXFXStW9gU",
+     "ksi": "ksi_01a225a2-7f59-71e2-8a68-814b6fe964b3",
+     "t": [
+      20,
+      42
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "Does a stronger grip close the face, and how strong",
+   "sides": [
+    {
+     "says": "Bryce (slice videos): strengthen the grip to close the face; neutral is the back of the hand toward the target.",
+     "sources": [
+      {
+       "yt": "gbZf-FLD9KM",
+       "ksi": "ksi_01a225a3-134e-7752-bc59-6c8ee1dd6f33",
+       "t": [
+        159,
+        190
+       ]
+      },
+      {
+       "yt": "rvMBQ4S45Zs",
+       "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+       "t": [
+        10,
+        26
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Bryce (later wrist video, with HackMotion data): the stronger his grip got, the more he cupped his wrist at the top and opened the face, the opposite of what he expected.",
+     "sources": [
+      {
+       "yt": "rkMz2ts0Hks",
+       "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+       "t": [
+        303,
+        318
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: V toward the right shoulder with the club face turned a touch toe-up gives a slightly stronger relationship they think helps most people; very weak grips are rare at the top.",
+     "sources": [
+      {
+       "yt": "12_5Yr-eQ6U",
+       "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+       "t": [
+        313,
+        330
+       ]
+      },
+      {
+       "yt": "12_5Yr-eQ6U",
+       "ksi": "ksi_01a225a1-92de-7881-9d05-904bd76e21ee",
+       "t": [
+        373,
+        411
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Dom: V's between the trail shoulder and the chin is the target zone (a little weaker than 'at the right shoulder').",
+     "sources": [
+      {
+       "yt": "zzNjm751CWk",
+       "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+       "t": [
+        92,
+        99
+       ]
+      },
+      {
+       "yt": "CksXKHjhBME",
+       "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+       "t": [
+        26,
+        31
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "clubface_at_takeaway",
+  "ball_position_and_alignment",
+  "takeaway_club_inside"
+ ],
+ "evidence": {
+  "videos": 10,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "high"
+ }
+}

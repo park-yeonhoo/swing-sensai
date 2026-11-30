@@ -1,0 +1,100 @@
+{
+ "slug": "too_shallow_or_stuck",
+ "work": {
+  "rank": "P6 Downswing · side view",
+  "title": "Your club comes down far inside its backswing",
+  "lede": "Coming down, your club sits well under where it went up. Rory's comes down inside too, but about half as far.",
+  "measure": {
+   "v": "about {you_cm} cm",
+   "u": "({you_in} in) inside your backswing at the same height · Rory about {rory_cm} cm ({rory_in} in) inside"
+  },
+  "badges": [
+   {
+    "cls": "sev-high",
+    "text": "Work on this"
+   },
+   {
+    "cls": "conf-med",
+    "text": "{conf_text}"
+   }
+  ],
+  "image": {
+   "asset": "you_club_P6",
+   "alt": "Your clubhead path from the side: the orange downswing runs inside the green backswing",
+   "cls": "pathimg"
+  },
+  "sowhat": [
+   "<p>Coaches call this too shallow or stuck: the club drops under the plane while your hands and arms are left behind you. Bryce says golfers with an under-plane swing “often miss hitting the toe”. <i>Clip 1</i></p>",
+   "<p><b>Why it happens:</b> Dom says you spin into your lead side right away, which leaves your hands and arms stuck behind; you then throw the club out and flip through. <i>Clip 2</i></p>",
+   "<p><b>Try:</b> keep your backswing, put an alignment stick down the club shaft, and as you shift into your lead side drop your hands and arms down in front of the stick. Go slowly, with 50 to 100 yard shots first. <i>Clip 2</i></p>",
+   "<p><b>Coaches disagree</b> on whether dropping the club under the plane is a goal. Bryce praises Jake Knapp for it after an over-plane takeaway (paraphrased, no clip). Dom treats it as a fault that leads to a throw. AthleticMotionGolf asks why you would want to put it way under plane. <i>Clips 2 and 3</i></p>"
+  ],
+  "compare": {
+   "image": "cmp_club_P6",
+   "alt": "You and Rory at the downswing, side view, with clubhead paths drawn",
+   "label": "You vs Rory · side view · club path",
+   "key": "<p class=\"pkey\"><span><i style=\"background:#2fd35c\"></i>backswing</span><span><i style=\"background:#ff9f1c\"></i>downswing</span><span>dashed = lines set at address</span></p>",
+   "verdict": "Your downswing comes down about {you_cm} cm inside your backswing. Rory's comes down about {rory_cm} cm inside his."
+  },
+  "clips_title": "Coach clips &amp; what to try",
+  "clips": [
+   {
+    "id": "sh_toe",
+    "label": "Clip 1.",
+    "text": "A swing that is over or under plane aims left or right of target and the face has to compensate. He says a closed face and an under-plane swing make a draw, and golfers with an underplaying swing “often miss hitting the toe”.",
+    "channel": "brycemooneygolf",
+    "video": "Golf Swing Plane | The TICKET To Hitting it STRAIGHTER",
+    "t": "3:20",
+    "yt": "acMD9ZIIp4Y",
+    "ts": 200,
+    "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+    "dur": 31
+   },
+   {
+    "id": "sh_spin",
+    "label": "Clip 2.",
+    "text": "Spinning “right away” into your lead side leaves your hands and arms “stuck behind”, so you throw the club head outside your hands and flip through, and shots “start left and go left”. The fix: put “an alignment stick down the club shaft” and drop your hands and arms down in front of it, slowly.",
+    "channel": "DomCaminitiGolf",
+    "video": "Drill to fix your spin out",
+    "t": "0:41",
+    "yt": "q7J3fcVDaOY",
+    "ts": 41,
+    "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+    "dur": 56
+   },
+   {
+    "id": "sh_goal",
+    "label": "Clip 3.",
+    "text": "If your arm and wrist structure at the top already has the club inside your hands, they ask “why would you want to continue to put it way under plane”. Lower the arms, turn the body and shift the pressure instead.",
+    "channel": "AthleticMotionGolf",
+    "video": "How To Shallow The Golf Club",
+    "t": "1:44",
+    "yt": "eN-VKn77xHs",
+    "ts": 104,
+    "ksi": "ksi_01a225a2-865d-7ab0-b6a2-436876742876",
+    "dur": 18
+   }
+  ],
+  "details": {
+   "note": "How far your downswing sits from your backswing at the same height off the ground, measured from the traced clubhead path against the two lines set at address. Positive means further from you (outside); negative means closer (inside). Raw figures are fractions of your shoulder-to-hip length (taken as about 50 cm): cm = fraction × 50, fraction in brackets.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Downswing minus backswing, shaft-plane line",
+     "{you_cm_signed} cm ({you_frac})",
+     "{rory_cm_signed} cm ({rory_frac})"
+    ],
+    [
+     "Downswing minus backswing, belly-button line",
+     "{you2_cm_signed} cm ({you2_frac})",
+     "{rory2_cm_signed} cm ({rory2_frac})"
+    ]
+   ],
+   "foot": "{camera_note}This is the same number the over-the-top check reads, from its other side. The path is drawn only where the club was clearly visible. No coach gives a distance, so the line is set at twice Rory's."
+  }
+ }
+}

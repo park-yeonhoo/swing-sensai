@@ -1,0 +1,544 @@
+{
+ "slug": "ball_position_and_alignment",
+ "name": "Ball position and alignment",
+ "aliases": [
+  "aiming wrong",
+  "feet aimed at the target",
+  "poor alignment",
+  "ball too far back or forward",
+  "alignment station"
+ ],
+ "what_it_is": "Where the ball sits in the stance, and where the clubface, feet, hips and shoulders point at address. Coaches say aim the face at the target and set the body parallel left of the target line; aiming the body at the target aims the face right and forces a compensation.",
+ "shows_in": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1"
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Two alignment sticks: one aimed from the ball at the target along the clubface, one parallel to it under the feet, knees, hips and shoulders. A third stick 6 ft out on the target line with another a foot to the right makes the zone.",
+   "in_our_points": "Relative alignment only: the direction of the ankle line, hip line and shoulder line against each other, from the keypoints in a DTL view (foreshortened, so use the width ratios as camera.py does). The real target line and the clubface aim are not in the picture unless a stick is visible, so absolute aim is not measurable. Clubface aim needs src/club.py and still has no target.",
+   "good": "Dom: 'aiming your club face at your intended target' and 'aiming your feet and body parallel to your target line' (feet, knees, hips, shoulders all parallel left). Athletic Motion: feet square or parallel, shoulders and hips a couple of degrees open. Bryce for the driver: feet aimed at the target, shoulders slightly closed.",
+   "fault": "Dom: feet and body aimed at the target, which points the face right of it so the golfer builds a swing to pull the ball back left. Athletic Motion: lining up with the camera as the target, or the feet and spine tilted so the shoulders are about 15 degrees closed.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "NPtrMPvtg1k",
+     "ksi": "ksi_01a225a3-919c-7882-a076-6f77b366f373",
+     "t": [
+      39,
+      66
+     ]
+    },
+    {
+     "yt": "DhMzpmk4hvo",
+     "ksi": "ksi_01a2259f-9a94-74d2-a823-3ffd8fc4a0f6",
+     "t": [
+      21,
+      70
+     ]
+    },
+    {
+     "yt": "w8xnFzvxvKI",
+     "ksi": "ksi_01a225a2-3a8a-7e12-926f-5aee70b9fc87",
+     "t": [
+      80,
+      110
+     ]
+    },
+    {
+     "yt": "hst2Pbua6Yc",
+     "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+     "t": [
+      28,
+      60
+     ]
+    },
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      138,
+      208
+     ]
+    },
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      505,
+      540
+     ]
+    },
+    {
+     "yt": "fDJQj_kgudA",
+     "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+     "t": [
+      173,
+      290
+     ]
+    }
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Ball position along the stance: iron in the middle of the stance and under the lead ear; driver under the lead armpit or on the instep or inside edge of the lead foot; distance wedges under the trail ear. Bryce uses a T-claw and string to place it.",
+   "in_our_points": "Partly: the lead ear and the ankle keypoints give the reference points, but the ball is not tracked. A ball detector or the clubhead position at address (club.py) would give the ball x; then ball x against lead-ear x and the ankle midpoint in stance widths.",
+   "good": "Dom: 'in the middle of your stance with an iron and under your lead ear', driver 'under your lead armpit and on the instep of your lead foot'. Bryce: 'on the inside of your front foot' for driver.",
+   "fault": "Ball too far back (Dom on a student: under the lead eye with feet straight and a weak grip), or the ball moved forward so the chest points at the ball and opens the shoulders (Athletic Motion).",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      99,
+      135
+     ]
+    },
+    {
+     "yt": "hst2Pbua6Yc",
+     "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+     "t": [
+      134,
+      145
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      14,
+      22
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      67,
+      80
+     ]
+    },
+    {
+     "yt": "fDJQj_kgudA",
+     "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+     "t": [
+      126,
+      170
+     ]
+    },
+    {
+     "yt": "Rop5V4VJwYc",
+     "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+     "t": [
+      435,
+      450
+     ]
+    }
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Shoulder line against the feet line: with the ball forward, the right shoulder sits lower and the shoulders stay square to a few degrees open; Bryce reads shoulder slant as the direction the club path follows.",
+   "in_our_points": "Face-on: shoulder_tilt_deg and hip_tilt_deg at P1 from keypoints (already in metrics.py). Rotation of the shoulder line against the feet line shows only from DTL, relative to the ankle line.",
+   "good": "Athletic Motion: right shoulder a little lower, shoulders square or slightly open even with the ball forward. Bryce (driver): back shoulder a little lower than the front shoulder.",
+   "fault": "Facing the chest to a forward ball (about 15 degrees open shoulders, Athletic Motion); Bryce: right shoulder further in and left further out promotes the over-the-top move.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      160,
+      250
+     ]
+    },
+    {
+     "yt": "fDJQj_kgudA",
+     "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+     "t": [
+      183,
+      290
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Dom: aimed at the trees, a well-struck straight shot goes into them; a good swing only looks bad because it is aligned to miss.",
+   "sources": [
+    {
+     "yt": "NPtrMPvtg1k",
+     "ksi": "ksi_01a225a3-919c-7882-a076-6f77b366f373",
+     "t": [
+      0,
+      34
+     ]
+    },
+    {
+     "yt": "w8xnFzvxvKI",
+     "ksi": "ksi_01a225a2-3a8a-7e12-926f-5aee70b9fc87",
+     "t": [
+      37,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dom: with feet and body aimed at the target the brain starts the ball left of where it is aimed, which promotes coming down steep, stalling rotation, dropping the club under and throwing the trail hand.",
+   "sources": [
+    {
+     "yt": "DhMzpmk4hvo",
+     "ksi": "ksi_01a2259f-9a94-74d2-a823-3ffd8fc4a0f6",
+     "t": [
+      26,
+      46
+     ]
+    },
+    {
+     "yt": "w8xnFzvxvKI",
+     "ksi": "ksi_01a225a2-3a8a-7e12-926f-5aee70b9fc87",
+     "t": [
+      54,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Athletic Motion: the setup shapes the backswing and the backswing shapes the downswing; a poor alignment forces big compensations to pull the ball back on line, and good setups steer the takeaway.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      275,
+      300
+     ]
+    },
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      541,
+      575
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bryce: a ball too far back or forward hurts launch and left/right control; with the driver the forward ball plus shoulder tilt lets the golfer hit up on it.",
+   "sources": [
+    {
+     "yt": "fDJQj_kgudA",
+     "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+     "t": [
+      126,
+      145
+     ]
+    },
+    {
+     "yt": "Rop5V4VJwYc",
+     "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+     "t": [
+      435,
+      470
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Setting the alignment stick at the feet aimed at the target, which pushes the face aim right of it.",
+   "sources": [
+    {
+     "yt": "hst2Pbua6Yc",
+     "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+     "t": [
+      40,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Using the camera or a fairway line as the target on the range, then losing alignment when stepping into a real shot.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      262,
+      296
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Gripping after lining up, so the face moves off the line; Athletic Motion sets the grip first, then right foot, left foot, then lines up while glancing at the target.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      743,
+      830
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Alignment station and zone game",
+   "how": "One stick aimed along the clubface at the target, a second stick parallel for the feet and body. Six feet out, a stick on the target line and another a foot to the right. Start at least six or seven of ten shots in the zone without over-curving.",
+   "fixes": "feet and body aimed at the target",
+   "sources": [
+    {
+     "yt": "NPtrMPvtg1k",
+     "ksi": "ksi_01a225a3-919c-7882-a076-6f77b366f373",
+     "t": [
+      39,
+      105
+     ]
+    },
+    {
+     "yt": "DhMzpmk4hvo",
+     "ksi": "ksi_01a2259f-9a94-74d2-a823-3ffd8fc4a0f6",
+     "t": [
+      49,
+      100
+     ]
+    },
+    {
+     "yt": "ErcE6V0rtfE",
+     "ksi": "ksi_01a225a2-1a13-7471-a221-07c0ca9fd6c9",
+     "t": [
+      110,
+      130
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stick across the chest",
+   "how": "Hold a long club or stick tight to the chest and stand over it so it matches the shaft of the club; check shoulders and hips separately because they are not always the same.",
+   "fixes": "open shoulders with closed hips, or the reverse",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      652,
+      735
+     ]
+    }
+   ]
+  },
+  {
+   "name": "T-claw and string",
+   "how": "Use a T-claw string to put the ball exactly off the inside of the lead foot, a second one to aim the feet at the target.",
+   "fixes": "ball position drifting between swings",
+   "sources": [
+    {
+     "yt": "fDJQj_kgudA",
+     "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+     "t": [
+      149,
+      170
+     ]
+    },
+    {
+     "yt": "fDJQj_kgudA",
+     "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+     "t": [
+      236,
+      250
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Justin Rose",
+   "what_to_see": "Alignment stick on the target line, a zone pole, and a second stick aiming feet and body parallel left of it; then a stock shot that starts a little right and curves back.",
+   "sources": [
+    {
+     "yt": "w8xnFzvxvKI",
+     "ksi": "ksi_01a225a2-3a8a-7e12-926f-5aee70b9fc87",
+     "t": [
+      80,
+      134
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "Rory McIlroy (Dom's breakdown)",
+   "what_to_see": "Club face aimed at the target with feet, knees, hips, shoulders and body parallel to the target line.",
+   "sources": [
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      25,
+      38
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Feet and body aimed somewhere well right of the intended target while he looks left of them; a one-handicap with a left miss.",
+   "sources": [
+    {
+     "yt": "DhMzpmk4hvo",
+     "ksi": "ksi_01a2259f-9a94-74d2-a823-3ffd8fc4a0f6",
+     "t": [
+      0,
+      46
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Alignment stick for the feet but none for the face, so the face points right and the swing stays on top of the plane to pull it back.",
+   "sources": [
+    {
+     "yt": "w8xnFzvxvKI",
+     "ksi": "ksi_01a225a2-3a8a-7e12-926f-5aee70b9fc87",
+     "t": [
+      37,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student, before)",
+   "what_to_see": "Feet aimed too far right, shoulders open, no alignment sticks.",
+   "sources": [
+    {
+     "yt": "-881MfPwiHI",
+     "ksi": "ksi_01a225a2-5a47-7320-b3cb-2177f0269ec0",
+     "t": [
+      0,
+      20
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "Where the shoulders point at address",
+   "sides": [
+    {
+     "says": "Dom: feet, knees, hips, shoulders and body all parallel to the target line; the shoulders look shut to the DTL camera only because the trail shoulder is tilted lower.",
+     "sources": [
+      {
+       "yt": "0ySA4F9c1UU",
+       "ksi": "ksi_01a225a2-805c-7e13-915e-87dc55ce9829",
+       "t": [
+        6,
+        18
+       ]
+      },
+      {
+       "yt": "S4aWkhp7nxg",
+       "ksi": "ksi_01a225a3-7b06-7190-9e14-1d750863c35a",
+       "t": [
+        108,
+        123
+       ]
+      },
+      {
+       "yt": "W8ktSq3lcRM",
+       "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+       "t": [
+        25,
+        38
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: a couple of degrees open shoulders and hips are normal for the best players, with feet square or parallel.",
+     "sources": [
+      {
+       "yt": "FP7IwhJbIBw",
+       "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+       "t": [
+        160,
+        180
+       ]
+      },
+      {
+       "yt": "FP7IwhJbIBw",
+       "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+       "t": [
+        505,
+        540
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Bryce (driver): feet at the target, shoulders slightly closed so the path follows the shoulders inside.",
+     "sources": [
+      {
+       "yt": "fDJQj_kgudA",
+       "ksi": "ksi_01a225a2-a7c6-76a1-ba01-96c195215283",
+       "t": [
+        236,
+        290
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "poor_setup_posture",
+  "grip_strength",
+  "clubface_at_takeaway",
+  "takeaway_club_inside"
+ ],
+ "evidence": {
+  "videos": 14,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "high"
+ }
+}

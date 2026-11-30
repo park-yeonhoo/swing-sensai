@@ -1,0 +1,453 @@
+{
+  "slug": "across_the_line_or_laid_off_at_top",
+  "name": "Across the line or laid off at the top",
+  "aliases": [
+    "laid off",
+    "pointing to left field",
+    "across the line",
+    "pointing to right field",
+    "shaft on the plane line at the top"
+  ],
+  "what_it_is": "At P4, extend a line from the ball through the hands. A shaft on the line is on plane, to the right (pointing right field) is across the line, to the left (pointing left field) is laid off. Dom is the main voice; he says either can be played but prefers slightly across to laid off, and fixes the takeaway rather than the top.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P4"
+      ],
+      "line_or_measure": "Dom: line from the golf ball through the hands; the shaft at the top is on the line, left of it (laid off) or right of it (across).",
+      "in_our_points": "Shaft line (club.py, SAM mask principal axis) and its direction at P4 vs the line from the ball (clubhead at address) through the mid-wrist point. Signed angle between the two: shaft pointing toward the target side of the line is laid off, away from the target is across. Right-handed DTL: target is left in the image.",
+      "good": "Dom: 'the shaft is right on that line. Anything to the right of this line would be across the line, anything to the left would be laid off.'",
+      "fault": "Laid off: shaft 'pointing to left field very laid off'. Across: 'too far across the line where the shaft is pointing to right field'.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            82.0,
+            95.0
+          ]
+        },
+        {
+          "yt": "xAbMXAQyd-M",
+          "ksi": "ksi_01a225a3-6c5c-7802-989d-8400ba310d62",
+          "t": [
+            25.0,
+            45.0
+          ]
+        },
+        {
+          "yt": "U87ZrcIRNx0",
+          "ksi": "ksi_01a225a3-6e73-7f82-b87a-f5d4f6ca6942",
+          "t": [
+            64.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "Fc0Up6nzHFg",
+          "ksi": "ksi_01a225a1-d4e6-7050-bb30-90a0f49a0831",
+          "t": [
+            44.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P3",
+        "P4"
+      ],
+      "line_or_measure": "Bryce: plane line from the ball through the trail elbow at address, the clubhead should trace it going back and down.",
+      "in_our_points": "Line from the clubhead at address through the trail elbow keypoint at P1; the clubhead/hands path vs that line through P3 to P5 (club.py). Different reference line from Dom's.",
+      "good": "'The longer your clubhead traces this plane line on the backswing and downswing, generally the more consistent you'll be.'",
+      "fault": "Backswing off the line in the opposite direction from the downswing: under-plane back, over-plane down.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "rkMz2ts0Hks",
+          "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+          "t": [
+            205.0,
+            225.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            96.0,
+            120.0
+          ]
+        },
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            270.0,
+            298.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: laid off from hands lifting and working out and away, the shaft's momentum then wants to steepen in transition, so the golfer has to loop and drop the hands back or drop the club under the plane late.",
+      "sources": [
+        {
+          "yt": "xAbMXAQyd-M",
+          "ksi": "ksi_01a225a3-6c5c-7802-989d-8400ba310d62",
+          "t": [
+            25.0,
+            75.0
+          ]
+        },
+        {
+          "yt": "ZWo8QarFUL8",
+          "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+          "t": [
+            0.0,
+            35.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: laid off with the trail arm pinned and trapped behind steepens in every frame and gives pulls or pull-fades.",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            25.0,
+            70.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: across the line with a wide open face leaves no way to get the shaft back on the plane.",
+      "sources": [
+        {
+          "yt": "U87ZrcIRNx0",
+          "ksi": "ksi_01a225a3-6e73-7f82-b87a-f5d4f6ca6942",
+          "t": [
+            64.0,
+            92.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom on Gotterup: across the line and steep going down, but the shaft falls back and shallows later; 'can you play amazing golf' yes, 'a swing we should model' no.",
+      "sources": [
+        {
+          "yt": "Fc0Up6nzHFg",
+          "ksi": "ksi_01a225a1-d4e6-7050-bb30-90a0f49a0831",
+          "t": [
+            44.0,
+            92.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Bryce: a backswing on the opposite plane from the downswing is common; an under-plane back often goes with an over-plane down and the backswing is the thing to change.",
+      "sources": [
+        {
+          "yt": "acMD9ZIIp4Y",
+          "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+          "t": [
+            270.0,
+            298.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Dom: hands lifting and working out and away in the takeaway, lacking depth (hands covering the lead bicep).",
+      "sources": [
+        {
+          "yt": "xAbMXAQyd-M",
+          "ksi": "ksi_01a225a3-6c5c-7802-989d-8400ba310d62",
+          "t": [
+            0.0,
+            45.0
+          ]
+        },
+        {
+          "yt": "ZWo8QarFUL8",
+          "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+          "t": [
+            0.0,
+            25.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: lower body restricted, trail arm pinned.",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            8.0,
+            35.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: weak grip and open face with a long swing gives across the line (Bryson).",
+      "sources": [
+        {
+          "yt": "U87ZrcIRNx0",
+          "ksi": "ksi_01a225a3-6e73-7f82-b87a-f5d4f6ca6942",
+          "t": [
+            64.0,
+            80.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Stick two feet behind, hands inside it",
+      "how": "Put a stick two feet behind you at hand height or just above (down the line, straight up). Hands work inside the stick around your turn, clubhead stays up and outside the stick. 'Cheating' is hands going out and lifting.",
+      "fixes": "hands out and away in the takeaway (laid off)",
+      "sources": [
+        {
+          "yt": "xAbMXAQyd-M",
+          "ksi": "ksi_01a225a3-6c5c-7802-989d-8400ba310d62",
+          "t": [
+            75.0,
+            110.0
+          ]
+        },
+        {
+          "yt": "ZWo8QarFUL8",
+          "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+          "t": [
+            38.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Door frame",
+      "how": "Hands work inside the door frame, clubhead stays outside it and at the height of the hands by hinging the wrist vertically.",
+      "fixes": "clubhead too low and behind the hands",
+      "sources": [
+        {
+          "yt": "Yc0bFLU1vZc",
+          "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+          "t": [
+            43.0,
+            80.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Shaft right on the ball-through-hands line at the top.",
+      "sources": [
+        {
+          "yt": "Ys4D_TYXATQ",
+          "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+          "t": [
+            69.0,
+            95.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Scottie Scheffler (Dom)",
+      "what_to_see": "Dom's contrast: shaft points right back at the ball halfway back, held up against golfers whose shaft is outside.",
+      "sources": [
+        {
+          "yt": "_2eP4VLyLFc",
+          "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+          "t": [
+            15.0,
+            30.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom's student)",
+      "what_to_see": "Laid off with trail arm pinned.",
+      "sources": [
+        {
+          "yt": "XlcbHGgbI7I",
+          "ksi": "ksi_01a224eb-4b50-7413-aab9-6956adf16925",
+          "t": [
+            0.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Jon Rahm (Dom's review)",
+      "what_to_see": "Laid off, shaft pointing to left field, bowed wrist.",
+      "sources": [
+        {
+          "yt": "kuHasK2ghIE",
+          "ksi": "ksi_01a225a3-5e65-7be3-8f5f-6acaf462e9e3",
+          "t": [
+            10.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Bryson DeChambeau (Dom's review)",
+      "what_to_see": "Across the line, shaft pointing to right field, open face.",
+      "sources": [
+        {
+          "yt": "U87ZrcIRNx0",
+          "ksi": "ksi_01a225a3-6e73-7f82-b87a-f5d4f6ca6942",
+          "t": [
+            64.0,
+            80.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Chris Gotterup (Dom's review)",
+      "what_to_see": "Longer and across the line at the top.",
+      "sources": [
+        {
+          "yt": "Fc0Up6nzHFg",
+          "ksi": "ksi_01a225a1-d4e6-7050-bb30-90a0f49a0831",
+          "t": [
+            44.0,
+            60.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Laid off or across: which is the worse miss?",
+      "sides": [
+        {
+          "says": "Dom: 'we would rather you be a little bit more across the line rather than laid off', because a laid-off shaft steepens by momentum in transition.",
+          "sources": [
+            {
+              "yt": "xAbMXAQyd-M",
+              "ksi": "ksi_01a225a3-6c5c-7802-989d-8400ba310d62",
+              "t": [
+                25.0,
+                60.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Dom also calls across the line a fault when the golfer is too long with an open face (Bryson), and says Gotterup's across-the-line swing is playable but not a model; there is no number for how far is too far.",
+          "sources": [
+            {
+              "yt": "U87ZrcIRNx0",
+              "ksi": "ksi_01a225a3-6e73-7f82-b87a-f5d4f6ca6942",
+              "t": [
+                64.0,
+                92.0
+              ]
+            },
+            {
+              "yt": "Fc0Up6nzHFg",
+              "ksi": "ksi_01a225a1-d4e6-7050-bb30-90a0f49a0831",
+              "t": [
+                44.0,
+                92.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Which reference line?",
+      "sides": [
+        {
+          "says": "Dom: ball through the hands.",
+          "sources": [
+            {
+              "yt": "Ys4D_TYXATQ",
+              "ksi": "ksi_01a225a3-6439-7f82-8f59-e38ecb11103c",
+              "t": [
+                82.0,
+                95.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Bryce: ball through the trail elbow at address; he says a line along the address shaft is 'not the best way' because shaft droop makes almost every golfer look over-plane.",
+          "sources": [
+            {
+              "yt": "acMD9ZIIp4Y",
+              "ksi": "ksi_01a225a2-b53c-7b30-8b62-63c59b2b1873",
+              "t": [
+                68.0,
+                118.0
+              ]
+            },
+            {
+              "yt": "rkMz2ts0Hks",
+              "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+              "t": [
+                205.0,
+                225.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "trail_elbow_position_at_top",
+    "restricted_backswing_turn",
+    "clubface_at_top",
+    "false_depth_in_backswing",
+    "steep_downswing",
+    "takeaway_club_outside"
+  ],
+  "evidence": {
+    "videos": 11,
+    "channels": [
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "medium"
+  }
+}

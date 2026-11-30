@@ -1,0 +1,108 @@
+{
+ "slug": "poor_setup_posture",
+ "work": {
+  "rank": "P1 Setup · side view",
+  "title": "Your address posture needs work",
+  "lede": "At address, {faults}.",
+  "measure": {
+   "v": "{bend}°",
+   "u": "bend at the waist (Dom: about 135 to 140°) · Rory {rbend}°"
+  },
+  "image": {
+   "asset": "dtl_P1",
+   "alt": "Your setup from the side, with the lines set at address"
+  },
+  "compare": {
+   "image": "cmp_dtl_P1",
+   "alt": "You and Rory at address from the side, with shoulder, hip, knee and ankle joined",
+   "label": "You vs Rory · side view · setup",
+   "verdict": "Bend at the waist: you {bend}°, Rory {rbend}°. Knee bend: you {knee}°, Rory {rknee}°. Your numbers are corrected for your camera's angle, so the picture alone can look a little different."
+  },
+  "badges": [
+   {
+    "cls": "sev-high",
+    "text": "Work on this"
+   },
+   {
+    "cls": "conf-med",
+    "text": "Fairly sure: read from body points and corrected for your camera's angle"
+   }
+  ],
+  "sowhat": [
+   "<p>Coaches say your body shape is set before the club moves, and hips pushed back behind the heels lead to early extension later. Dom's side-view numbers: bend at the waist “about one hundred and thirty five to one hundred and forty degrees”, with your hands dangling “under your shoulders or just outside of your shoulders”. <i>Clip 1</i></p>",
+   "<p><b>Why it happens:</b> AthleticMotionGolf says golfers bend forward by throwing the hips back, which rocks them onto their heels. <i>Clip 2</i></p>",
+   "<p><b>Try:</b> get bent over, crack your knees, and let your fingertips reach about the top of your kneecaps with a mid iron, then pop your hands together and grip. <i>Clip 3</i></p>",
+   "<p><b>Coaches disagree</b> on one part of setup we cannot see from the side: how far the spine tilts away from the target. Dom wants a little tilt with the lead hip bumped toward the target; AthleticMotionGolf says a spine tilted back leaves you behind the ball (paraphrased, no clip).</p>"
+  ],
+  "clips_title": "Coach clips &amp; what to try",
+  "clips": [
+   {
+    "id": "ps_waist",
+    "label": "Clip 1.",
+    "text": "From the side, your head, neck and back make one straight line; a little rounding is fine. You bend at the waist “about one hundred and thirty five to one hundred and forty degrees”, and your hands dangle “under your shoulders or just outside of your shoulders” with little tension.",
+    "channel": "DomCaminitiGolf",
+    "video": "[PART 2] How to build a consistent swing from start to finish",
+    "t": "0:43",
+    "yt": "zzNjm751CWk",
+    "ts": 43,
+    "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+    "dur": 27
+   },
+   {
+    "id": "ps_hips",
+    "label": "Clip 2.",
+    "text": "Told to bend forward from the hips, “what everybody does is throw the hips back”, which makes you “rock to your heels”. He feels the front of his feet gripping the ground and cracks his knees instead.",
+    "channel": "AthleticMotionGolf",
+    "video": "How Far Should You Stand Away From The Ball? Golf Stance Set Up Like a Tour Pro!",
+    "t": "3:09",
+    "yt": "yoFCLW2mSRU",
+    "ts": 189,
+    "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+    "dur": 28
+   },
+   {
+    "id": "ps_fingers",
+    "label": "Clip 3.",
+    "text": "Get bent over, “crack your knees”, and with a mid iron feel your fingertips “at the top of your knee caps”. Driver is a little taller, short irons a little more bent. Pop your hands together for the right amount of forward bend.",
+    "channel": "AthleticMotionGolf",
+    "video": "How Far Should You Stand Away From The Ball? Golf Stance Set Up Like a Tour Pro!",
+    "t": "5:31",
+    "yt": "yoFCLW2mSRU",
+    "ts": 331,
+    "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+    "dur": 31
+   }
+  ],
+  "details": {
+   "note": "Body shape at address from body points on the side-view video, median of the still frames before the club moves. Bend at the waist is the angle at the hip between shoulder and knee (180° is standing straight). Raw distances are fractions of your shoulder-to-hip length (about 50 cm).",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Bend at the waist",
+     "{bend}°",
+     "{rbend}°"
+    ],
+    [
+     "Knee bend",
+     "{knee}°",
+     "{rknee}°"
+    ],
+    [
+     "Hands against shoulders",
+     "{hands_phrase}",
+     "{rhands_phrase}"
+    ],
+    [
+     "Head, neck and back line, off straight",
+     "{neck}°",
+     ""
+    ]
+   ],
+   "foot": "Flags: bend over 140° (Dom's top number), knee bend under 12° (half of Rory's), hands more than 7 cm out past the shoulders (twice Rory's). The head, neck and back line is shown but never flagged: the ear points it uses are the least steady in the model. Corrected for your side camera's angle, and called only if the answer holds across that angle's uncertainty."
+  }
+ }
+}

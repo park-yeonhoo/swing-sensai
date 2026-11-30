@@ -1,0 +1,721 @@
+{
+ "slug": "poor_setup_posture",
+ "name": "Poor setup posture",
+ "aliases": [
+  "bad address position",
+  "rounded or too tall posture",
+  "sitting back on the heels",
+  "back-tilted or left-tilted spine",
+  "arms hanging too far out",
+  "weight on heels"
+ ],
+ "what_it_is": "The body shape at address is off: spine tilted too far back or toward the target, hips pushed back behind the heels, wrong forward bend, arched or rounded back, hands too far out, or weight on the heels. Coaches say it is set before the club moves and pushes the takeaway and later compensations.",
+ "shows_in": [
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Spine line and hip line drawn on the body at address: spine against vertical, hips against level; shoulder tilt read separately (Athletic Motion).",
+   "in_our_points": "Face-on: hip_tilt_deg from the hip keypoints (already in metrics.py), and the lean of the mid-shoulder to mid-hip line from vertical (ang_from_vertical on P1). Shoulder tilt from the shoulder keypoints.",
+   "good": "Athletic Motion: spine neutral, 'ninety degrees would be dead neutral, dead vertical', hips level to the ground, shoulder tilt made with the shoulders and not by tilting the spine. Dom: 5 to 10 degrees of upper-body tilt away from the target with the lead hip bumped toward it.",
+   "fault": "Athletic Motion: spine tilted back behind the ball to 'scoop it up', or tilted toward the target to 'hit down'. Dom: spine tilted toward the target / upper body out in front of the lower body.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      24,
+      130
+     ]
+    },
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      359,
+      410
+     ]
+    },
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      64,
+      92
+     ]
+    },
+    {
+     "yt": "hst2Pbua6Yc",
+     "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+     "t": [
+      89,
+      102
+     ]
+    },
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      43,
+      68
+     ]
+    },
+    {
+     "yt": "Rop5V4VJwYc",
+     "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+     "t": [
+      450,
+      470
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Forward bend at the hips: Dom quotes the angle at the waist; Athletic Motion uses fingertips to the top of the kneecaps. Also one straight line through head, neck and back, with a little rounding allowed.",
+   "in_our_points": "DTL: angle at the hip from the shoulder, hip and knee keypoints (joint_angle), and torso lean from vertical (spine_angle_deg in metrics.py). Ear-shoulder-hip straightness for the back line. Side clips are off DTL by 25 to 32 degrees in our set, so angles read flatter than they are.",
+   "good": "Dom: 'bending over at the waist about one hundred and thirty five to one hundred and forty degrees', head, neck and back in one line. Athletic Motion: fingertips about at the top of the kneecaps with a mid-iron; neck relaxed so you look out of the middle of the eyes; no deep arch in the lower back.",
+   "fault": "Standing too tall with an arched lower back and shoulders pulled open (Dom on Fitzpatrick); a very rounded, tall, close posture (Dom on a student); chin up with a 'barstool' arch (Athletic Motion).",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      36,
+      64
+     ]
+    },
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      0,
+      25
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      321,
+      420
+     ]
+    },
+    {
+     "yt": "scB-4vPL9ss",
+     "ksi": "ksi_01a225a0-6ea9-7543-9b3f-38b7cce7fe77",
+     "t": [
+      0,
+      15
+     ]
+    },
+    {
+     "yt": "-881MfPwiHI",
+     "ksi": "ksi_01a225a2-5a47-7320-b3cb-2177f0269ec0",
+     "t": [
+      0,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Hip depth and knee bend: the pelvis over the ankles (seam of the shorts by the hip joint above the ankle), shins angled forward, not vertical shins with the pelvis pushed back behind the heels. Athletic Motion draws vertical lines from the hip and the ankle.",
+   "in_our_points": "DTL: horizontal offset of the hip keypoint from the ankle keypoint at P1, in torso lengths (pelvis_vs_feet_center is the face-on version in metrics.py). Shin angle from vertical from the knee and ankle keypoints: knee ahead of the ankle means forward knee bend.",
+   "good": "Athletic Motion: 'center of the hips kind of over the ankle', a forward knee bend that angles the shins forward, feel the front of the feet gripping the ground. Dom: more weight on the balls of the feet instead of back on the heels.",
+   "fault": "Hips back behind the heels with vertical shins ('bending the knees back', sitting on a barstool). Athletic Motion ties it to early extension in the backswing and downswing.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      110,
+      215
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      224,
+      312
+     ]
+    },
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      430,
+      480
+     ]
+    },
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      47,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Arm hang and distance from the ball: a hang-loose sign (thumb and little finger out) or about a hand's width between the butt of the grip and the belt buckle; the shaft pointing at the belt buckle; hands under or just outside the shoulders.",
+   "in_our_points": "Partly: wrist midpoint distance from the hip/belt in torso lengths from keypoints. The true check needs the grip butt, which is the top end of the shaft line from src/club.py (club work in progress); shaft pointing at the belt buckle = the extended shaft line against the hip keypoint line.",
+   "good": "Dom: 'about a hang loose sign away between the butt of the club and your belt buckle', soft trail arm with a little of the lead arm on top. Athletic Motion: arms hang over the chest, 'maybe a hand's width' from grip butt to body, and a seven iron about the same distance from ball centre to ankle centre as the tour database.",
+   "fault": "Hands too far out in front of the body (Dom on Fitzpatrick); standing too far from the ball and reaching; too close and crowded (Dom: scoot closer, straighten up).",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "hst2Pbua6Yc",
+     "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+     "t": [
+      58,
+      92
+     ]
+    },
+    {
+     "yt": "FMYak3efuWc",
+     "ksi": "ksi_01a225a3-b1aa-7cb1-819c-e645404b141e",
+     "t": [
+      78,
+      95
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      441,
+      500
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      521,
+      546
+     ]
+    },
+    {
+     "yt": "HdmGDYs9_6c",
+     "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+     "t": [
+      37,
+      48
+     ]
+    }
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Stance width: Dom wants feet just outside the shoulders with an iron; Athletic Motion uses the hips as the reference, feet just outside hip width. Foot flare a little for mobility (Dom, Bryce for driver).",
+   "in_our_points": "Face-on: ankle-to-ankle distance over shoulder-to-shoulder and hip-to-hip distances at P1 from keypoints. Foot flare is not in our 17 points.",
+   "good": "Dom: 'just barely outside of shoulder width' with an iron, wider with longer clubs, narrower with wedges. Athletic Motion: 'feet just outside the width of your hips'.",
+   "fault": "Too wide (butt back, reaching) or too narrow, which Athletic Motion says makes the driver swing upright and steep.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      64,
+      80
+     ]
+    },
+    {
+     "yt": "hst2Pbua6Yc",
+     "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+     "t": [
+      120,
+      133
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      29,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P1"
+   ],
+   "line_or_measure": "Weight in the feet: Dom asks for 55 percent on the lead side, 45 trail; Bryce and Dom both say balanced on the balls of the feet, not the heels.",
+   "in_our_points": "Weight is not visible in a video. Proxy only: pelvis_vs_feet_center at P1 and heel-lift cues; do not report a percentage.",
+   "good": "Dom: 'fifty five percent of your weight on your lead side and forty five on your trail side'. Bryce: standing athletically balanced, tested by standing on an unstable disc.",
+   "fault": "Weight back on the heels (a golfer in Bryce's demo kept going back to his heels; Dom on a student).",
+   "measurable_from_one_phone": "no",
+   "sources": [
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      105,
+      118
+     ]
+    },
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      60,
+      70
+     ]
+    },
+    {
+     "yt": "edD0SsgB6TI",
+     "ksi": "ksi_01a225a2-f8d7-75b2-a4f3-750cc11d3418",
+     "t": [
+      27,
+      141
+     ]
+    },
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      47,
+      57
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Athletic Motion: a spine tilted back behind the ball hurts the takeaway and tends to roll the club inside with shoulders staying high; a spine tilted too far to the left makes the club work up and down too much. Both build the swing shape in before the club moves.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      58,
+      125
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hips set back behind the heels lead to the golfer coming toward the ball in the backswing and more in the downswing (early extension).",
+   "sources": [
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      119,
+      160
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      258,
+      268
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dom links a rounded, tall, close setup to hands lifting in the takeaway and hips opening at once, and a steep, over-the-top transition after that.",
+   "sources": [
+    {
+     "yt": "-881MfPwiHI",
+     "ksi": "ksi_01a225a2-5a47-7320-b3cb-2177f0269ec0",
+     "t": [
+      0,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Driver: tilting the spine away from the target with the ball forward keeps the upper body behind the ball and lets the club move up into impact.",
+   "sources": [
+    {
+     "yt": "Rop5V4VJwYc",
+     "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+     "t": [
+      450,
+      475
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Taught to stay behind the ball to scoop it up, or taught to hit down on it, so the spine is tilted too far one way.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      58,
+      125
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bending forward by throwing the hips back instead of hinging from the hips with the knees forward.",
+   "sources": [
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      194,
+      212
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      236,
+      262
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Playing the ball forward with the chest pointing at the ball, which opens the shoulders from 3 or 4 degrees to about 15.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      216,
+      246
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Driver-in-the-chest tail check",
+   "how": "Hold a driver against the chest, bend forward, and keep its tail between the feet. A tail off to one foot shows spine over-tilt; from DTL a small tail out the back shows a hip hinge instead of a knee squat.",
+   "fixes": "spine over-tilt left or right",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      591,
+      646
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fingertips to kneecaps",
+   "how": "Hinge from the hips, crack the knees, let the fingertips reach the top of the kneecaps, clap the hands together and grip; let the arms hang. Check hips over ankles and shins angled forward.",
+   "fixes": "too much or too little forward bend, hips back, arms off the body",
+   "sources": [
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      321,
+      360
+     ]
+    },
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      441,
+      500
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hands on thighs, trail hand to the trail knee",
+   "how": "Hands on thighs, bend at the waist with a little knee bend, reach to the top of the knees, then run the trail hand down to the bottom of the trail knee to add the spine tilt, then take the grip.",
+   "fixes": "missing spine tilt away from the target",
+   "sources": [
+    {
+     "yt": "zzNjm751CWk",
+     "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+     "t": [
+      146,
+      164
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unstable surface to find balance",
+   "how": "Set up on a yoga disc, notice what you change to stay balanced, then copy that on the ground.",
+   "fixes": "weight on the heels, upright posture",
+   "sources": [
+    {
+     "yt": "edD0SsgB6TI",
+     "ksi": "ksi_01a225a2-f8d7-75b2-a4f3-750cc11d3418",
+     "t": [
+      89,
+      141
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Swing the arms off and see if they return",
+   "how": "With the club in the setup, let the arms swing off and see if they swing back to where they started; a good spot for arm hang.",
+   "fixes": "distance from the ball",
+   "sources": [
+    {
+     "yt": "yoFCLW2mSRU",
+     "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+     "t": [
+      569,
+      586
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Rory McIlroy (Dom's breakdown)",
+   "what_to_see": "Head, neck, back and trail side in one line; about 135 degrees of bend at the waist; hands under the shoulders; a little knee bend; a hang-loose distance from the ball; feet, knees, hips, shoulders parallel to the target line.",
+   "sources": [
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      0,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "unnamed PGA Tour winner (Athletic Motion)",
+   "what_to_see": "Spine near vertical from face-on, hips level, shoulder tilt from the shoulders; the same setup with driver and iron, with a more upright spine and arms a little further out for the driver from DTL; hip centre over the ankles.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      318,
+      500
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "Matt Fitzpatrick (Dom's review)",
+   "what_to_see": "Shoulders wide open, standing very tall, hands too far out in front, lower back arched, no alignment sticks.",
+   "sources": [
+    {
+     "yt": "scB-4vPL9ss",
+     "ksi": "ksi_01a225a0-6ea9-7543-9b3f-38b7cce7fe77",
+     "t": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Before: super rounded posture, standing tall and close to the ball, feet aimed right, shoulders open. After: straighter, more bent at the waist, further from the ball.",
+   "sources": [
+    {
+     "yt": "-881MfPwiHI",
+     "ksi": "ksi_01a225a2-5a47-7320-b3cb-2177f0269ec0",
+     "t": [
+      0,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Athletic Motion demo)",
+   "what_to_see": "Chest almost off the back foot with a driver; spine tilted back with closed shoulders (about 15 degrees); the opposite extreme tilted left.",
+   "sources": [
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      58,
+      125
+     ]
+    },
+    {
+     "yt": "FP7IwhJbIBw",
+     "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+     "t": [
+      191,
+      205
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "How much the spine tilts away from the target at address with an iron",
+   "sides": [
+    {
+     "says": "Dom: tilt the spine and upper body 5 to 10 degrees back and away from the target, bump the lead hip and hands toward the target, ball under the lead ear, and he checks it with the hands covering the inner lead thigh.",
+     "sources": [
+      {
+       "yt": "hst2Pbua6Yc",
+       "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+       "t": [
+        89,
+        102
+       ]
+      },
+      {
+       "yt": "zzNjm751CWk",
+       "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+       "t": [
+        77,
+        111
+       ]
+      },
+      {
+       "yt": "CksXKHjhBME",
+       "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+       "t": [
+        63,
+        68
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: keep the spine neutral (vertical from face-on) and make the shoulder tilt with the shoulders; tilting the spine back puts you 'behind the eight ball'. Bryce agrees with Dom only for the driver (trail shoulder lower, spine tilted away).",
+     "sources": [
+      {
+       "yt": "FP7IwhJbIBw",
+       "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+       "t": [
+        24,
+        125
+       ]
+      },
+      {
+       "yt": "FP7IwhJbIBw",
+       "ksi": "ksi_01a225a1-e216-7661-a71e-5bba1cd3f1ef",
+       "t": [
+        359,
+        400
+       ]
+      },
+      {
+       "yt": "Rop5V4VJwYc",
+       "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+       "t": [
+        450,
+        470
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "point": "Stance width reference",
+   "sides": [
+    {
+     "says": "Dom: just outside shoulder width with an iron.",
+     "sources": [
+      {
+       "yt": "zzNjm751CWk",
+       "ksi": "ksi_01a225a2-b404-7950-a5fd-c299893cb748",
+       "t": [
+        64,
+        80
+       ]
+      },
+      {
+       "yt": "hst2Pbua6Yc",
+       "ksi": "ksi_01a225a3-9f04-7f31-9d23-aef4b79a3dd8",
+       "t": [
+        120,
+        133
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: feet just outside the width of the hips, using the hips and not the shoulders as the reference.",
+     "sources": [
+      {
+       "yt": "yoFCLW2mSRU",
+       "ksi": "ksi_01a225a1-b829-7b70-b97b-1f29e8dd779c",
+       "t": [
+        53,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "ball_position_and_alignment",
+  "early_extension",
+  "takeaway_club_inside",
+  "takeaway_club_outside",
+  "loss_of_width_in_takeaway"
+ ],
+ "evidence": {
+  "videos": 13,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,1948 @@
+{
+ "clip": "rory_dtl",
+ "view": "dtl",
+ "fps": 30.0,
+ "torso_px": 406.2,
+ "facing": "right",
+ "method": "SAM 2.1 base_plus video propagation, prompted at P1 by the ridge-line search",
+ "prompt": {
+  "candidate": 0,
+  "line_angle": 32.5,
+  "p1_coverage": 0.93,
+  "p1_leak": 0.25
+ },
+ "log": [],
+ "events": {
+  "P1": 15,
+  "P2": 36,
+  "P3": 54,
+  "P4": 77,
+  "P5": 97,
+  "P6": 104,
+  "P7": 108
+ },
+ "frames": [
+  {
+   "i": 15,
+   "grip": [
+    613.2,
+    1200.0
+   ],
+   "head": [
+    911.7,
+    1657.4
+   ],
+   "angle_deg": -56.9,
+   "endpoint_angle_deg": -56.9,
+   "length_px": 567.7,
+   "width_px": 13.4,
+   "elongation": 34.9,
+   "area_px": 8772,
+   "confidence": "high"
+  },
+  {
+   "i": 16,
+   "grip": [
+    615.0,
+    1201.5
+   ],
+   "head": [
+    913.7,
+    1661.8
+   ],
+   "angle_deg": -57.1,
+   "endpoint_angle_deg": -57.0,
+   "length_px": 571.5,
+   "width_px": 13.0,
+   "elongation": 36.6,
+   "area_px": 8619,
+   "confidence": "high"
+  },
+  {
+   "i": 17,
+   "grip": [
+    617.3,
+    1201.3
+   ],
+   "head": [
+    913.9,
+    1661.9
+   ],
+   "angle_deg": -57.2,
+   "endpoint_angle_deg": -57.2,
+   "length_px": 570.1,
+   "width_px": 13.1,
+   "elongation": 36.5,
+   "area_px": 8619,
+   "confidence": "high"
+  },
+  {
+   "i": 18,
+   "grip": [
+    618.9,
+    1200.9
+   ],
+   "head": [
+    913.5,
+    1661.6
+   ],
+   "angle_deg": -57.3,
+   "endpoint_angle_deg": -57.4,
+   "length_px": 568.5,
+   "width_px": 13.1,
+   "elongation": 35.9,
+   "area_px": 8721,
+   "confidence": "high"
+  },
+  {
+   "i": 19,
+   "grip": [
+    621.7,
+    1200.9
+   ],
+   "head": [
+    913.1,
+    1660.4
+   ],
+   "angle_deg": -57.4,
+   "endpoint_angle_deg": -57.6,
+   "length_px": 565.5,
+   "width_px": 13.0,
+   "elongation": 35.3,
+   "area_px": 8643,
+   "confidence": "high"
+  },
+  {
+   "i": 20,
+   "grip": [
+    623.2,
+    1199.7
+   ],
+   "head": [
+    911.0,
+    1657.8
+   ],
+   "angle_deg": -57.4,
+   "endpoint_angle_deg": -57.9,
+   "length_px": 561.8,
+   "width_px": 13.2,
+   "elongation": 34.6,
+   "area_px": 8577,
+   "confidence": "high"
+  },
+  {
+   "i": 21,
+   "grip": [
+    626.1,
+    1199.2
+   ],
+   "head": [
+    908.8,
+    1654.3
+   ],
+   "angle_deg": -57.5,
+   "endpoint_angle_deg": -58.1,
+   "length_px": 556.8,
+   "width_px": 13.1,
+   "elongation": 33.9,
+   "area_px": 8408,
+   "confidence": "high"
+  },
+  {
+   "i": 22,
+   "grip": [
+    627.6,
+    1196.7
+   ],
+   "head": [
+    912.1,
+    1661.2
+   ],
+   "angle_deg": -57.5,
+   "endpoint_angle_deg": -58.5,
+   "length_px": 567.3,
+   "width_px": 12.8,
+   "elongation": 32.2,
+   "area_px": 8322,
+   "confidence": "high"
+  },
+  {
+   "i": 23,
+   "grip": [
+    629.2,
+    1193.1
+   ],
+   "head": [
+    915.0,
+    1664.0
+   ],
+   "angle_deg": -57.6,
+   "endpoint_angle_deg": -58.8,
+   "length_px": 572.1,
+   "width_px": 12.9,
+   "elongation": 29.5,
+   "area_px": 8601,
+   "confidence": "high"
+  },
+  {
+   "i": 24,
+   "grip": [
+    629.5,
+    1188.3
+   ],
+   "head": [
+    916.5,
+    1668.8
+   ],
+   "angle_deg": -57.5,
+   "endpoint_angle_deg": -59.2,
+   "length_px": 576.8,
+   "width_px": 12.9,
+   "elongation": 26.7,
+   "area_px": 8489,
+   "confidence": "high"
+  },
+  {
+   "i": 25,
+   "grip": [
+    630.2,
+    1183.3
+   ],
+   "head": [
+    884.0,
+    1583.9
+   ],
+   "angle_deg": -57.3,
+   "endpoint_angle_deg": -57.6,
+   "length_px": 495.8,
+   "width_px": 13.2,
+   "elongation": 35.1,
+   "area_px": 7140,
+   "confidence": "high"
+  },
+  {
+   "i": 26,
+   "grip": [
+    630.9,
+    1176.8
+   ],
+   "head": [
+    874.6,
+    1558.0
+   ],
+   "angle_deg": -57.1,
+   "endpoint_angle_deg": -57.4,
+   "length_px": 473.4,
+   "width_px": 13.3,
+   "elongation": 33.5,
+   "area_px": 6879,
+   "confidence": "high"
+  },
+  {
+   "i": 27,
+   "grip": [
+    631.3,
+    1169.0
+   ],
+   "head": [
+    863.3,
+    1530.1
+   ],
+   "angle_deg": -56.9,
+   "endpoint_angle_deg": -57.3,
+   "length_px": 449.1,
+   "width_px": 13.1,
+   "elongation": 31.7,
+   "area_px": 6501,
+   "confidence": "high"
+  },
+  {
+   "i": 28,
+   "grip": [
+    630.3,
+    1157.8
+   ],
+   "head": [
+    848.4,
+    1493.7
+   ],
+   "angle_deg": -56.7,
+   "endpoint_angle_deg": -57.0,
+   "length_px": 418.8,
+   "width_px": 13.3,
+   "elongation": 29.3,
+   "area_px": 6130,
+   "confidence": "high"
+  },
+  {
+   "i": 29,
+   "grip": [
+    629.5,
+    1147.3
+   ],
+   "head": [
+    832.9,
+    1454.7
+   ],
+   "angle_deg": -56.1,
+   "endpoint_angle_deg": -56.5,
+   "length_px": 385.3,
+   "width_px": 13.4,
+   "elongation": 26.7,
+   "area_px": 5692,
+   "confidence": "high"
+  },
+  {
+   "i": 30,
+   "grip": [
+    627.7,
+    1134.1
+   ],
+   "head": [
+    815.8,
+    1411.7
+   ],
+   "angle_deg": -55.4,
+   "endpoint_angle_deg": -55.9,
+   "length_px": 350.9,
+   "width_px": 13.4,
+   "elongation": 24.2,
+   "area_px": 5138,
+   "confidence": "high"
+  },
+  {
+   "i": 31,
+   "grip": [
+    625.6,
+    1118.7
+   ],
+   "head": [
+    797.9,
+    1365.2
+   ],
+   "angle_deg": -54.4,
+   "endpoint_angle_deg": -55.0,
+   "length_px": 315.2,
+   "width_px": 13.2,
+   "elongation": 21.8,
+   "area_px": 4579,
+   "confidence": "high"
+  },
+  {
+   "i": 32,
+   "grip": [
+    622.9,
+    1101.6
+   ],
+   "head": [
+    773.4,
+    1305.0
+   ],
+   "angle_deg": -52.8,
+   "endpoint_angle_deg": -53.5,
+   "length_px": 264.8,
+   "width_px": 13.5,
+   "elongation": 18.2,
+   "area_px": 3881,
+   "confidence": "high"
+  },
+  {
+   "i": 33,
+   "grip": [
+    621.3,
+    1086.7
+   ],
+   "head": [
+    748.8,
+    1244.6
+   ],
+   "angle_deg": -50.0,
+   "endpoint_angle_deg": -51.1,
+   "length_px": 214.4,
+   "width_px": 14.2,
+   "elongation": 14.0,
+   "area_px": 3283,
+   "confidence": "high"
+  },
+  {
+   "i": 34,
+   "grip": [
+    624.5,
+    1071.5
+   ],
+   "head": [
+    748.3,
+    1165.1
+   ],
+   "angle_deg": -45.5,
+   "endpoint_angle_deg": -37.1,
+   "length_px": 167.5,
+   "width_px": 14.5,
+   "elongation": 2.9,
+   "area_px": 4689,
+   "confidence": "none",
+   "reason": "mask is not line-shaped",
+   "head_ok": false
+  },
+  {
+   "i": 35,
+   "grip": [
+    624.7,
+    1050.4
+   ],
+   "head": [
+    719.7,
+    1083.8
+   ],
+   "angle_deg": -38.5,
+   "endpoint_angle_deg": -19.4,
+   "length_px": 114.8,
+   "width_px": 16.2,
+   "elongation": 1.8,
+   "area_px": 3547,
+   "confidence": "none",
+   "reason": "mask is not line-shaped",
+   "head_ok": false
+  },
+  {
+   "i": 36,
+   "grip": [
+    640.9,
+    1030.9
+   ],
+   "head": [
+    688.4,
+    977.8
+   ],
+   "angle_deg": 17.1,
+   "endpoint_angle_deg": 48.2,
+   "length_px": 80.9,
+   "width_px": 33.6,
+   "elongation": 2.3,
+   "area_px": 2596,
+   "foreshortened": true,
+   "confidence": "none",
+   "reason": "shaft points nearly at the camera (foreshortened), angle unreliable; mask is not line-shaped",
+   "head_ok": true
+  },
+  {
+   "i": 37,
+   "grip": [
+    637.1,
+    962.9
+   ],
+   "head": [
+    649.5,
+    890.5
+   ],
+   "angle_deg": 73.6,
+   "endpoint_angle_deg": 80.3,
+   "length_px": 86.5,
+   "width_px": 17.4,
+   "elongation": 3.1,
+   "area_px": 1785,
+   "foreshortened": true,
+   "confidence": "none",
+   "reason": "shaft points nearly at the camera (foreshortened), angle unreliable",
+   "head_ok": true
+  },
+  {
+   "i": 38,
+   "grip": [
+    602.9,
+    870.0
+   ],
+   "head": [
+    605.6,
+    798.4
+   ],
+   "angle_deg": 89.1,
+   "endpoint_angle_deg": 87.9,
+   "length_px": 84.6,
+   "width_px": 31.0,
+   "elongation": 2.3,
+   "area_px": 2866,
+   "foreshortened": true,
+   "confidence": "none",
+   "reason": "shaft points nearly at the camera (foreshortened), angle unreliable; mask is not line-shaped",
+   "head_ok": true
+  },
+  {
+   "i": 39,
+   "grip": [
+    574.5,
+    846.3
+   ],
+   "head": [
+    568.6,
+    710.3
+   ],
+   "angle_deg": 94.5,
+   "endpoint_angle_deg": 92.5,
+   "length_px": 148.5,
+   "width_px": 26.4,
+   "elongation": 4.6,
+   "area_px": 3498,
+   "confidence": "none",
+   "reason": "mask suddenly much shorter than its neighbours (clubhead lost)"
+  },
+  {
+   "i": 40,
+   "grip": [
+    563.0,
+    826.7
+   ],
+   "head": [
+    530.4,
+    621.8
+   ],
+   "angle_deg": 102.4,
+   "endpoint_angle_deg": 99.0,
+   "length_px": 219.8,
+   "width_px": 23.4,
+   "elongation": 7.6,
+   "area_px": 4098,
+   "confidence": "high"
+  },
+  {
+   "i": 41,
+   "grip": [
+    555.2,
+    809.3
+   ],
+   "head": [
+    489.9,
+    546.9
+   ],
+   "angle_deg": 105.4,
+   "endpoint_angle_deg": 104.0,
+   "length_px": 285.4,
+   "width_px": 15.0,
+   "elongation": 14.3,
+   "area_px": 4295,
+   "confidence": "high"
+  },
+  {
+   "i": 42,
+   "grip": [
+    548.7,
+    790.1
+   ],
+   "head": [
+    453.6,
+    466.3
+   ],
+   "angle_deg": 108.0,
+   "endpoint_angle_deg": 106.4,
+   "length_px": 355.5,
+   "width_px": 12.6,
+   "elongation": 19.4,
+   "area_px": 5093,
+   "confidence": "high"
+  },
+  {
+   "i": 43,
+   "grip": [
+    543.5,
+    772.8
+   ],
+   "head": [
+    419.7,
+    397.1
+   ],
+   "angle_deg": 109.3,
+   "endpoint_angle_deg": 108.2,
+   "length_px": 415.5,
+   "width_px": 12.3,
+   "elongation": 24.4,
+   "area_px": 5806,
+   "confidence": "high"
+  },
+  {
+   "i": 44,
+   "grip": [
+    537.3,
+    753.5
+   ],
+   "head": [
+    388.5,
+    326.6
+   ],
+   "angle_deg": 110.0,
+   "endpoint_angle_deg": 109.2,
+   "length_px": 475.8,
+   "width_px": 12.7,
+   "elongation": 29.3,
+   "area_px": 6549,
+   "confidence": "high"
+  },
+  {
+   "i": 45,
+   "grip": [
+    531.8,
+    737.2
+   ],
+   "head": [
+    366.2,
+    293.5
+   ],
+   "angle_deg": 110.3,
+   "endpoint_angle_deg": 110.5,
+   "length_px": 495.8,
+   "width_px": 12.7,
+   "elongation": 35.4,
+   "area_px": 6553,
+   "confidence": "high"
+  },
+  {
+   "i": 46,
+   "grip": [
+    524.3,
+    715.0
+   ],
+   "head": [
+    341.0,
+    230.4
+   ],
+   "angle_deg": 110.6,
+   "endpoint_angle_deg": 110.7,
+   "length_px": 542.3,
+   "width_px": 13.3,
+   "elongation": 38.1,
+   "area_px": 7355,
+   "confidence": "high"
+  },
+  {
+   "i": 47,
+   "grip": [
+    517.1,
+    691.4
+   ],
+   "head": [
+    318.3,
+    172.7
+   ],
+   "angle_deg": 110.8,
+   "endpoint_angle_deg": 111.0,
+   "length_px": 581.2,
+   "width_px": 13.7,
+   "elongation": 40.8,
+   "area_px": 7843,
+   "confidence": "high"
+  },
+  {
+   "i": 48,
+   "grip": [
+    510.6,
+    670.3
+   ],
+   "head": [
+    298.8,
+    122.2
+   ],
+   "angle_deg": 111.0,
+   "endpoint_angle_deg": 111.1,
+   "length_px": 615.1,
+   "width_px": 14.2,
+   "elongation": 42.9,
+   "area_px": 8415,
+   "confidence": "high"
+  },
+  {
+   "i": 49,
+   "grip": [
+    500.5,
+    641.9
+   ],
+   "head": [
+    272.1,
+    35.4
+   ],
+   "angle_deg": 111.0,
+   "endpoint_angle_deg": 110.6,
+   "length_px": 676.8,
+   "width_px": 13.4,
+   "elongation": 41.0,
+   "area_px": 9757,
+   "confidence": "high"
+  },
+  {
+   "i": 50,
+   "grip": [
+    491.6,
+    615.1
+   ],
+   "head": [
+    268.8,
+    42.3
+   ],
+   "angle_deg": 111.1,
+   "endpoint_angle_deg": 111.3,
+   "length_px": 643.8,
+   "width_px": 14.1,
+   "elongation": 44.7,
+   "area_px": 8994,
+   "confidence": "high"
+  },
+  {
+   "i": 51,
+   "grip": [
+    482.6,
+    586.9
+   ],
+   "head": [
+    267.1,
+    31.4
+   ],
+   "angle_deg": 111.2,
+   "endpoint_angle_deg": 111.2,
+   "length_px": 623.5,
+   "width_px": 12.4,
+   "elongation": 47.3,
+   "area_px": 8035,
+   "confidence": "high"
+  },
+  {
+   "i": 52,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 53,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 54,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 55,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 56,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 57,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 58,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 59,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 60,
+   "grip": [
+    418.0,
+    403.3
+   ],
+   "head": null,
+   "angle_deg": 109.0,
+   "endpoint_angle_deg": 109.0,
+   "length_px": 422.0,
+   "width_px": 12.6,
+   "elongation": 31.1,
+   "area_px": 5778,
+   "head_reason": "clubhead is outside the frame",
+   "confidence": "high"
+  },
+  {
+   "i": 61,
+   "grip": [
+    412.3,
+    389.9
+   ],
+   "head": null,
+   "angle_deg": 108.4,
+   "endpoint_angle_deg": 108.4,
+   "length_px": 406.4,
+   "width_px": 12.5,
+   "elongation": 30.2,
+   "area_px": 5533,
+   "head_reason": "clubhead is outside the frame",
+   "confidence": "high"
+  },
+  {
+   "i": 62,
+   "grip": [
+    407.3,
+    377.9
+   ],
+   "head": null,
+   "angle_deg": 107.7,
+   "endpoint_angle_deg": 107.7,
+   "length_px": 393.0,
+   "width_px": 12.4,
+   "elongation": 29.6,
+   "area_px": 5308,
+   "head_reason": "clubhead is outside the frame",
+   "confidence": "high"
+  },
+  {
+   "i": 63,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 64,
+   "grip": [
+    398.2,
+    358.2
+   ],
+   "head": null,
+   "angle_deg": 106.1,
+   "endpoint_angle_deg": 106.1,
+   "length_px": 370.6,
+   "width_px": 12.7,
+   "elongation": 24.1,
+   "area_px": 5532,
+   "head_reason": "clubhead is outside the frame",
+   "confidence": "high"
+  },
+  {
+   "i": 65,
+   "grip": [
+    393.9,
+    348.1
+   ],
+   "head": null,
+   "angle_deg": 105.1,
+   "endpoint_angle_deg": 105.1,
+   "length_px": 357.3,
+   "width_px": 12.0,
+   "elongation": 22.2,
+   "area_px": 5244,
+   "head_reason": "clubhead is outside the frame",
+   "confidence": "high"
+  },
+  {
+   "i": 66,
+   "grip": [
+    390.1,
+    340.6
+   ],
+   "head": [
+    319.7,
+    33.1
+   ],
+   "angle_deg": 104.0,
+   "endpoint_angle_deg": 102.9,
+   "length_px": 331.8,
+   "width_px": 12.1,
+   "elongation": 20.4,
+   "area_px": 4838,
+   "confidence": "high"
+  },
+  {
+   "i": 67,
+   "grip": [
+    385.6,
+    332.3
+   ],
+   "head": [
+    328.4,
+    47.6
+   ],
+   "angle_deg": 102.5,
+   "endpoint_angle_deg": 101.4,
+   "length_px": 305.9,
+   "width_px": 11.9,
+   "elongation": 17.8,
+   "area_px": 4422,
+   "confidence": "high"
+  },
+  {
+   "i": 68,
+   "grip": [
+    382.8,
+    328.4
+   ],
+   "head": [
+    338.0,
+    62.3
+   ],
+   "angle_deg": 100.8,
+   "endpoint_angle_deg": 99.6,
+   "length_px": 284.3,
+   "width_px": 12.7,
+   "elongation": 15.4,
+   "area_px": 4194,
+   "confidence": "high"
+  },
+  {
+   "i": 69,
+   "grip": [
+    379.9,
+    325.3
+   ],
+   "head": [
+    346.4,
+    76.4
+   ],
+   "angle_deg": 98.9,
+   "endpoint_angle_deg": 97.7,
+   "length_px": 264.8,
+   "width_px": 13.5,
+   "elongation": 13.6,
+   "area_px": 3974,
+   "confidence": "high"
+  },
+  {
+   "i": 70,
+   "grip": [
+    378.0,
+    323.6
+   ],
+   "head": [
+    355.5,
+    90.3
+   ],
+   "angle_deg": 97.0,
+   "endpoint_angle_deg": 95.5,
+   "length_px": 247.5,
+   "width_px": 13.8,
+   "elongation": 11.9,
+   "area_px": 3719,
+   "confidence": "high"
+  },
+  {
+   "i": 71,
+   "grip": [
+    375.6,
+    323.3
+   ],
+   "head": [
+    363.3,
+    103.6
+   ],
+   "angle_deg": 94.9,
+   "endpoint_angle_deg": 93.2,
+   "length_px": 232.6,
+   "width_px": 14.6,
+   "elongation": 10.4,
+   "area_px": 3650,
+   "confidence": "high"
+  },
+  {
+   "i": 72,
+   "grip": [
+    374.0,
+    322.9
+   ],
+   "head": [
+    370.1,
+    115.9
+   ],
+   "angle_deg": 92.9,
+   "endpoint_angle_deg": 91.1,
+   "length_px": 220.1,
+   "width_px": 15.9,
+   "elongation": 9.0,
+   "area_px": 3536,
+   "confidence": "high"
+  },
+  {
+   "i": 73,
+   "grip": [
+    373.0,
+    321.0
+   ],
+   "head": [
+    378.0,
+    129.4
+   ],
+   "angle_deg": 91.1,
+   "endpoint_angle_deg": 88.5,
+   "length_px": 204.4,
+   "width_px": 13.2,
+   "elongation": 8.3,
+   "area_px": 3320,
+   "confidence": "high"
+  },
+  {
+   "i": 74,
+   "grip": [
+    372.0,
+    320.0
+   ],
+   "head": [
+    384.7,
+    142.7
+   ],
+   "angle_deg": 90.0,
+   "endpoint_angle_deg": 85.9,
+   "length_px": 190.5,
+   "width_px": 12.0,
+   "elongation": 7.2,
+   "area_px": 3128,
+   "confidence": "high"
+  },
+  {
+   "i": 75,
+   "grip": [
+    370.9,
+    319.9
+   ],
+   "head": [
+    388.2,
+    148.1
+   ],
+   "angle_deg": 88.1,
+   "endpoint_angle_deg": 84.3,
+   "length_px": 185.3,
+   "width_px": 14.0,
+   "elongation": 6.4,
+   "area_px": 3154,
+   "confidence": "high"
+  },
+  {
+   "i": 76,
+   "grip": [
+    370.4,
+    321.1
+   ],
+   "head": [
+    391.0,
+    155.9
+   ],
+   "angle_deg": 87.2,
+   "endpoint_angle_deg": 82.9,
+   "length_px": 179.5,
+   "width_px": 12.8,
+   "elongation": 5.8,
+   "area_px": 3072,
+   "confidence": "high"
+  },
+  {
+   "i": 77,
+   "grip": [
+    368.3,
+    325.4
+   ],
+   "head": [
+    393.9,
+    161.2
+   ],
+   "angle_deg": 84.8,
+   "endpoint_angle_deg": 81.1,
+   "length_px": 178.8,
+   "width_px": 13.9,
+   "elongation": 5.7,
+   "area_px": 3380,
+   "confidence": "high"
+  },
+  {
+   "i": 78,
+   "grip": [
+    367.6,
+    327.8
+   ],
+   "head": [
+    395.3,
+    167.1
+   ],
+   "angle_deg": 84.9,
+   "endpoint_angle_deg": 80.2,
+   "length_px": 175.7,
+   "width_px": 13.7,
+   "elongation": 5.1,
+   "area_px": 3379,
+   "confidence": "high"
+  },
+  {
+   "i": 79,
+   "grip": [
+    366.6,
+    331.8
+   ],
+   "head": [
+    395.2,
+    169.6
+   ],
+   "angle_deg": 84.4,
+   "endpoint_angle_deg": 80.0,
+   "length_px": 177.5,
+   "width_px": 13.8,
+   "elongation": 5.2,
+   "area_px": 3374,
+   "confidence": "high"
+  },
+  {
+   "i": 80,
+   "grip": [
+    365.1,
+    334.5
+   ],
+   "head": [
+    394.9,
+    172.4
+   ],
+   "angle_deg": 84.1,
+   "endpoint_angle_deg": 79.6,
+   "length_px": 177.8,
+   "width_px": 13.4,
+   "elongation": 5.2,
+   "area_px": 3306,
+   "confidence": "high"
+  },
+  {
+   "i": 81,
+   "grip": [
+    364.0,
+    339.6
+   ],
+   "head": [
+    392.9,
+    174.2
+   ],
+   "angle_deg": 84.6,
+   "endpoint_angle_deg": 80.1,
+   "length_px": 180.7,
+   "width_px": 13.7,
+   "elongation": 5.4,
+   "area_px": 3415,
+   "confidence": "high"
+  },
+  {
+   "i": 82,
+   "grip": [
+    361.4,
+    343.0
+   ],
+   "head": [
+    389.7,
+    175.0
+   ],
+   "angle_deg": 85.3,
+   "endpoint_angle_deg": 80.4,
+   "length_px": 183.2,
+   "width_px": 12.7,
+   "elongation": 5.5,
+   "area_px": 3327,
+   "confidence": "high"
+  },
+  {
+   "i": 83,
+   "grip": [
+    359.1,
+    347.9
+   ],
+   "head": [
+    384.9,
+    174.1
+   ],
+   "angle_deg": 86.2,
+   "endpoint_angle_deg": 81.5,
+   "length_px": 188.6,
+   "width_px": 12.8,
+   "elongation": 5.6,
+   "area_px": 3467,
+   "confidence": "high"
+  },
+  {
+   "i": 84,
+   "grip": [
+    357.5,
+    351.7
+   ],
+   "head": [
+    379.0,
+    170.6
+   ],
+   "angle_deg": 86.9,
+   "endpoint_angle_deg": 83.2,
+   "length_px": 195.0,
+   "width_px": 13.5,
+   "elongation": 6.0,
+   "area_px": 3433,
+   "confidence": "high"
+  },
+  {
+   "i": 85,
+   "grip": [
+    355.3,
+    358.0
+   ],
+   "head": [
+    371.7,
+    167.7
+   ],
+   "angle_deg": 88.7,
+   "endpoint_angle_deg": 85.1,
+   "length_px": 203.9,
+   "width_px": 13.1,
+   "elongation": 6.6,
+   "area_px": 3475,
+   "confidence": "high"
+  },
+  {
+   "i": 86,
+   "grip": [
+    354.0,
+    368.1
+   ],
+   "head": [
+    363.6,
+    164.4
+   ],
+   "angle_deg": 90.8,
+   "endpoint_angle_deg": 87.3,
+   "length_px": 216.9,
+   "width_px": 13.2,
+   "elongation": 7.3,
+   "area_px": 3720,
+   "confidence": "high"
+  },
+  {
+   "i": 87,
+   "grip": [
+    351.8,
+    375.2
+   ],
+   "head": [
+    354.5,
+    160.1
+   ],
+   "angle_deg": 92.8,
+   "endpoint_angle_deg": 89.3,
+   "length_px": 227.8,
+   "width_px": 13.9,
+   "elongation": 7.9,
+   "area_px": 3788,
+   "confidence": "high"
+  },
+  {
+   "i": 88,
+   "grip": [
+    350.7,
+    385.9
+   ],
+   "head": [
+    343.1,
+    154.7
+   ],
+   "angle_deg": 95.1,
+   "endpoint_angle_deg": 91.9,
+   "length_px": 244.2,
+   "width_px": 14.3,
+   "elongation": 8.9,
+   "area_px": 3835,
+   "confidence": "high"
+  },
+  {
+   "i": 89,
+   "grip": [
+    351.0,
+    399.2
+   ],
+   "head": [
+    331.0,
+    149.8
+   ],
+   "angle_deg": 97.3,
+   "endpoint_angle_deg": 94.6,
+   "length_px": 264.0,
+   "width_px": 14.0,
+   "elongation": 10.2,
+   "area_px": 4112,
+   "confidence": "high"
+  },
+  {
+   "i": 90,
+   "grip": [
+    351.7,
+    413.8
+   ],
+   "head": [
+    317.8,
+    145.3
+   ],
+   "angle_deg": 99.7,
+   "endpoint_angle_deg": 97.2,
+   "length_px": 285.0,
+   "width_px": 13.3,
+   "elongation": 11.7,
+   "area_px": 4542,
+   "confidence": "high"
+  },
+  {
+   "i": 91,
+   "grip": [
+    354.7,
+    431.1
+   ],
+   "head": [
+    303.7,
+    143.1
+   ],
+   "angle_deg": 102.5,
+   "endpoint_angle_deg": 100.0,
+   "length_px": 307.6,
+   "width_px": 12.3,
+   "elongation": 13.8,
+   "area_px": 4649,
+   "confidence": "high"
+  },
+  {
+   "i": 92,
+   "grip": [
+    358.7,
+    455.3
+   ],
+   "head": [
+    287.8,
+    138.1
+   ],
+   "angle_deg": 104.5,
+   "endpoint_angle_deg": 102.6,
+   "length_px": 341.7,
+   "width_px": 12.4,
+   "elongation": 16.6,
+   "area_px": 4997,
+   "confidence": "high"
+  },
+  {
+   "i": 93,
+   "grip": [
+    363.6,
+    483.9
+   ],
+   "head": [
+    271.0,
+    135.7
+   ],
+   "angle_deg": 106.2,
+   "endpoint_angle_deg": 104.9,
+   "length_px": 378.3,
+   "width_px": 12.0,
+   "elongation": 19.7,
+   "area_px": 5574,
+   "confidence": "high"
+  },
+  {
+   "i": 94,
+   "grip": [
+    370.6,
+    514.5
+   ],
+   "head": [
+    254.1,
+    135.8
+   ],
+   "angle_deg": 108.0,
+   "endpoint_angle_deg": 107.1,
+   "length_px": 415.0,
+   "width_px": 12.2,
+   "elongation": 23.7,
+   "area_px": 6287,
+   "confidence": "high"
+  },
+  {
+   "i": 95,
+   "grip": [
+    379.7,
+    548.5
+   ],
+   "head": [
+    237.3,
+    139.6
+   ],
+   "angle_deg": 109.9,
+   "endpoint_angle_deg": 109.2,
+   "length_px": 452.7,
+   "width_px": 12.3,
+   "elongation": 27.0,
+   "area_px": 6743,
+   "confidence": "high"
+  },
+  {
+   "i": 96,
+   "grip": [
+    391.8,
+    591.1
+   ],
+   "head": [
+    222.6,
+    150.1
+   ],
+   "angle_deg": 111.5,
+   "endpoint_angle_deg": 111.0,
+   "length_px": 492.6,
+   "width_px": 12.4,
+   "elongation": 30.6,
+   "area_px": 7290,
+   "confidence": "high"
+  },
+  {
+   "i": 97,
+   "grip": [
+    414.3,
+    654.6
+   ],
+   "head": [
+    210.3,
+    166.8
+   ],
+   "angle_deg": 113.1,
+   "endpoint_angle_deg": 112.7,
+   "length_px": 550.7,
+   "width_px": 13.1,
+   "elongation": 34.3,
+   "area_px": 8457,
+   "confidence": "high"
+  },
+  {
+   "i": 98,
+   "grip": [
+    437.0,
+    715.6
+   ],
+   "head": [
+    201.7,
+    193.2
+   ],
+   "angle_deg": 114.6,
+   "endpoint_angle_deg": 114.2,
+   "length_px": 596.8,
+   "width_px": 13.5,
+   "elongation": 36.5,
+   "area_px": 9290,
+   "confidence": "high"
+  },
+  {
+   "i": 99,
+   "grip": [
+    462.3,
+    778.5
+   ],
+   "head": [
+    200.6,
+    236.3
+   ],
+   "angle_deg": 116.0,
+   "endpoint_angle_deg": 115.8,
+   "length_px": 628.4,
+   "width_px": 13.6,
+   "elongation": 38.4,
+   "area_px": 9577,
+   "confidence": "high"
+  },
+  {
+   "i": 100,
+   "grip": [
+    490.1,
+    843.5
+   ],
+   "head": [
+    211.4,
+    306.4
+   ],
+   "angle_deg": 117.4,
+   "endpoint_angle_deg": 117.4,
+   "length_px": 632.7,
+   "width_px": 13.4,
+   "elongation": 40.9,
+   "area_px": 8827,
+   "confidence": "high"
+  },
+  {
+   "i": 101,
+   "grip": [
+    513.5,
+    898.8
+   ],
+   "head": [
+    243.0,
+    418.3
+   ],
+   "angle_deg": 118.9,
+   "endpoint_angle_deg": 119.4,
+   "length_px": 577.6,
+   "width_px": 13.8,
+   "elongation": 38.1,
+   "area_px": 7575,
+   "confidence": "high"
+  },
+  {
+   "i": 102,
+   "grip": [
+    532.3,
+    944.8
+   ],
+   "head": [
+    283.3,
+    538.4
+   ],
+   "angle_deg": 120.8,
+   "endpoint_angle_deg": 121.5,
+   "length_px": 499.4,
+   "width_px": 13.9,
+   "elongation": 33.2,
+   "area_px": 6459,
+   "confidence": "high"
+  },
+  {
+   "i": 103,
+   "grip": [
+    543.3,
+    984.7
+   ],
+   "head": [
+    345.8,
+    691.3
+   ],
+   "angle_deg": 122.8,
+   "endpoint_angle_deg": 123.9,
+   "length_px": 370.3,
+   "width_px": 14.2,
+   "elongation": 23.4,
+   "area_px": 5103,
+   "confidence": "high"
+  },
+  {
+   "i": 104,
+   "grip": [
+    535.9,
+    1007.0
+   ],
+   "head": [
+    435.5,
+    832.0
+   ],
+   "angle_deg": 127.7,
+   "endpoint_angle_deg": 119.9,
+   "length_px": 213.3,
+   "width_px": 24.6,
+   "elongation": 5.8,
+   "area_px": 4159,
+   "confidence": "high"
+  },
+  {
+   "i": 105,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 106,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  },
+  {
+   "i": 107,
+   "grip": [
+    634.3,
+    1182.1
+   ],
+   "head": [
+    791.6,
+    1513.6
+   ],
+   "angle_deg": -66.8,
+   "endpoint_angle_deg": -64.6,
+   "length_px": 386.5,
+   "width_px": 15.0,
+   "elongation": 11.9,
+   "area_px": 7472,
+   "confidence": "high"
+  },
+  {
+   "i": 108,
+   "grip": [
+    635.3,
+    1195.9
+   ],
+   "head": [
+    877.2,
+    1650.3
+   ],
+   "angle_deg": -63.7,
+   "endpoint_angle_deg": -62.0,
+   "length_px": 539.3,
+   "width_px": 14.9,
+   "elongation": 16.2,
+   "area_px": 9716,
+   "confidence": "high"
+  },
+  {
+   "i": 109,
+   "grip": [
+    631.3,
+    1200.2
+   ],
+   "head": [
+    918.3,
+    1702.7
+   ],
+   "angle_deg": -61.8,
+   "endpoint_angle_deg": -60.3,
+   "length_px": 602.7,
+   "width_px": 14.2,
+   "elongation": 18.5,
+   "area_px": 9816,
+   "confidence": "high"
+  },
+  {
+   "i": 110,
+   "grip": [
+    624.0,
+    1197.1
+   ],
+   "head": [
+    927.6,
+    1698.5
+   ],
+   "angle_deg": -61.0,
+   "endpoint_angle_deg": -58.8,
+   "length_px": 616.8,
+   "width_px": 13.8,
+   "elongation": 16.3,
+   "area_px": 10770,
+   "confidence": "high"
+  },
+  {
+   "i": 111,
+   "confidence": "none",
+   "reason": "club not found in this frame (hidden or blurred out)"
+  }
+ ],
+ "positions": {
+  "P1": {
+   "frame": 15,
+   "club": {
+    "grip": [
+     613.2,
+     1200.0
+    ],
+    "head": [
+     911.7,
+     1657.4
+    ],
+    "angle_deg": -56.9,
+    "endpoint_angle_deg": -56.9,
+    "length_px": 567.7,
+    "width_px": 13.4,
+    "elongation": 34.9,
+    "area_px": 8772,
+    "confidence": "high"
+   }
+  },
+  "P2": {
+   "frame": 36,
+   "club": {
+    "grip": [
+     640.9,
+     1030.9
+    ],
+    "head": [
+     688.4,
+     977.8
+    ],
+    "angle_deg": 17.1,
+    "endpoint_angle_deg": 48.2,
+    "length_px": 80.9,
+    "width_px": 33.6,
+    "elongation": 2.3,
+    "area_px": 2596,
+    "foreshortened": true,
+    "confidence": "none",
+    "reason": "shaft points nearly at the camera (foreshortened), angle unreliable; mask is not line-shaped",
+    "head_ok": true
+   },
+   "face": {
+    "read": "open",
+    "leading_edge_deg": 117.2,
+    "reference": "spine (hip centre to shoulder centre)",
+    "reference_deg": 60.0,
+    "rotation_deg": 57.3,
+    "blade_px": 50,
+    "edge": [
+     [
+      707.6,
+      1010.4
+     ],
+     [
+      658.1,
+      914.1
+     ]
+    ]
+   }
+  },
+  "P4": {
+   "frame": 77,
+   "club": {
+    "grip": [
+     368.3,
+     325.4
+    ],
+    "head": [
+     393.9,
+     161.2
+    ],
+    "angle_deg": 84.8,
+    "endpoint_angle_deg": 81.1,
+    "length_px": 178.8,
+    "width_px": 13.9,
+    "elongation": 5.7,
+    "area_px": 3380,
+    "confidence": "high"
+   },
+   "face": {
+    "read": "square",
+    "leading_edge_deg": 121.4,
+    "reference": "lead forearm (elbow to wrist)",
+    "reference_deg": 127.8,
+    "rotation_deg": 6.4,
+    "blade_px": 1086,
+    "edge": [
+     [
+      384.5,
+      147.7
+     ],
+     [
+      418.9,
+      204.1
+     ]
+    ]
+   }
+  },
+  "P6": {
+   "frame": 104,
+   "club": {
+    "grip": [
+     535.9,
+     1007.0
+    ],
+    "head": [
+     435.5,
+     832.0
+    ],
+    "angle_deg": 127.7,
+    "endpoint_angle_deg": 119.9,
+    "length_px": 213.3,
+    "width_px": 24.6,
+    "elongation": 5.8,
+    "area_px": 4159,
+    "confidence": "high"
+   }
+  }
+ },
+ "plane": {
+  "lines": {
+   "shaft_plane": [
+    [
+     911.7,
+     1657.4
+    ],
+    [
+     578.2,
+     1078.6
+    ]
+   ],
+   "buckle": [
+    [
+     911.7,
+     1657.4
+    ],
+    [
+     599.0,
+     970.0
+    ]
+   ]
+  },
+  "backswing_head_vs_buckle_line": {
+   "frames": 42,
+   "median": 0.18,
+   "max_abs": 0.37
+  },
+  "P5": {
+   "read": "on plane (between the lines)",
+   "head_vs_shaft_plane": 0.34,
+   "head_vs_buckle_line": -0.05
+  },
+  "P6": {
+   "read": "on plane (between the lines)",
+   "head_vs_shaft_plane": -0.0,
+   "head_vs_buckle_line": -0.23,
+   "frame": 104,
+   "frames_before_P6": 0
+  },
+  "downswing_track": [
+   {
+    "i": 78,
+    "vs_shaft_plane": 0.73,
+    "vs_buckle": 0.36
+   },
+   {
+    "i": 79,
+    "vs_shaft_plane": 0.73,
+    "vs_buckle": 0.36
+   },
+   {
+    "i": 80,
+    "vs_shaft_plane": 0.72,
+    "vs_buckle": 0.36
+   },
+   {
+    "i": 81,
+    "vs_shaft_plane": 0.72,
+    "vs_buckle": 0.35
+   },
+   {
+    "i": 82,
+    "vs_shaft_plane": 0.71,
+    "vs_buckle": 0.34
+   },
+   {
+    "i": 83,
+    "vs_shaft_plane": 0.7,
+    "vs_buckle": 0.33
+   },
+   {
+    "i": 84,
+    "vs_shaft_plane": 0.69,
+    "vs_buckle": 0.32
+   },
+   {
+    "i": 85,
+    "vs_shaft_plane": 0.68,
+    "vs_buckle": 0.31
+   },
+   {
+    "i": 86,
+    "vs_shaft_plane": 0.67,
+    "vs_buckle": 0.29
+   },
+   {
+    "i": 87,
+    "vs_shaft_plane": 0.65,
+    "vs_buckle": 0.28
+   },
+   {
+    "i": 88,
+    "vs_shaft_plane": 0.63,
+    "vs_buckle": 0.26
+   },
+   {
+    "i": 89,
+    "vs_shaft_plane": 0.61,
+    "vs_buckle": 0.24
+   },
+   {
+    "i": 90,
+    "vs_shaft_plane": 0.59,
+    "vs_buckle": 0.21
+   },
+   {
+    "i": 91,
+    "vs_shaft_plane": 0.56,
+    "vs_buckle": 0.18
+   },
+   {
+    "i": 92,
+    "vs_shaft_plane": 0.54,
+    "vs_buckle": 0.15
+   },
+   {
+    "i": 93,
+    "vs_shaft_plane": 0.5,
+    "vs_buckle": 0.12
+   },
+   {
+    "i": 94,
+    "vs_shaft_plane": 0.47,
+    "vs_buckle": 0.08
+   },
+   {
+    "i": 95,
+    "vs_shaft_plane": 0.43,
+    "vs_buckle": 0.04
+   },
+   {
+    "i": 96,
+    "vs_shaft_plane": 0.38,
+    "vs_buckle": -0.01
+   },
+   {
+    "i": 97,
+    "vs_shaft_plane": 0.34,
+    "vs_buckle": -0.05
+   },
+   {
+    "i": 98,
+    "vs_shaft_plane": 0.29,
+    "vs_buckle": -0.1
+   },
+   {
+    "i": 99,
+    "vs_shaft_plane": 0.23,
+    "vs_buckle": -0.14
+   },
+   {
+    "i": 100,
+    "vs_shaft_plane": 0.17,
+    "vs_buckle": -0.19
+   },
+   {
+    "i": 101,
+    "vs_shaft_plane": 0.1,
+    "vs_buckle": -0.24
+   },
+   {
+    "i": 102,
+    "vs_shaft_plane": 0.03,
+    "vs_buckle": -0.27
+   },
+   {
+    "i": 103,
+    "vs_shaft_plane": -0.02,
+    "vs_buckle": -0.28
+   },
+   {
+    "i": 104,
+    "vs_shaft_plane": -0.0,
+    "vs_buckle": -0.23
+   }
+  ],
+  "loop": {
+   "read": "shallower coming down (downswing under the backswing path)",
+   "median_torso": -0.46,
+   "samples": [
+    -0.08,
+    -0.36,
+    -0.44,
+    -0.49,
+    -0.52,
+    -0.49
+   ]
+  },
+  "P6_shaft_points": {
+   "read": "shallow (shaft points at or beyond the ball)",
+   "frame": 104,
+   "ball_off_line_torso": 0.25
+  },
+  "belt_buckle": {
+   "xy": [
+    599.0,
+    970.0
+   ],
+   "how": "front of the golfer's silhouette at hip height"
+  }
+ },
+ "standards": {
+  "P2_face_dtl": "Square = leading edge parallel to the spine angle; open = toward vertical (toe up, pointing at the sky); closed = flatter than the spine (face toward the ground). brycemooneygolf, 'How to Ball Strike So Consistently...', ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce, ~191-235 s.",
+  "P4_face_dtl": "Closed = face pointing up to the sky (ksi_01a225a2-edeb-7c91-9021-a9e8b2ec8016 ~9-19 s, ksi_01a225a2-953e-7013-b41a-0926170f8c7b ~9-17 s); open = toe hanging down toward the ground (ksi_01a225a0-953f-7921-b2ec-9740fff01f2a ~33-42 s). Square = face matching the lead forearm (the reference line drawn in those clips).",
+  "P6_shaft_dtl": "Shallow if the shaft points at or just beyond the ball, steep if it points inside the ball. AthleticMotionGolf ksi_01a2259e-a48d-7640-96cb-59bb1178476f ~41-51 s."
+ }
+}

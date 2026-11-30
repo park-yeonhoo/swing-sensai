@@ -1,0 +1,93 @@
+{
+ "slug": "early_extension",
+ "work": {
+  "rank": "P7 Impact · side view",
+  "title": "Your hips move toward the ball by impact",
+  "lede": "The back of your hips has come off its address line toward the ball. Rory's stays on it.",
+  "measure": {
+   "v": "about {you_cm} cm",
+   "u": "({you_in} in) closer to the ball than at address · Rory about {rory_cm} cm ({rory_in} in)"
+  },
+  "badges": [
+   {
+    "cls": "sev-high",
+    "text": "Work on this"
+   },
+   {
+    "cls": "conf-med",
+    "text": "Fairly sure: the back of your body is measured from its outline, from the side"
+   }
+  ],
+  "sowhat": [
+   "<p>Coaches call this early extension. AthleticMotionGolf says it takes away room for your arms: it will “raise the handle” and give you “a really nasty array of bad shots”. They count about four inches off the address line as a clear example. <i>Clip 1</i></p>",
+   "<p><b>Why it happens:</b> Dom says your head dips toward the ball in the backswing, “good four to six inches or maybe even more”, so you extend to make space. <i>Clip 2</i></p>",
+   "<p><b>Try:</b> hold a pool noodle against your forehead at address and take the club back without pushing into it. If you hit the noodle, you did it wrong. <i>Clip 3</i></p>",
+   "<p><b>Coaches disagree</b> on what to fix. Dom says “we don't need to fix your extension”, only the head dip. AthleticMotionGolf says it starts at the very beginning of the backswing, so the pivot itself needs training (paraphrased, no clip). <i>Clip 2</i></p>"
+  ],
+  "clips_title": "Coach clips &amp; what to try",
+  "clips": [
+   {
+    "id": "ee_inches",
+    "label": "Clip 1.",
+    "text": "An amateur sets himself up with “no other place to move” and thrusts toward the ball. He “comes off that tush line four inches”, which inhibits his rotation, raises the handle and gives “a really nasty array of bad shots”.",
+    "channel": "AthleticMotionGolf",
+    "video": "Golf Swing Early Extension: Pros vs Ams",
+    "t": "2:55",
+    "yt": "sYvJ-xvE3Yk",
+    "ts": 175,
+    "ksi": "ksi_01a225a0-0d3d-7f20-8635-01404387d62a",
+    "dur": 30
+   },
+   {
+    "id": "ee_dip",
+    "label": "Clip 2.",
+    "text": "Take the club back and your head dips “good four to six inches or maybe even more”. You have to make space, so you extend, and he says “we don't need to fix your extension”: fix the head and upper-body dip instead.",
+    "channel": "DomCaminitiGolf",
+    "video": "Why early extension keeps showing up in your swing",
+    "t": "0:12",
+    "yt": "a0w4OmWP17I",
+    "ts": 12,
+    "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+    "dur": 38
+   },
+   {
+    "id": "ee_noodle",
+    "label": "Clip 3.",
+    "text": "Force yourself to do it with feedback: a noodle against your forehead, and you would “smash into the noodle” if you did it wrong. Ideally you are not moving into it as much.",
+    "channel": "DomCaminitiGolf",
+    "video": "Why early extension keeps showing up in your swing",
+    "t": "0:57",
+    "yt": "a0w4OmWP17I",
+    "ts": 57,
+    "ksi": "ksi_01a225a2-8b94-7511-9eda-cbf7df67cc3f",
+    "dur": 28
+   }
+  ],
+  "details": {
+   "note": "How far the back of your body at hip height (the rearmost point of your body's outline, not the hip joint) has moved toward the ball since address, measured against a vertical line set behind you at address. Raw figures are fractions of your shoulder-to-hip length (taken as about 50 cm): cm = fraction × 50, fraction in brackets.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "At impact (P7)",
+     "{you_cm_signed} cm ({you_frac})",
+     "{rory_cm} cm"
+    ],
+    [
+     "Four inches, the coach's example",
+     "{coach_cm} cm",
+     ""
+    ],
+    [
+     "Halfway down the backswing (P4)",
+     "{p4_cm} cm",
+     ""
+    ]
+   ],
+   "foot": "Only given when your side camera is within 15° of straight behind you: a camera off to the side shortens how far the move looks."
+  }
+ }
+}

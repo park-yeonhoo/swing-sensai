@@ -1,0 +1,423 @@
+{
+  "video": "rory_fo",
+  "view": "fo",
+  "backend": "rtmpose",
+  "torso_px_at_address": 267.1,
+  "units": "distances in torso lengths at address; angles in degrees",
+  "positions": {
+    "P1": {
+      "frame": 7,
+      "t": 0.117,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.0,
+          "min_conf": 0.847
+        },
+        "head_dy_up": {
+          "value": -0.0,
+          "min_conf": 0.847
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.0,
+          "min_conf": 0.686
+        },
+        "shoulder_tilt_deg": {
+          "value": 14.243,
+          "min_conf": 0.811
+        },
+        "hip_tilt_deg": {
+          "value": 6.265,
+          "min_conf": 0.686
+        },
+        "lead_arm_from_down_deg": {
+          "value": 7.741,
+          "min_conf": 0.811
+        },
+        "lead_elbow_angle_deg": {
+          "value": 178.191,
+          "min_conf": 0.811
+        },
+        "pelvis_vs_feet_center": {
+          "value": -0.122,
+          "min_conf": 0.686
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": -0.106,
+          "min_conf": 0.686
+        },
+        "hand_height_above_hips": {
+          "value": -0.382,
+          "min_conf": 0.686
+        }
+      }
+    },
+    "P2": {
+      "frame": 240,
+      "t": 4.0,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": -0.01,
+          "min_conf": 0.847
+        },
+        "head_dy_up": {
+          "value": 0.039,
+          "min_conf": 0.847
+        },
+        "pelvis_sway_toward_target": {
+          "value": -0.021,
+          "min_conf": 0.821
+        },
+        "shoulder_tilt_deg": {
+          "value": -40.388,
+          "min_conf": 0.807
+        },
+        "hip_tilt_deg": {
+          "value": -3.226,
+          "min_conf": 0.821
+        },
+        "lead_arm_from_down_deg": {
+          "value": 50.648,
+          "min_conf": 0.828
+        },
+        "lead_elbow_angle_deg": {
+          "value": 179.135,
+          "min_conf": 0.828
+        },
+        "pelvis_vs_feet_center": {
+          "value": -0.159,
+          "min_conf": 0.821
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": -0.138,
+          "min_conf": 0.821
+        },
+        "hand_height_above_hips": {
+          "value": 0.084,
+          "min_conf": 0.821
+        }
+      }
+    },
+    "P3": {
+      "frame": 360,
+      "t": 6.0,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": -0.046,
+          "min_conf": 0.654
+        },
+        "head_dy_up": {
+          "value": 0.041,
+          "min_conf": 0.654
+        },
+        "pelvis_sway_toward_target": {
+          "value": -0.038,
+          "min_conf": 0.689
+        },
+        "shoulder_tilt_deg": {
+          "value": -77.162,
+          "min_conf": 0.656
+        },
+        "hip_tilt_deg": {
+          "value": -6.148,
+          "min_conf": 0.689
+        },
+        "lead_arm_from_down_deg": {
+          "value": 94.21,
+          "min_conf": 0.676
+        },
+        "lead_elbow_angle_deg": {
+          "value": 168.862,
+          "min_conf": 0.676
+        },
+        "pelvis_vs_feet_center": {
+          "value": -0.165,
+          "min_conf": 0.689
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": -0.143,
+          "min_conf": 0.689
+        },
+        "hand_height_above_hips": {
+          "value": 1.043,
+          "min_conf": 0.689
+        }
+      }
+    },
+    "P4": {
+      "frame": 570,
+      "t": 9.5,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.056,
+          "min_conf": 0.76
+        },
+        "head_dy_up": {
+          "value": 0.113,
+          "min_conf": 0.76
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.084,
+          "min_conf": 0.729
+        },
+        "shoulder_tilt_deg": {
+          "value": -28.009,
+          "min_conf": 0.749
+        },
+        "hip_tilt_deg": {
+          "value": -0.971,
+          "min_conf": 0.729
+        },
+        "lead_arm_from_down_deg": {
+          "value": 175.236,
+          "min_conf": 0.749
+        },
+        "lead_elbow_angle_deg": {
+          "value": 163.86,
+          "min_conf": 0.749
+        },
+        "pelvis_vs_feet_center": {
+          "value": -0.029,
+          "min_conf": 0.729
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": -0.026,
+          "min_conf": 0.729
+        },
+        "hand_height_above_hips": {
+          "value": 1.884,
+          "min_conf": 0.729
+        }
+      }
+    },
+    "P5": {
+      "frame": 710,
+      "t": 11.833,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.073,
+          "min_conf": 0.847
+        },
+        "head_dy_up": {
+          "value": -0.216,
+          "min_conf": 0.847
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.314,
+          "min_conf": 0.798
+        },
+        "shoulder_tilt_deg": {
+          "value": -82.777,
+          "min_conf": 0.709
+        },
+        "hip_tilt_deg": {
+          "value": -4.344,
+          "min_conf": 0.798
+        },
+        "lead_arm_from_down_deg": {
+          "value": 89.274,
+          "min_conf": 0.733
+        },
+        "lead_elbow_angle_deg": {
+          "value": 149.951,
+          "min_conf": 0.733
+        },
+        "pelvis_vs_feet_center": {
+          "value": 0.164,
+          "min_conf": 0.798
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": 0.143,
+          "min_conf": 0.798
+        },
+        "hand_height_above_hips": {
+          "value": 0.803,
+          "min_conf": 0.798
+        }
+      }
+    },
+    "P6": {
+      "frame": 775,
+      "t": 12.917,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.08,
+          "min_conf": 0.847
+        },
+        "head_dy_up": {
+          "value": -0.209,
+          "min_conf": 0.847
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.446,
+          "min_conf": 0.733
+        },
+        "shoulder_tilt_deg": {
+          "value": 8.552,
+          "min_conf": 0.811
+        },
+        "hip_tilt_deg": {
+          "value": 6.666,
+          "min_conf": 0.733
+        },
+        "lead_arm_from_down_deg": {
+          "value": 21.56,
+          "min_conf": 0.868
+        },
+        "lead_elbow_angle_deg": {
+          "value": 160.657,
+          "min_conf": 0.868
+        },
+        "pelvis_vs_feet_center": {
+          "value": 0.27,
+          "min_conf": 0.733
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": 0.235,
+          "min_conf": 0.733
+        },
+        "hand_height_above_hips": {
+          "value": -0.305,
+          "min_conf": 0.733
+        }
+      }
+    },
+    "P7": {
+      "frame": 802,
+      "t": 13.367,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.105,
+          "min_conf": 0.847
+        },
+        "head_dy_up": {
+          "value": -0.169,
+          "min_conf": 0.847
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.48,
+          "min_conf": 0.73
+        },
+        "shoulder_tilt_deg": {
+          "value": 25.561,
+          "min_conf": 0.84
+        },
+        "hip_tilt_deg": {
+          "value": 12.836,
+          "min_conf": 0.73
+        },
+        "lead_arm_from_down_deg": {
+          "value": 0.256,
+          "min_conf": 0.874
+        },
+        "lead_elbow_angle_deg": {
+          "value": 165.994,
+          "min_conf": 0.874
+        },
+        "pelvis_vs_feet_center": {
+          "value": 0.287,
+          "min_conf": 0.73
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": 0.25,
+          "min_conf": 0.73
+        },
+        "hand_height_above_hips": {
+          "value": -0.261,
+          "min_conf": 0.73
+        }
+      }
+    },
+    "P8": {
+      "frame": 850,
+      "t": 14.167,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.115,
+          "min_conf": 0.824
+        },
+        "head_dy_up": {
+          "value": -0.158,
+          "min_conf": 0.824
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.52,
+          "min_conf": 0.704
+        },
+        "shoulder_tilt_deg": {
+          "value": 45.0,
+          "min_conf": 0.809
+        },
+        "hip_tilt_deg": {
+          "value": 5.477,
+          "min_conf": 0.704
+        },
+        "lead_arm_from_down_deg": {
+          "value": 26.806,
+          "min_conf": 0.834
+        },
+        "lead_elbow_angle_deg": {
+          "value": 170.385,
+          "min_conf": 0.834
+        },
+        "pelvis_vs_feet_center": {
+          "value": 0.303,
+          "min_conf": 0.704
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": 0.264,
+          "min_conf": 0.704
+        },
+        "hand_height_above_hips": {
+          "value": 0.117,
+          "min_conf": 0.704
+        }
+      }
+    },
+    "P10": {
+      "frame": 1105,
+      "t": 18.417,
+      "metrics": {
+        "head_sway_toward_target": {
+          "value": 0.67,
+          "min_conf": 0.847
+        },
+        "head_dy_up": {
+          "value": 0.321,
+          "min_conf": 0.847
+        },
+        "pelvis_sway_toward_target": {
+          "value": 0.672,
+          "min_conf": 0.752
+        },
+        "shoulder_tilt_deg": {
+          "value": 16.334,
+          "min_conf": 0.716
+        },
+        "hip_tilt_deg": {
+          "value": 5.36,
+          "min_conf": 0.752
+        },
+        "lead_arm_from_down_deg": {
+          "value": 124.739,
+          "min_conf": 0.716
+        },
+        "lead_elbow_angle_deg": {
+          "value": 133.809,
+          "min_conf": 0.716
+        },
+        "pelvis_vs_feet_center": {
+          "value": 0.534,
+          "min_conf": 0.752
+        },
+        "pelvis_vs_feet_center_stance_widths": {
+          "value": 0.465,
+          "min_conf": 0.752
+        },
+        "hand_height_above_hips": {
+          "value": 2.067,
+          "min_conf": 0.752
+        }
+      }
+    }
+  }
+}

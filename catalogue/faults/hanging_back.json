@@ -1,0 +1,455 @@
+{
+  "slug": "hanging_back",
+  "name": "Hanging back (staying on the trail side)",
+  "aliases": [
+    "staying back on the trail side",
+    "stuck on the back foot",
+    "weight stays back",
+    "late shift",
+    "pressure behind the centre of mass"
+  ],
+  "what_it_is": "Pressure and mass stay on the trail foot into and through the downswing, so the upper body tilts back, the hands pull left and strikes land on the toe or behind the ball. The corpus has no video named 'hanging back'; the coaches describe it as staying back on the trail side, a late shift, or pushing off the back foot.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Where the pelvis and spine sit over the feet at transition and impact: lead-side weight, spine tilted back and away only as a result of a forward pelvis.",
+      "in_our_points": "pelvis_vs_feet_center_stance_widths at P6 and P7 (positive = toward target); pelvis_sway_toward_target at P7; shoulder_tilt_deg at P7. Weight itself is not seen, only where the mass is.",
+      "good": "Dom's ideal impact: lower body open, trail foot on its toe ('end step'), 'most of your weight by this point is on your lead foot', spine tilted back and away from the target. At address he wants 55% lead / 45% trail. AthleticMotion's pro has the pelvis centre over the ball at impact.",
+      "fault": "'In transition... you are going to stay back on your trail side'; the lead-side pelvis shift is late, and a late slide makes the upper body tilt back to balance.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "hhbOZyfZ-6A",
+          "ksi": "ksi_01a225a3-8fda-7b43-a4fe-d2cb7a5abfb7",
+          "t": [
+            20.0,
+            40.0
+          ]
+        },
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            34.0,
+            82.0
+          ]
+        },
+        {
+          "yt": "eizTOlbmACc",
+          "ksi": "ksi_01a225a3-8566-79c2-b8b1-8b1900a22df6",
+          "t": [
+            59.0,
+            82.0
+          ]
+        },
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            250.0,
+            295.0
+          ]
+        },
+        {
+          "yt": "qfW6vBLrKlU",
+          "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+          "t": [
+            243.0,
+            290.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "Pressure arrow relative to the centre of mass (AthleticMotion's force plate): behind the centre of mass is the fault; in front is the advantage.",
+      "in_our_points": "Not available. Needs a pressure plate. Weak proxy: whether the trail heel lifts only after the lead side has loaded, from right_ankle y.",
+      "good": "Pressure arrow swings to the front of the centre of mass so the pelvis turns the right way ('lug nut' torque).",
+      "fault": "Pressure arrow 'shooting up behind the golfer's center of mass': late shift, wheeling the front knee round, or a late push off the back foot (the push lightens the lead foot instead of loading it).",
+      "measurable_from_one_phone": "no",
+      "sources": [
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            405.0,
+            460.0
+          ]
+        },
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            650.0,
+            700.0
+          ]
+        },
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            855.0,
+            900.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P4",
+        "P5"
+      ],
+      "line_or_measure": "Timing: the golfer is already falling onto the lead foot while the backswing finishes; pros are already forward when the club changes direction.",
+      "in_our_points": "Pelvis x at P4 vs P1 (should already be at or slightly past address, not still on the trail side).",
+      "good": "At the top the pelvis is back at address or 'an inch or two in front of where they started', which the coach calls 'completely fine'; the head moves forward slightly too.",
+      "fault": "Still loaded to the right at the top, then everything rushes at once.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "ksEgh9qTzUU",
+          "ksi": "ksi_01a2259f-df28-7e83-bd03-f11e799ac981",
+          "t": [
+            500.0,
+            660.0
+          ]
+        },
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            196.0,
+            283.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Hands pull into the left too early and shots come off the toe.",
+      "sources": [
+        {
+          "yt": "hhbOZyfZ-6A",
+          "ksi": "ksi_01a225a3-8fda-7b43-a4fe-d2cb7a5abfb7",
+          "t": [
+            26.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Tilting the upper mass back moves the low point behind the ball; fat and thin shots, hooks and pushes.",
+      "sources": [
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            250.0,
+            295.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Pressure behind the centre of mass torques the body the wrong way, a disadvantage that must be fought in the downswing.",
+      "sources": [
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            855.0,
+            880.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Late shift to the lead foot; spinning around the back foot and lurching.",
+      "sources": [
+        {
+          "yt": "QtpIhktaXlc",
+          "ksi": "ksi_01a225a2-9fd0-7250-8180-72cccef4e71a",
+          "t": [
+            85.0,
+            125.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Wheeling the lead knee around or pushing off the back foot: both lighten a foot and push pressure to the opposite foot.",
+      "sources": [
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            405.0,
+            460.0
+          ]
+        },
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            650.0,
+            700.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Over-correcting a swing fault by keeping weight back: 'concrete boots', no heel-to-toe pattern, never shifting.",
+      "sources": [
+        {
+          "yt": "vxfz1bi-MNo",
+          "ksi": "ksi_01a225a2-74ef-7672-9746-ff84704af373",
+          "t": [
+            114.0,
+            150.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Step drill",
+      "how": "Feet together; take the club back and step into the lead side as you come down so pressure moves to the lead side and lag is kept.",
+      "fixes": "Staying on the trail side",
+      "sources": [
+        {
+          "yt": "hhbOZyfZ-6A",
+          "ksi": "ksi_01a225a3-8fda-7b43-a4fe-d2cb7a5abfb7",
+          "t": [
+            58.0,
+            86.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Water bottle under the lead foot",
+      "how": "Shift into the lead side hard enough to smash the bottle; then drop the hands in front of the belt-loop stick.",
+      "fixes": "Rotating without loading the lead foot",
+      "sources": [
+        {
+          "yt": "3qPIxrFY9Nk",
+          "ksi": "ksi_01a224eb-8537-73c0-9c82-f532aadb4ff3",
+          "t": [
+            30.0,
+            52.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wedge under the trail heel",
+      "how": "Do not let the wedge fall out; pressure goes into the trail foot's heel area rather than out onto the toe.",
+      "fixes": "Rolling onto the trail toe, trail arm stuck behind",
+      "sources": [
+        {
+          "yt": "adL_uFZXNBw",
+          "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+          "t": [
+            140.0,
+            168.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shift and move the arms at the same time",
+      "how": "Stand just short of left arm parallel with all pressure on the right; as the backswing finishes, lead leg goes forward.",
+      "fixes": "Late shift",
+      "sources": [
+        {
+          "yt": "6_cnWdrWIwU",
+          "ksi": "ksi_01a225a2-1fd7-7661-9e64-54fd2b1da2d4",
+          "t": [
+            406.0,
+            470.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Tiger Woods (Dom's impact model)",
+      "what_to_see": "Lower body open, mostly lead foot, lead arm over a soft trail arm, shaft at the belly button.",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            28.0,
+            82.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "AthleticMotion tour pro",
+      "what_to_see": "Pelvis and upper body fall toward the lead foot together while the backswing finishes; no spine tilt toward the trail side.",
+      "sources": [
+        {
+          "yt": "j6SkUz3bxUY",
+          "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+          "t": [
+            196.0,
+            283.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Spends the lower body fast in transition and stays back on the trail side; hands pull left, toe hits.",
+      "sources": [
+        {
+          "yt": "hhbOZyfZ-6A",
+          "ksi": "ksi_01a225a3-8fda-7b43-a4fe-d2cb7a5abfb7",
+          "t": [
+            20.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (AthleticMotion)",
+      "what_to_see": "Pushes off the back foot; pressure spikes in the trail foot while the mass moves left.",
+      "sources": [
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            650.0,
+            700.0
+          ]
+        },
+        {
+          "yt": "e82g4YuXv1Y",
+          "ksi": "ksi_01a2259e-828a-7642-8cbb-71f27f2b74aa",
+          "t": [
+            750.0,
+            770.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Where the head and upper body go into impact.",
+      "sides": [
+        {
+          "says": "Keep the head behind the ball into impact, maybe slightly up and away; head moving toward the target loses speed.",
+          "sources": [
+            {
+              "yt": "UvvFbJvHR8I",
+              "ksi": "ksi_01a225a2-2caf-7501-b85e-b346a0a37dd8",
+              "t": [
+                203.0,
+                226.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Pelvis and upper centre both move toward the lead foot; the upper centre is level or slightly ahead of the pelvis at left arm parallel, and head moving forward at the top is fine.",
+          "sources": [
+            {
+              "yt": "_YPm-zQjN4M",
+              "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+              "t": [
+                128.0,
+                160.0
+              ]
+            },
+            {
+              "yt": "j6SkUz3bxUY",
+              "ksi": "ksi_01a225a1-96a8-76c1-b595-81acff9b1a03",
+              "t": [
+                258.0,
+                282.0
+              ]
+            },
+            {
+              "yt": "ksEgh9qTzUU",
+              "ksi": "ksi_01a2259f-df28-7e83-bd03-f11e799ac981",
+              "t": [
+                600.0,
+                620.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Tilt the spine back and away from the target at address and impact with the lead hip bumped toward the target.",
+          "sources": [
+            {
+              "yt": "eizTOlbmACc",
+              "ksi": "ksi_01a225a3-8566-79c2-b8b1-8b1900a22df6",
+              "t": [
+                59.0,
+                82.0
+              ]
+            },
+            {
+              "yt": "VQS4D27_hJM",
+              "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+              "t": [
+                70.0,
+                82.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "hip_slide_in_downswing",
+    "spinning_out_hips",
+    "head_movement",
+    "early_extension",
+    "reverse_spine_tilt",
+    "poor_finish_balance"
+  ],
+  "evidence": {
+    "videos": 14,
+    "channels": [
+      "DomCaminitiGolf",
+      "AthleticMotionGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "low"
+  }
+}

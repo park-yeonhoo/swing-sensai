@@ -1,0 +1,158 @@
+{
+  "slug": "losing_posture_in_backswing",
+  "name": "Losing posture in the backswing (standing up, head lifting)",
+  "aliases": [
+    "standing up in the backswing",
+    "head lifting",
+    "losing spine angle going back"
+  ],
+  "what_it_is": "Thin in this corpus. In everything read, 'standing up out of your posture' is a downswing compensation (see early_extension), not a backswing fault, and the Dom video titled 'Most Golfers Lose Their Posture' is praise, not a fault. The backswing evidence is limited to Athletic Motion's Gears traces: the amateur's pelvis drifts to the side and up at the top and hips turn flatter, and one client whose hands and shoulders hang far past his toes at address moves his shoulder 5 inches deeper from the target line going back. Nobody names head lift in the backswing.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P1",
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Pelvis height (Gears: pro hip lower, 'more knee flex'; amateur higher and 'turning much flatter').",
+      "in_our_points": "head_dy_up and hip y at P4 vs P1 in torso lengths (negative dy = lowered), hip_tilt_deg at P4.",
+      "good": "Pro: left hip 'quite a bit lower', more knee flex, drifts 'forward and downward into that left leg'.",
+      "fault": "Amateur: turning flatter, pelvis coasting 'to the side and up a little bit'.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            67.0,
+            180.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Athletic Motion: Gears lines from shoulder, hand and knee compared with the toes; how far the shoulder line moves 'deeper away from the target line' going back.",
+      "in_our_points": "spine_angle_deg at P4 vs P1 and head_dy_up, head_dx_toward_ball on a DTL clip; only relative to the golfer's own P1 because the 3D lift disagrees across views.",
+      "good": "Shoulder moves five inches deeper and the right hand six inches deeper from the target line at the top, called 'really good' by Athletic Motion (example client, Jeff).",
+      "fault": "The same client's right knee ends seven inches deeper than his right hand at the top, which sets up downswing problems.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "V9aci4kWn-A",
+          "ksi": "ksi_01a225a2-e524-7322-86ad-5d7f784f7486",
+          "t": [
+            138.0,
+            190.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Athletic Motion: the amateur's flatter hip turn and sideways-and-up pelvis at the top leads to a left shoulder that pops up to lower the arms, blocking rotation.",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            121.0,
+            265.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: standing up and out of posture happens in transition after a steep top, as the golfer extends to drop the club back on the plane.",
+      "sources": [
+        {
+          "yt": "mdh2J-2YbqQ",
+          "ksi": "ksi_01a224eb-71e6-7132-b9cf-20ea9b0b6ae2",
+          "t": [
+            5.0,
+            25.0
+          ]
+        },
+        {
+          "yt": "-M-9e12HMRc",
+          "ksi": "ksi_01a225a2-fb73-7971-9a42-1e349b3609ac",
+          "t": [
+            40.0,
+            62.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Athletic Motion: turning the hips 'underneath' (level) going back is 'the number one backswing hip issue that I see', it levels the shoulders out too much.",
+      "sources": [
+        {
+          "yt": "nMa2LJbhCJE",
+          "ksi": "ksi_01a225a2-0da6-7d00-bd55-f7e797b2178c",
+          "t": [
+            100.0,
+            125.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [],
+  "model_examples": [],
+  "fault_examples": [
+    {
+      "golfer": "amateur on Gears",
+      "what_to_see": "Pelvis arrow turns up at the top instead of down.",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            121.0,
+            180.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [],
+  "related": [
+    "reverse_spine_tilt",
+    "early_extension",
+    "backswing_sway",
+    "hips_toward_ball_in_backswing",
+    "head_movement",
+    "poor_setup_posture"
+  ],
+  "evidence": {
+    "videos": 5,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf"
+    ],
+    "confidence": "low"
+  }
+}

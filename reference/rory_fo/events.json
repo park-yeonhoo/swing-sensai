@@ -1,0 +1,65 @@
+{
+  "video": "rory_fo",
+  "view": "fo",
+  "backend": "rtmpose",
+  "fps": 60.0,
+  "events": {
+    "P1": {
+      "frame": 7,
+      "t": 0.117
+    },
+    "P2": {
+      "frame": 240,
+      "t": 4.0
+    },
+    "P3": {
+      "frame": 360,
+      "t": 6.0
+    },
+    "P4": {
+      "frame": 570,
+      "t": 9.5
+    },
+    "P5": {
+      "frame": 710,
+      "t": 11.833
+    },
+    "P6": {
+      "frame": 775,
+      "t": 12.917
+    },
+    "P7": {
+      "frame": 802,
+      "t": 13.367
+    },
+    "P8": {
+      "frame": 850,
+      "t": 14.167
+    },
+    "P10": {
+      "frame": 1105,
+      "t": 18.417
+    }
+  },
+  "candidate_swings": [
+    {
+      "top": 575,
+      "dip": 780,
+      "top_height_torso": 1.56
+    }
+  ],
+  "impact_hand_dist_to_address_torso": 0.142,
+  "torso_px": 325.1,
+  "p1_by_hands": 65,
+  "stride": 5,
+  "set_by_eye": {
+    "P1": {
+      "detected": 50,
+      "set": 7
+    },
+    "P7": {
+      "detected": 779,
+      "set": 802
+    }
+  }
+}

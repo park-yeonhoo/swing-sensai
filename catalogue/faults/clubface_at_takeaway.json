@@ -1,0 +1,504 @@
+{
+ "slug": "clubface_at_takeaway",
+ "name": "Clubface at the takeaway (P2): open, closed or square against the spine",
+ "aliases": [
+  "face open at P2",
+  "face open or closed at the top",
+  "face matching the spine angle",
+  "toe up or toe down"
+ ],
+ "what_it_is": "The direction the clubface points when the shaft is parallel to the ground in the backswing. Bryce's check is that the face is parallel to the spine angle at P2; Dom and Athletic Motion judge the face against the lead forearm at the top. An open face early makes the golfer compensate on the way down.",
+ "shows_in": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2",
+    "P4"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2"
+   ],
+   "line_or_measure": "Face line (the leading edge or face plane) drawn against the spine line on a DTL view; Bryce's graphic puts a green line along the face and one along the spine.",
+   "in_our_points": "Face angle against the spine at P2: src/club.py compares the clubhead leading-edge direction with the spine (club work in progress). The spine line is the mid-shoulder to mid-hip keypoint line. Clubhead is a small blob so expect 'can't tell' on some frames.",
+   "good": "Bryce: 'the face needs to be square, which is defined by being parallel to your spine angle, not too open pointed towards the sky or not too closed pointed towards the ground'. Dom on a good swing: at the end of the takeaway the face is 'very square, basically matching your spine angle'.",
+   "fault": "Open: face pointing up toward the sky relative to the spine. Closed: pointing down toward the ground. Bryce would 'much rather see a golfer with a slightly closed club face not open'.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      185,
+      260
+     ]
+    },
+    {
+     "yt": "rvMBQ4S45Zs",
+     "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+     "t": [
+      10,
+      26
+     ]
+    },
+    {
+     "yt": "mNZJLjOV9U0",
+     "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+     "t": [
+      6,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P4"
+   ],
+   "line_or_measure": "Face against the lead forearm or lead arm at the top of the backswing; toe hanging down = open. Athletic Motion's coat hanger on the club shows it.",
+   "in_our_points": "Face angle against the lead forearm (elbow to wrist keypoints) at P4 from club.py.",
+   "good": "Dom: 'the club face is matching your lead arm very square instead of being wide open'; at the top the face 'would match your lead arm', slightly closed acceptable. Athletic Motion: left wrist flat, face either matching the forearm or a bit turned away (toe up a little).",
+   "fault": "Dom: 'wide open club face where the toes hanging down towards the ground', often with a cupped lead wrist. Athletic Motion: coat hanger touching the right forearm at the top means open.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "HdmGDYs9_6c",
+     "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+     "t": [
+      55,
+      70
+     ]
+    },
+    {
+     "yt": "TzcS_3YY2rM",
+     "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+     "t": [
+      24,
+      72
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      29,
+      40
+     ]
+    },
+    {
+     "yt": "mNZJLjOV9U0",
+     "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+     "t": [
+      133,
+      141
+     ]
+    },
+    {
+     "yt": "cwGht08y9Wc",
+     "ksi": "ksi_01a225a2-d8f9-7d41-9311-4da0a61d269a",
+     "t": [
+      146,
+      165
+     ]
+    },
+    {
+     "yt": "cwGht08y9Wc",
+     "ksi": "ksi_01a225a2-d8f9-7d41-9311-4da0a61d269a",
+     "t": [
+      388,
+      410
+     ]
+    },
+    {
+     "yt": "N1H9N_o8Uos",
+     "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+     "t": [
+      961,
+      1000
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2"
+   ],
+   "line_or_measure": "Lead wrist angle at P2 read by a wrist sensor, not by video.",
+   "in_our_points": "Not available from body keypoints.",
+   "good": "Bryce, his own optimal range with an iron: 'between 7 degrees of flexion and 28 degrees of extension'. He says the back of the lead hand tracks the face.",
+   "fault": "The more the back of the lead hand strays from its impact position in the backswing, the more the golfer saves it in the downswing (Bryce).",
+   "measurable_from_one_phone": "no",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      60,
+      105
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Bryce: an open face at P2 makes the brain compensate later with an over-the-top move to start the ball left; a closed face at P2 leads to dumping the club under plane to save a pull hook and fat iron shots.",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      185,
+      250
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dom: a wide open face halfway back is tied to rolling the forearms open and working the club too shallow; at the top it needs a throw of the trail hand and a stall of rotation to square it.",
+   "sources": [
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      6,
+      40
+     ]
+    },
+    {
+     "yt": "TzcS_3YY2rM",
+     "ksi": "ksi_01a225a2-884e-7c63-8d6d-8aa1e697aa33",
+     "t": [
+      24,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Athletic Motion: the body reacts to the face; an excessively open face late makes shots go right and the brain compensates.",
+   "sources": [
+    {
+     "yt": "N1H9N_o8Uos",
+     "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+     "t": [
+      811,
+      870
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Weak lead-hand grip, with V's toward the lead shoulder.",
+   "sources": [
+    {
+     "yt": "bkXFXStW9gU",
+     "ksi": "ksi_01a225a2-7f59-71e2-8a68-814b6fe964b3",
+     "t": [
+      20,
+      42
+     ]
+    },
+    {
+     "yt": "CksXKHjhBME",
+     "ksi": "ksi_01a225a2-6703-7fc2-bd79-6cb15ac16208",
+     "t": [
+      13,
+      40
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      6,
+      45
+     ]
+    },
+    {
+     "yt": "rvMBQ4S45Zs",
+     "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+     "t": [
+      10,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Rolling the hands and forearms open in the takeaway.",
+   "sources": [
+    {
+     "yt": "EndND0Uq2Ro",
+     "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+     "t": [
+      70,
+      86
+     ]
+    },
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      113,
+      140
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A cupped lead wrist, or the trail elbow behind the shirt seam at P3 pushing the lead wrist into extension.",
+   "sources": [
+    {
+     "yt": "mNZJLjOV9U0",
+     "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+     "t": [
+      133,
+      141
+     ]
+    },
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      329,
+      352
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Pause at P2",
+   "how": "Hold P2 on camera, check the face against the spine, hold a second, then swing from there. Justin Thomas does this on the range.",
+   "fixes": "face open or closed at P2",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      261,
+      320
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grip trainer plus stick",
+   "how": "A moulded grip trainer to square the face, with the stick behind the hands for the takeaway.",
+   "fixes": "open face from a weak grip",
+   "sources": [
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      76,
+      140
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coat hanger on the club",
+   "how": "A coat hanger on the grip lets the golfer feel the face against the right forearm; keep the line on top of the grip through the swing.",
+   "fixes": "face open at the top",
+   "sources": [
+    {
+     "yt": "N1H9N_o8Uos",
+     "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+     "t": [
+      961,
+      1000
+     ]
+    },
+    {
+     "yt": "N1H9N_o8Uos",
+     "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+     "t": [
+      1075,
+      1133
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Rory McIlroy (Dom's breakdown)",
+   "what_to_see": "At the top the club face matches his lead arm.",
+   "sources": [
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      59,
+      78
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "amateur (Dom's student, before)",
+   "what_to_see": "Wide open club face at the top with a cupped lead wrist, then a steep over-the-top move.",
+   "sources": [
+    {
+     "yt": "HdmGDYs9_6c",
+     "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+     "t": [
+      0,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Toe hanging toward the ground from the weak grip; face wide open.",
+   "sources": [
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      26,
+      45
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "What the face is measured against",
+   "sides": [
+    {
+     "says": "Bryce: parallel to the spine angle at P2 (and P6); his check on camera.",
+     "sources": [
+      {
+       "yt": "iZF7JxklyBQ",
+       "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+       "t": [
+        197,
+        215
+       ]
+      },
+      {
+       "yt": "rvMBQ4S45Zs",
+       "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+       "t": [
+        10,
+        26
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Dom: square at the end of the takeaway meaning matching the spine angle, but at the top he judges it by matching the lead arm.",
+     "sources": [
+      {
+       "yt": "mNZJLjOV9U0",
+       "ksi": "ksi_01a225a1-9d16-72f0-a718-e16b3e2e77e8",
+       "t": [
+        6,
+        15
+       ]
+      },
+      {
+       "yt": "HdmGDYs9_6c",
+       "ksi": "ksi_01a224eb-4aea-76f3-acb4-eec0b569c1f5",
+       "t": [
+        55,
+        70
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: the face matches the forearm or is a touch turned away at left-arm parallel, with the lead wrist flat; coat hanger on the right forearm at the top.",
+     "sources": [
+      {
+       "yt": "cwGht08y9Wc",
+       "ksi": "ksi_01a225a2-d8f9-7d41-9311-4da0a61d269a",
+       "t": [
+        388,
+        410
+       ]
+      },
+      {
+       "yt": "N1H9N_o8Uos",
+       "ksi": "ksi_01a225a1-b2b4-7281-b81e-8f0cfcf478c4",
+       "t": [
+        961,
+        1000
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "point": "Does a stronger grip close the face",
+   "sides": [
+    {
+     "says": "Bryce slice videos: strengthen the grip if the face is open against the spine.",
+     "sources": [
+      {
+       "yt": "rvMBQ4S45Zs",
+       "ksi": "ksi_01a225a3-0470-7d63-9290-c42648cf4589",
+       "t": [
+        10,
+        26
+       ]
+      },
+      {
+       "yt": "gbZf-FLD9KM",
+       "ksi": "ksi_01a225a3-134e-7752-bc59-6c8ee1dd6f33",
+       "t": [
+        159,
+        190
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Bryce HackMotion video: for him a stronger grip meant more cupping and a more open face at the top.",
+     "sources": [
+      {
+       "yt": "rkMz2ts0Hks",
+       "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+       "t": [
+        303,
+        318
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "grip_strength",
+  "takeaway_club_inside",
+  "takeaway_club_outside",
+  "steep_downswing"
+ ],
+ "evidence": {
+  "videos": 16,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "medium"
+ }
+}

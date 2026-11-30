@@ -1,0 +1,624 @@
+{
+ "slug": "takeaway_club_inside",
+ "name": "Takeaway: club taken too far inside",
+ "aliases": [
+  "inside takeaway",
+  "club behind the hands at P2",
+  "club rolled inside",
+  "too shallow or flat halfway back",
+  "shaft pointing outside the ball",
+  "club under plane at P2",
+  "takeaway trap"
+ ],
+ "what_it_is": "By P2 the clubhead is behind the hands and under the plane line, so halfway back the shaft points outside the ball line (coaches call it shallow or flat) and sits behind the golfer. The golfer then has to steepen it or rescue it late. All three channels fault this, most often paired with hands working out and lifting.",
+ "shows_in": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2",
+    "P3"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2"
+   ],
+   "line_or_measure": "Clubhead against the hands at the end of the takeaway: Bryce circles hands and clubhead; Dom wants the clubhead covering the hands from DTL.",
+   "in_our_points": "With the shaft line and clubhead from src/club.py (club work in progress): the horizontal offset of the clubhead from the hands (wrist midpoint) at P2, in torso lengths. Clubhead farther from the ball than the hands = behind the hands. Body keypoints alone cannot see the club.",
+   "good": "Bryce: 'the club head needs to be in line with your hands or slightly in front of, not behind them'. Dom: the club head covering the hands from the DTL view, hands staying inside a box.",
+   "fault": "Bryce: clubhead behind the hands at P2, 'already in trouble'. Dom: club head 'working inside and behind you'.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      69,
+      100
+     ]
+    },
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      78,
+      92
+     ]
+    },
+    {
+     "yt": "oPAnkw898rA",
+     "ksi": "ksi_01a225a3-5c49-7a93-8611-a6d3f1287f70",
+     "t": [
+      16,
+      30
+     ]
+    },
+    {
+     "yt": "Yc0bFLU1vZc",
+     "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+     "t": [
+      15,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2"
+   ],
+   "line_or_measure": "Plane line drawn from the ball through the trail elbow at address, with the camera at forearm height behind the elbows; the clubhead should trace it or sit very near it at P2.",
+   "in_our_points": "Ball = the clubhead at address (club.py); trail elbow keypoint at P1; the clubhead at P2 above or below that line, in torso lengths. Below the line and behind the hands = the fault.",
+   "good": "Bryce: 'at P two your clubhead should be tracking on or very near this plane line'.",
+   "fault": "Bryce: clubhead 'underneath that plane line and behind your hands' = under plane.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      100,
+      127
+     ]
+    },
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      205,
+      224
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P3"
+   ],
+   "line_or_measure": "Shaft extended backward when the lead arm is parallel: does it point at the ball line, or outside it. Dom draws a green line to the ball and a red line outside it.",
+   "in_our_points": "Shaft line from club.py at P3 extended to the ground; its offset from the address ball position (the clubhead at P1), in torso lengths, signed so that farther from the golfer than the ball = outside = flat.",
+   "good": "Dom: 'the shaft pointing right back at the golf ball or slightly inside', 99.9 percent of tour players. Scottie Scheffler's shaft 'points right back at the golf ball or slightly inside'. Rory halfway back: 'basically right back at the golf ball'.",
+   "fault": "Dom: 'the shaft is pointing super shallow outside the golf ball' halfway back.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "EndND0Uq2Ro",
+     "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+     "t": [
+      0,
+      30
+     ]
+    },
+    {
+     "yt": "-M-9e12HMRc",
+     "ksi": "ksi_01a225a2-fb73-7971-9a42-1e349b3609ac",
+     "t": [
+      13,
+      30
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      6,
+      30
+     ]
+    },
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      40,
+      54
+     ]
+    },
+    {
+     "yt": "scB-4vPL9ss",
+     "ksi": "ksi_01a225a0-6ea9-7543-9b3f-38b7cce7fe77",
+     "t": [
+      16,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2"
+   ],
+   "line_or_measure": "Takeaway plane angle: Bryce measures the clubhead's rotation from the ball at address (sensor or overhead); over 125 degrees the clubhead is too far behind. He also sorts P2 into five hand/clubhead buckets.",
+   "in_our_points": "The 125 degree number needs an overhead view or a sensor and is not available from one DTL phone. The five buckets can be read from DTL with hands and clubhead against the plane line (see above).",
+   "good": "Bryce: takeaway plane under 125 degrees; 'inline' hands and clubhead both on the line is the sweet spot; hands slightly inside with clubhead slightly outside is about half acceptable.",
+   "fault": "Bryce: hands and clubhead both pulled too far inside is the most common bucket for amateurs.",
+   "measurable_from_one_phone": "no",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      110,
+      205
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P2",
+    "P3"
+   ],
+   "line_or_measure": "Handline: a plumb line dropped from the hands. Athletic Motion says below hand height the club stays to the ball side of it and only gets inside once it passes level with the ground.",
+   "in_our_points": "Wrist midpoint x as the vertical line; shaft line from club.py against it by shaft height. Transcript wording here is loose; read the frames before trusting the side.",
+   "good": "Athletic Motion: 'if you've been afraid to get the club inside, you're doing it wrong', but it should get there late, not at address.",
+   "fault": "Athletic Motion: the club 'too far behind him too early'.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      64,
+      110
+     ]
+    },
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      209,
+      290
+     ]
+    },
+    {
+     "yt": "v5JfK6kLfsk",
+     "ksi": "ksi_01a225a1-5fc9-7671-8a68-eb74fefc2d3a",
+     "t": [
+      94,
+      130
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Dom: a shaft too shallow halfway back carries momentum that wants to steepen in transition; the golfer then either releases from steep (pull or banana slice) or extends early to get under it late.",
+   "sources": [
+    {
+     "yt": "EndND0Uq2Ro",
+     "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+     "t": [
+      16,
+      62
+     ]
+    },
+    {
+     "yt": "oPAnkw898rA",
+     "ksi": "ksi_01a225a3-5c49-7a93-8611-a6d3f1287f70",
+     "t": [
+      28,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bryce: a club under plane and behind the hands is in the wrong slot; the usual rescue is over the top in transition, giving a pull-left or weak slice right. P2 is the cause, not the transition.",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      120,
+      185
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bryce on Anthony Kim: an inside takeaway leaves the club stuck behind him in the downswing and a push right.",
+   "sources": [
+    {
+     "yt": "Miamg8KkA8w",
+     "ksi": "ksi_01a224eb-9791-7752-ae60-6d7334de335b",
+     "t": [
+      0,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Athletic Motion: getting the arm too far in too early forces a late arm lift and the club ends out of position.",
+   "sources": [
+    {
+     "yt": "v5JfK6kLfsk",
+     "ksi": "ksi_01a225a1-5fc9-7671-8a68-eb74fefc2d3a",
+     "t": [
+      103,
+      115
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Starting the backswing with the hands and arms instead of the pivot: the club is snatched inside or the hands lift out and away.",
+   "sources": [
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      45,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Rolling the hands and forearms open, which works the club under the plane.",
+   "sources": [
+    {
+     "yt": "EndND0Uq2Ro",
+     "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+     "t": [
+      70,
+      86
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      6,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hands lifting while the clubhead stays low, so the club runs inside under the line.",
+   "sources": [
+    {
+     "yt": "OduF7TzHk_M",
+     "ksi": "ksi_01a225a1-e8b5-7ed2-aafc-93db17454938",
+     "t": [
+      0,
+      35
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Common takeaway patterns Athletic Motion names: bowing the lead wrist at once and shoving the hands away; getting the club too far behind too early; rolling the club open and flipping it over.",
+   "sources": [
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      0,
+      146
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Stick two feet behind the hands",
+   "how": "From DTL, a vertical stick about two feet behind the hands at hand height; take the club back with the hands inside the stick and the clubhead up and outside it. Smashing the stick means it was done wrong.",
+   "fixes": "hands out and away, clubhead behind the hands",
+   "sources": [
+    {
+     "yt": "EndND0Uq2Ro",
+     "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+     "t": [
+      86,
+      150
+     ]
+    },
+    {
+     "yt": "ZWo8QarFUL8",
+     "ksi": "ksi_01a225a0-b3b0-7d52-a79b-f105feeaf670",
+     "t": [
+      38,
+      76
+     ]
+    },
+    {
+     "yt": "oPAnkw898rA",
+     "ksi": "ksi_01a225a3-5c49-7a93-8611-a6d3f1287f70",
+     "t": [
+      65,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alignment stick down the lead thigh",
+   "how": "Tape or hold a stick along the shaft of the seven iron and run it down the lead thigh in the takeaway; this holds the hands low and adds the vertical hinge so the clubhead rises to hand height.",
+   "fixes": "hands lifting with the clubhead low",
+   "sources": [
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      91,
+      121
+     ]
+    },
+    {
+     "yt": "4B67y4njYCU",
+     "ksi": "ksi_01a2259f-d58e-72e1-8877-9c1486f6da17",
+     "t": [
+      57,
+      90
+     ]
+    },
+    {
+     "yt": "OduF7TzHk_M",
+     "ksi": "ksi_01a225a1-e8b5-7ed2-aafc-93db17454938",
+     "t": [
+      49,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pause at P2",
+   "how": "Pause at P2 on video, check clubhead and face, hold for a second or two, then finish the swing from there; Justin Thomas rehearses this on the range.",
+   "fixes": "clubhead behind hands at P2",
+   "sources": [
+    {
+     "yt": "iZF7JxklyBQ",
+     "ksi": "ksi_01a225a1-a8a3-76e3-a0d1-4b08dc35e5ce",
+     "t": [
+      261,
+      320
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Scott Hamilton junior-club flip",
+   "how": "Lead hand only on a light junior club, flip it up over the hands, not under, toward the top; the club gets up the plane and the downswing becomes a reaction.",
+   "fixes": "all three common takeaway patterns",
+   "sources": [
+    {
+     "yt": "ViTMbWPLXwI",
+     "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+     "t": [
+      149,
+      206
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ball behind the clubhead (Nelly Korda)",
+   "how": "A ball behind the clubhead; start the swing with the hip and body turn so the ball moves back a foot or two and does not fling behind you.",
+   "fixes": "arms starting the swing",
+   "sources": [
+    {
+     "yt": "Um01J9XaH_E",
+     "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+     "t": [
+      55,
+      112
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Rory McIlroy (Dom's breakdown)",
+   "what_to_see": "Club just outside the hands, halfway back the shaft points right back at the ball, hands through the bicep.",
+   "sources": [
+    {
+     "yt": "W8ktSq3lcRM",
+     "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+     "t": [
+      38,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "Scottie Scheffler",
+   "what_to_see": "Dom: shaft points right back at the ball or slightly inside halfway back.",
+   "sources": [
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      17,
+      30
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "Matt Fitzpatrick (Dom's review)",
+   "what_to_see": "Club too far to the inside, too far behind the body halfway back, shaft too shallow; shaft looks shallow again outside the ball in transition.",
+   "sources": [
+    {
+     "yt": "scB-4vPL9ss",
+     "ksi": "ksi_01a225a0-6ea9-7543-9b3f-38b7cce7fe77",
+     "t": [
+      16,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "Anthony Kim (Bryce)",
+   "what_to_see": "Inside takeaway: past arm parallel the hands are very behind him; Bryce would rather see the hands closer to the sternum.",
+   "sources": [
+    {
+     "yt": "Miamg8KkA8w",
+     "ksi": "ksi_01a224eb-9791-7752-ae60-6d7334de335b",
+     "t": [
+      0,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Club taken super far inside, shaft shallow outside the ball; weak shots right.",
+   "sources": [
+    {
+     "yt": "-M-9e12HMRc",
+     "ksi": "ksi_01a225a2-fb73-7971-9a42-1e349b3609ac",
+     "t": [
+      0,
+      27
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "How far the hands should move inside in the takeaway",
+   "sides": [
+    {
+     "says": "Dom: hands work inside and around the turn, inside a stick behind them; hands through the bicep halfway back.",
+     "sources": [
+      {
+       "yt": "EndND0Uq2Ro",
+       "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+       "t": [
+        109,
+        134
+       ]
+      },
+      {
+       "yt": "affa8gQSfW0",
+       "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+       "t": [
+        6,
+        20
+       ]
+      },
+      {
+       "yt": "hdviAL-3E9A",
+       "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+       "t": [
+        54,
+        70
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion: the hands do not move inward until past lead-arm parallel, they go up as the body turns (McIlroy cited); the club getting behind the hands early is the fault.",
+     "sources": [
+      {
+       "yt": "ViTMbWPLXwI",
+       "ksi": "ksi_01a225a2-112b-7d70-b482-2372a71d7e5e",
+       "t": [
+        326,
+        348
+       ]
+      },
+      {
+       "yt": "v5JfK6kLfsk",
+       "ksi": "ksi_01a225a1-5fc9-7671-8a68-eb74fefc2d3a",
+       "t": [
+        94,
+        130
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "point": "Where the hands should point halfway back",
+   "sides": [
+    {
+     "says": "Dom (on a student): hands through the middle of the chest is wrong; deeper through the bicep is right.",
+     "sources": [
+      {
+       "yt": "affa8gQSfW0",
+       "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+       "t": [
+        6,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Bryce (on Anthony Kim, who sits behind the line): hands closer to the sternum in the middle of the chest. Different golfers, so a context difference, not necessarily a clash.",
+     "sources": [
+      {
+       "yt": "Miamg8KkA8w",
+       "ksi": "ksi_01a224eb-9791-7752-ae60-6d7334de335b",
+       "t": [
+        0,
+        18
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "takeaway_club_outside",
+  "clubface_at_takeaway",
+  "loss_of_width_in_takeaway",
+  "poor_setup_posture",
+  "steep_downswing",
+  "early_extension",
+  "grip_strength"
+ ],
+ "evidence": {
+  "videos": 18,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "high"
+ }
+}

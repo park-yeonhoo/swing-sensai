@@ -1,0 +1,47 @@
+[project]
+name = "swing-sensai"
+version = "0.1.0"
+description = "An AI golf swing coach: a phone video of your swing in, a coach's breakdown out."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "mediapipe>=1.2.3",
+    "numpy>=2.4.4",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "rtmlib>=0.0.16",
+    "sam-2",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+sensai = "swing_sensai.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "ruff>=0.17",
+]
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+sam-2 = { git = "https://github.com/facebookresearch/sam2.git", rev = "2b90b9f5ceec907a1c18123530e92e794ad901a4" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# pycodestyle without E501: long lines here are mostly user-facing sentences, kept whole for grep.
+select = ["E4", "E7", "E9", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E731", "E741", "SIM108"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,459 @@
+{
+ "slug": "loss_of_width_in_takeaway",
+ "name": "Loss of width in the takeaway",
+ "aliases": [
+  "lack of width",
+  "trail arm pulled in and behind",
+  "false depth",
+  "hands too close to the body",
+  "trail arm trapped behind the body"
+ ],
+ "what_it_is": "The hands end up close to the body because the trail arm folds and pulls in behind the golfer (or the lead arm is dragged across the chest) in the first part of the backswing. Dom defines width as how far the hands are from the body.",
+ "shows_in": [
+  {
+   "view": "face_on",
+   "positions": [
+    "P2",
+    "P3",
+    "P4"
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P3",
+    "P4"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "view": "face_on",
+   "positions": [
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "line_or_measure": "Distance from the hands to the body, seen face-on; Dom compares the trail arm folded behind vs kept straighter, and the golfer's distance from a wall at the top.",
+   "in_our_points": "Face-on: distance of the wrist midpoint from the mid-shoulder point, in torso lengths, at P2 to P4, against the same golfer's own best swing. Trail-arm elbow angle from the right shoulder, elbow and wrist keypoints (the same joint_angle used for lead_elbow_angle_deg in metrics.py). No coach gives a width number.",
+   "good": "Dom: 'a ton of width', trail arm 'a little bit straighter instead of pulling that thing in and behind you', a hands-away-from-body feel that leaves room to bring the hands down in front. Athletic Motion's data pair: 70 degrees of right-arm bend for the pro against 120 for the amateur at the top.",
+   "fault": "Dom: the trail arm 'pulls in and behind you', is 'trapped behind your body' at the top and stays trapped in transition; Athletic Motion: 'folded right arm and lack of width is a killer for the downswing'.",
+   "measurable_from_one_phone": "yes",
+   "sources": [
+    {
+     "yt": "Yc0bFLU1vZc",
+     "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+     "t": [
+      15,
+      41
+     ]
+    },
+    {
+     "yt": "Yc0bFLU1vZc",
+     "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+     "t": [
+      87,
+      108
+     ]
+    },
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      35,
+      60
+     ]
+    },
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      103,
+      120
+     ]
+    },
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      628,
+      645
+     ]
+    },
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      700,
+      725
+     ]
+    }
+   ]
+  },
+  {
+   "view": "face_on",
+   "positions": [
+    "P3",
+    "P4"
+   ],
+   "line_or_measure": "How the lead arm gets across the chest: Athletic Motion measures lead-arm adduction against shoulder protraction; Dom calls the arm pulled across with the trail arm pulled in 'false depth'.",
+   "in_our_points": "Partly: lead elbow angle (breaks down when the upper arm runs into the chest) and the lead arm from-down angle at P3 and P4 from keypoints; shoulder protraction itself is not visible in 2D.",
+   "good": "Athletic Motion: the hand crosses the chest through lead-shoulder protraction with no elbow bend and no arm movement across the chest.",
+   "fault": "Pulling the hand across the chest with the arm to chase depth: elbow breaks down, hands end near the trail shoulder, right arm bend about 120 degrees. Dom: hands look deep over the heels but 'your hands, arms, and club are stuck behind your body already'.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      228,
+      370
+     ]
+    },
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      400,
+      450
+     ]
+    },
+    {
+     "yt": "Um01J9XaH_E",
+     "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+     "t": [
+      0,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "view": "down_the_line",
+   "positions": [
+    "P3"
+   ],
+   "line_or_measure": "Trail elbow against the shirt seam when the lead arm is parallel to the ground (Bryce).",
+   "in_our_points": "DTL: right elbow x against the torso midline (mid-shoulder to mid-hip) at P3; below the line or behind it is the fault. Keypoint-based; a hand-set torso seam is not tracked.",
+   "good": "Bryce: 'I want my trail elbow to stay in front of my shirt seam' at P3.",
+   "fault": "Bryce: trail elbow behind the seam shoves the lead wrist into extreme extension, opens the face and leaves the shaft too vertical.",
+   "measurable_from_one_phone": "partly",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      329,
+      352
+     ]
+    }
+   ]
+  }
+ ],
+ "why_it_matters": [
+  {
+   "text": "Dom: a trail arm trapped behind the body at the top stays trapped in transition, so the golfer dumps the club under the plane and has to throw the trail hand.",
+   "sources": [
+    {
+     "yt": "Yc0bFLU1vZc",
+     "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+     "t": [
+      26,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dom: hands close to the body make the top position long and make it very difficult to swing from the inside.",
+   "sources": [
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      35,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dom: width gives room to get the hands, arms and club back down in front of the body.",
+   "sources": [
+    {
+     "yt": "dqZtl-JuDaQ",
+     "ksi": "ksi_01a225a3-6cf8-7be3-bed7-88be0cd1745e",
+     "t": [
+      103,
+      120
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Athletic Motion: the folded right arm and lack of width is a killer for the downswing, and arming a deep position with the lead arm costs width.",
+   "sources": [
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      628,
+      725
+     ]
+    }
+   ]
+  }
+ ],
+ "common_causes": [
+  {
+   "text": "Starting the backswing with the hands and arms.",
+   "sources": [
+    {
+     "yt": "hdviAL-3E9A",
+     "ksi": "ksi_01a225a3-7970-7061-89cb-178b130af0ea",
+     "t": [
+      45,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Chasing depth by pulling the lead hand across the chest with the arm, a belief Athletic Motion says most amateurs hold (keep the shoulder flat and the hand across the chest).",
+   "sources": [
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      228,
+      262
+     ]
+    },
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      300,
+      318
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Trail elbow tucked behind the body in the first part of the backswing.",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      329,
+      352
+     ]
+    },
+    {
+     "yt": "Um01J9XaH_E",
+     "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+     "t": [
+      0,
+      30
+     ]
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "name": "Door frame drill with a vertical hinge",
+   "how": "Beside a door frame, the hands work inside the frame while the clubhead stays outside it and rises to hand height by a little vertical hinge. Repeat until you cannot do it wrong.",
+   "fixes": "trail arm pulling in behind, clubhead below hands",
+   "sources": [
+    {
+     "yt": "Yc0bFLU1vZc",
+     "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+     "t": [
+      43,
+      108
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ball between the arms",
+   "how": "A small ball between the arms to keep width in the backswing; with a grip trainer and the stick behind the hands.",
+   "fixes": "hands too close to the body",
+   "sources": [
+    {
+     "yt": "_2eP4VLyLFc",
+     "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+     "t": [
+      105,
+      140
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ball between the forearms or against the lead bicep",
+   "how": "A small ball between the forearms just before the elbows through the swing; or the ball against the lead bicep pinned to the pec for hands going behind the body too fast.",
+   "fixes": "trail elbow behind the seam, hands behind the body",
+   "sources": [
+    {
+     "yt": "rkMz2ts0Hks",
+     "ksi": "ksi_01a225a2-30f6-7fb3-8d1c-e9205e4bb0ce",
+     "t": [
+      381,
+      410
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Towel under the trail armpit",
+   "how": "A towel or glove high under the trail armpit; do not let it fall. Easy to overdo.",
+   "fixes": "trail arm up and out",
+   "sources": [
+    {
+     "yt": "affa8gQSfW0",
+     "ksi": "ksi_01a225a1-8e99-70c2-94d8-dfe2a9932239",
+     "t": [
+      109,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ball behind the clubhead (Nelly Korda)",
+   "how": "Start the swing with the hips turning so the ball behind the clubhead moves back a foot or two.",
+   "fixes": "arms starting the swing, false depth",
+   "sources": [
+    {
+     "yt": "Um01J9XaH_E",
+     "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+     "t": [
+      55,
+      112
+     ]
+    }
+   ]
+  }
+ ],
+ "model_examples": [
+  {
+   "golfer": "Nelly Korda (Dom's view of her drill)",
+   "what_to_see": "About 45 to 50 degrees of hip turn, hands directly over the heels, lead arm matching shoulder plane, shaft on plane, no false depth.",
+   "sources": [
+    {
+     "yt": "Um01J9XaH_E",
+     "ksi": "ksi_01a225a2-11a8-7ee1-a5f3-7ab3500f7bef",
+     "t": [
+      55,
+      112
+     ]
+    }
+   ]
+  }
+ ],
+ "fault_examples": [
+  {
+   "golfer": "amateur (Dom's student)",
+   "what_to_see": "Trail arm pulls in and behind; clubhead behind the hands and a little too low; lack of width at the top.",
+   "sources": [
+    {
+     "yt": "Yc0bFLU1vZc",
+     "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+     "t": [
+      15,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "golfer": "amateur (Athletic Motion client)",
+   "what_to_see": "Hand pulled across the chest by the arm; right arm bent about 120 degrees; lack of width.",
+   "sources": [
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      228,
+      262
+     ]
+    },
+    {
+     "yt": "hjyGU-9bgf8",
+     "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+     "t": [
+      628,
+      645
+     ]
+    }
+   ]
+  }
+ ],
+ "coaches_disagree": [
+  {
+   "point": "Where the width is lost and why",
+   "sides": [
+    {
+     "says": "Dom: in the first part of the takeaway the trail arm pulls in and behind; fixed with a door-frame hinge drill or a ball between the arms.",
+     "sources": [
+      {
+       "yt": "Yc0bFLU1vZc",
+       "ksi": "ksi_01a225a3-a523-7472-b91e-d26ea4743c81",
+       "t": [
+        15,
+        41
+       ]
+      },
+      {
+       "yt": "_2eP4VLyLFc",
+       "ksi": "ksi_01a225a0-953f-7921-b2ec-9740fff01f2a",
+       "t": [
+        105,
+        140
+       ]
+      }
+     ]
+    },
+    {
+     "says": "Athletic Motion (motion-capture data at the top of the backswing): width is lost when the golfer drags the lead hand across the chest with the arm instead of using shoulder protraction; the right arm folding follows.",
+     "sources": [
+      {
+       "yt": "hjyGU-9bgf8",
+       "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+       "t": [
+        228,
+        262
+       ]
+      },
+      {
+       "yt": "hjyGU-9bgf8",
+       "ksi": "ksi_01a2259f-6aa7-7892-b31c-ab86586db59f",
+       "t": [
+        628,
+        725
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  "takeaway_club_inside",
+  "takeaway_club_outside",
+  "poor_setup_posture",
+  "steep_downswing"
+ ],
+ "evidence": {
+  "videos": 8,
+  "channels": [
+   "DomCaminitiGolf",
+   "brycemooneygolf",
+   "AthleticMotionGolf"
+  ],
+  "confidence": "medium"
+ }
+}

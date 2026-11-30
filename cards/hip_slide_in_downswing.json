@@ -1,0 +1,114 @@
+{
+ "slug": "hip_slide_in_downswing",
+ "fine": {
+  "summary": "Your hips move forward about as much as Rory's: normal.",
+  "rank": "P7 Impact · front view",
+  "title": "Your hips slide toward the target",
+  "lede": "Your hips move toward the target about as much as Rory's. That's normal.",
+  "lede_extra": [
+   {
+    "when": "narrow_stance",
+    "text": " Your feet are just closer together than Rory's, so your hips end up over your front foot."
+   }
+  ],
+  "measure": {
+   "v": "about {you_cm} cm",
+   "u": "({you_in} in) hip slide toward the target since address · Rory about {rory_cm} cm ({rory_in} in)"
+  },
+  "badges": [
+   {
+    "cls": "ok-rory",
+    "text": "Fine (Rory does it too)"
+   }
+  ],
+  "thumb": {
+   "asset": "freeze_fo_P7",
+   "alt": "Front-view impact freeze with address reference lines"
+  },
+  "compare": {
+   "image": "cmp_fo_P7",
+   "alt": "You and Rory at impact, front view",
+   "cmpimg": true,
+   "label": "You vs Rory · same view",
+   "verdict": "Rory's hips slide {more_less} yours, so this isn't a fault.{verdict_extra}"
+  },
+  "verdict_extra": [
+   {
+    "when": "narrow_stance",
+    "text": " Your narrow stance just makes it look bigger."
+   },
+   {
+    "when": "tilt_less",
+    "text": " One thing to look at next time: at impact Rory's lead hip is {rory_tilt}° higher than his trail hip, yours only {you_tilt}°. That's one pro swing in front view, so we don't draw a conclusion from it."
+   }
+  ],
+  "clips_title": "What coaches check &amp; what we can't measure",
+  "cant": {
+   "title": "What we can't check",
+   "text": "A coach checks where the slide stops, ideally with your hips over the ball. We don't track the ball, so we used the middle of your feet instead.{stance_note}"
+  },
+  "stance_note": [
+   {
+    "when": "narrow_stance",
+    "text": " Your feet are about half as far apart as Rory's, so that makes your slide look bigger."
+   }
+  ],
+  "clips": [
+   {
+    "id": "hip_end",
+    "label": "",
+    "text": "Pros slide too, but the slide has an end: the lead hip stops and starts to move up, and that end so often puts the middle of the hips right over the ball.",
+    "channel": "AthleticMotionGolf",
+    "video": "Hip Slide: Pros vs Ams",
+    "t": "4:35",
+    "yt": "qfW6vBLrKlU",
+    "ts": 273.5,
+    "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+    "dur": 17
+   },
+   {
+    "id": "hip_am",
+    "label": "",
+    "text": "The amateur keeps moving forward with no end to his lead-hip slide, never works up, and runs out of range of motion by impact.",
+    "channel": "AthleticMotionGolf",
+    "video": "Hip Slide: Pros vs Ams",
+    "t": "4:52",
+    "yt": "qfW6vBLrKlU",
+    "ts": 292.7,
+    "ksi": "ksi_01a224eb-f7da-76e1-90e8-2a6b98708744",
+    "dur": 17.5
+   }
+  ],
+  "details": {
+   "note": "Measured from body points on the video as fractions of your shoulder-to-hip length (taken as about 50 cm): cm = fraction × 50, raw fraction in brackets. Position over the feet is a fraction of each person's own foot spacing.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Hip slide since address",
+     "{you_cm} cm ({you_frac})",
+     "{rory_cm} cm ({rory_frac})"
+    ],
+    [
+     "Hips past the middle of the feet",
+     "about {past_cm} cm ({past_frac})",
+     "about {rpast_cm} cm ({rpast_frac})"
+    ],
+    [
+     "Feet apart (ankle to ankle) at address",
+     "{stance_cm} cm ({stance_frac})",
+     "{rstance_cm} cm ({rstance_frac})"
+    ],
+    [
+     "Hip line at impact, lead side up",
+     "{you_tilt}°",
+     "{rory_tilt}°"
+    ]
+   ],
+   "foot": ""
+  }
+ }
+}

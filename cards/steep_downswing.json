@@ -1,0 +1,112 @@
+{
+ "slug": "steep_downswing",
+ "work": {
+  "rank": "P6 Downswing · side view",
+  "title": "Your club comes down outside its backswing",
+  "lede": "Coming down, your club sits well outside where it went up. Rory's sits inside.",
+  "measure": {
+   "v": "about {you_cm} cm",
+   "u": "({you_in} in) outside your backswing at the same height · Rory about {rory_cm} cm ({rory_in} in) inside"
+  },
+  "badges": [
+   {
+    "cls": "sev-high",
+    "text": "Work on this"
+   },
+   {
+    "cls": "conf-med",
+    "text": "{conf_text}"
+   }
+  ],
+  "image": {
+   "asset": "you_club_P6",
+   "alt": "Your clubhead path from the side: the orange downswing runs outside the green backswing",
+   "cls": "pathimg"
+  },
+  "sowhat": [
+   "<p>Coaches call this coming over the top. Dom says it leaves you two bad options: release from that steep spot, which he says brings the &ldquo;massive banana slice&rdquo;, or push your hips toward the ball at the last second to make room for the club. <i>Clip 1</i></p>",
+   "<p><b>Why it happens:</b> coaches most often blame hands and arms that are too high at the top. We can't tell from this video whether yours are. <i>Clip 2</i></p>",
+   "<p><b>Try:</b> put a stick about two feet (60 cm) behind you, just above your hands as seen from behind. Swing under it and out to the right. <i>Clip 3</i></p>",
+   "<p><b>Coaches disagree</b> on whether body moves fix it. Dom says keeping your back to the target longer does. AthleticMotionGolf says body moves alone don't bring the club down, and the arms have to lower. <i>Clips 3 and 4</i></p>"
+  ],
+  "compare": {
+   "image": "cmp_club_P6",
+   "alt": "You and Rory at the downswing, side view, with clubhead paths drawn",
+   "label": "You vs Rory · side view · club path",
+   "key": "<p class=\"pkey\"><span><i style=\"background:#2fd35c\"></i>backswing</span><span><i style=\"background:#ff9f1c\"></i>downswing</span><span>dashed = lines set at address</span></p>",
+   "verdict": "Your downswing comes down about {you_cm} cm outside your backswing. Rory's comes down about {rory_cm} cm inside his."
+  },
+  "clips_title": "Coach clips &amp; what to try",
+  "clips": [
+   {
+    "id": "over_steep",
+    "label": "Clip 1.",
+    "text": "Coming down steep leaves two choices: “release and rotate from the steep position”, which he says brings the “massive banana slice”, or move your hips toward the ball to make room and get the club back onto the plane late.",
+    "channel": "DomCaminitiGolf",
+    "video": "Flat backswing = steep downswing",
+    "t": "0:27",
+    "yt": "EndND0Uq2Ro",
+    "ts": 27.4,
+    "ksi": "ksi_01a225a3-4ff4-7103-8ae0-0808c231188a",
+    "dur": 22
+   },
+   {
+    "id": "over_hands",
+    "label": "Clip 2.",
+    "text": "He says the cause is that “you lack depth at the top of your swing and your hands and arms are very high.” He wants your lead arm level with your shoulder line and your hands over your heels, like Rory, Tiger Woods and Tommy Fleetwood.",
+    "channel": "DomCaminitiGolf",
+    "video": "Why your swing keeps getting steep from the top",
+    "t": "0:14",
+    "yt": "0TYBBDAuczI",
+    "ts": 14,
+    "ksi": "ksi_01a225a3-40ad-71c3-88bb-199b37acf309",
+    "dur": 20.4
+   },
+   {
+    "id": "over_stick",
+    "label": "Clip 3.",
+    "text": "Put a stick two feet behind you, just above your hands from behind. Instead of smashing it, “swing under the stick and out to the right.” He says this makes you “keep your back facing the target longer” and sends the club back down onto the original plane.",
+    "channel": "DomCaminitiGolf",
+    "video": "FIX A STEEP DOWNSWING",
+    "t": "1:07",
+    "yt": "s6x7fXMDXTY",
+    "ts": 66.9,
+    "ksi": "ksi_01a225a3-815a-7753-81f7-6f259912b432",
+    "dur": 26.6
+   },
+   {
+    "id": "over_body",
+    "label": "Clip 4.",
+    "text": "After showing three body moves people use to shallow the club, they say “the body is a steepener”: without good arm movements, none of them shallow the shaft.",
+    "channel": "AthleticMotionGolf",
+    "video": "Pros vs Ams - Shallowing Like You've NEVER Seen Before",
+    "t": "13:13",
+    "yt": "YfvVnWwhQFc",
+    "ts": 793.2,
+    "ksi": "ksi_01a2259e-a48d-7640-96cb-59bb1178476f",
+    "dur": 13
+   }
+  ],
+  "details": {
+   "note": "How far your downswing sits from your backswing at the same height off the ground, measured from the traced clubhead path against the two lines set at address. Positive means further from you (outside); negative means closer (inside). Raw figures are fractions of your shoulder-to-hip length (taken as about 50 cm): cm = fraction × 50, fraction in brackets.",
+   "head": [
+    "",
+    "You",
+    "Rory"
+   ],
+   "rows": [
+    [
+     "Downswing minus backswing, shaft-plane line",
+     "{you_cm_signed} cm ({you_frac})",
+     "{rory_cm_signed} cm ({rory_frac})"
+    ],
+    [
+     "Downswing minus backswing, belly-button line",
+     "{you2_cm_signed} cm ({you2_frac})",
+     "{rory2_cm_signed} cm ({rory2_frac})"
+    ]
+   ],
+   "foot": "{camera_note}The path is drawn only where the club was clearly visible; hidden or blurred stretches are left out. Rory's clubhead leaves the frame near the top, so his loop there is drawn from the frames either side."
+  }
+ }
+}

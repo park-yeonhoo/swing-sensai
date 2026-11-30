@@ -1,0 +1,657 @@
+{
+  "slug": "flipping_at_impact",
+  "name": "Flipping, scooping and early release at impact",
+  "aliases": [
+    "flip",
+    "scoop",
+    "early release",
+    "throwing the trail hand",
+    "club passes the hands early",
+    "stall and throw"
+  ],
+  "what_it_is": "The clubhead overtakes the hands early (shaft leaning back, trail hand thrown, club rolling over) instead of being released down the plane while the body rotates. Dom and AthleticMotion define it differently, and AthleticMotion warns that fear of flipping creates the opposite fault: holding the angles.",
+  "shows_in": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P6",
+        "P7",
+        "P8"
+      ]
+    },
+    {
+      "view": "face_on",
+      "positions": [
+        "P7"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P7"
+      ],
+      "line_or_measure": "Shaft vs hands at impact: hands ahead of the clubhead (face-on) and the shaft pointing at the belly button rather than the belt buckle it started at (DTL).",
+      "in_our_points": "Needs src/club.py: hand centre x vs clubhead x at P7 (hands ahead), and shaft line from the hands at P7 against the address shaft line. Body side: hand_height_above_hips at P7.",
+      "good": "'From the face on view, ideally you see your hand slightly ahead of the club head at impact'; the shaft points at the belly button; lead arm on top of a soft trail arm.",
+      "fault": "Shaft leaning backward at impact (scoop), club shooting under the hands, club passing the hands before impact.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            28.0,
+            82.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            91.0,
+            126.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P8"
+      ],
+      "line_or_measure": "Just after impact, with the trail arm parallel to the ground: trail arm and shaft make one line, the clubhead stays outside the hands, and the butt of the club points back at the middle of the body.",
+      "in_our_points": "Needs src/club.py: shaft line vs the line through trail elbow and hands at P8; angle of the shaft butt to the belly button.",
+      "good": "Dom: trail arm and shaft one line, face matching spine angle. AthleticMotion: 'immediately after impact... the butt of the club should be pointed back at the middle of your body' (Hogan at five o'clock).",
+      "fault": "Handle pulled in, shaft never makes it to the hands, club rolled over; AthleticMotion sees this in nine out of ten lessons.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            89.0,
+            110.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            360.0,
+            380.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            405.0,
+            456.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            525.0,
+            550.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6"
+      ],
+      "line_or_measure": "Slot check before the release: clubhead back on the original plane, just behind the hands, with the clubhead outside the hands.",
+      "in_our_points": "Needs src/club.py: clubhead vs the hands-to-ball line at P6.",
+      "good": "'Where the club head is back to basically covering your hands maybe just slightly behind your hands'; Rory 'keeping that clubhead outside of his hands... releasing through into a nice balanced finish'.",
+      "fault": "From that spot the golfer 'throws the trail arm, trail hand, scoops through'.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            0.0,
+            22.0
+          ]
+        },
+        {
+          "yt": "W8ktSq3lcRM",
+          "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+          "t": [
+            85.0,
+            114.0
+          ]
+        },
+        {
+          "yt": "0ySA4F9c1UU",
+          "ksi": "ksi_01a225a2-805c-7e13-915e-87dc55ce9829",
+          "t": [
+            86.0,
+            112.0
+          ]
+        }
+      ]
+    },
+    {
+      "view": "down_the_line",
+      "positions": [
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "line_or_measure": "AthleticMotion: the angle between lead arm and club keeps opening in the release instead of being held or closed.",
+      "in_our_points": "Needs src/club.py: angle between lead forearm line (elbow to wrist) and shaft from P5 to P7.",
+      "good": "'The best players in the world are adding fifteen, twenty, some thirty degrees to that angle.'",
+      "fault": "Trying to return to the setup angle, or lower, with the handle low and forward: 'the kiss of death is trying to hold angles'.",
+      "measurable_from_one_phone": "partly",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            160.0,
+            200.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            355.0,
+            365.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Dom: flips and scoops come with fat shots (hitting 'five feet behind the golf ball') and with shots that start left and go left.",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            51.0,
+            70.0
+          ]
+        },
+        {
+          "yt": "q7J3fcVDaOY",
+          "ksi": "ksi_01a225a2-b006-77d3-82dd-5510307d04fd",
+          "t": [
+            36.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "AthleticMotion: holding the club forward and refusing to let any angle out 'you'll want to quit golf because you'll hit it so bad'; the club has to pass the hands so the face squares and the shaft ends up pointing back at the middle of the body.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            53.0,
+            78.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            355.0,
+            375.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Drills that teach the opposite of what pros do (punch drill, rib-cracker) do not transfer to a full swing and led one coach to block drivers.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            476.0,
+            495.0
+          ]
+        },
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            404.0,
+            425.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Hands, arms and club stuck behind because the lower body spun or the golfer stood up; the trail shoulder stays high over the lead shoulder, so the golfer stays on top of the plane, then drops under and throws.",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            30.0,
+            60.0
+          ]
+        },
+        {
+          "yt": "l5c5t5siGkc",
+          "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+          "t": [
+            18.0,
+            40.0
+          ]
+        },
+        {
+          "yt": "MpqDM4z6XBQ",
+          "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+          "t": [
+            45.0,
+            70.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Backswing set-up errors: too shallow takeaway, hinge laid late, reverse pivot; club then comes down steeper than it went back and the golfer swipes the hands left, scoops and chicken wings.",
+      "sources": [
+        {
+          "yt": "WdEGRNqUOng",
+          "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+          "t": [
+            67.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Setup: shoulders too level, lead shoulder far in front of the lead hip, and a sway off the ball then a slide and an early release.",
+      "sources": [
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            0.0,
+            36.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Fear of flipping, and the idea that the goal is to return the handle to where it started, which keeps the hands low and the angle closed; the body then stands up to avoid hitting the ground.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            80.0,
+            92.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            146.0,
+            200.0
+          ]
+        },
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            266.0,
+            296.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "name": "Stick 2-3 ft ahead, hit and hold",
+      "how": "Stick two to three feet in front. Top, pump the hands and arms down while shifting twice, third time release all the energy at half speed and stop before hitting the stick.",
+      "fixes": "Stalling and throwing the trail hand",
+      "sources": [
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            14.0,
+            80.0
+          ]
+        },
+        {
+          "yt": "MpqDM4z6XBQ",
+          "ksi": "ksi_01a225a2-45d0-70c2-b01f-6db802a3f849",
+          "t": [
+            77.0,
+            130.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trail side against a wall",
+      "how": "Trail side to a wall at home; the clubhead must not hit the wall; at the top the back of the trail arm, hand and shaft are at the wall.",
+      "fixes": "Too-shallow takeaway that sets up the scoop",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            71.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick over the hands, swing under it",
+      "how": "Stick above the hands from DTL; hands inside, clubhead staying up and outside the stick; coming down, swing underneath it and out to the right.",
+      "fixes": "Over-the-top arrival and flip",
+      "sources": [
+        {
+          "yt": "l5c5t5siGkc",
+          "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+          "t": [
+            76.0,
+            108.0
+          ]
+        },
+        {
+          "yt": "WdEGRNqUOng",
+          "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+          "t": [
+            121.0,
+            150.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stick down the belt loops",
+      "how": "Hands, arms and club beat the stick in transition.",
+      "fixes": "Lower body spinning and leaving the hands behind",
+      "sources": [
+        {
+          "yt": "yQWI2HrUr9o",
+          "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+          "t": [
+            121.0,
+            142.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lead-hand-only half swings (Scott Hamilton)",
+      "how": "One hand, short swings, letting the club cock up and down and swivel past the hand; not trying to hold the hands low or to flip it. Then add the other hand.",
+      "fixes": "Holding angles, rib-cracker release",
+      "sources": [
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            115.0,
+            200.0
+          ]
+        },
+        {
+          "yt": "_wc2bTsRD6I",
+          "ksi": "ksi_01a225a1-13f9-7a50-b135-c2e6648732ca",
+          "t": [
+            286.0,
+            300.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hit-and-hold with a partner at five o'clock",
+      "how": "Partner stands in front; golfer swings to the shaft in the partner's hands, club pointing back at the middle of the body, face not rolled.",
+      "fixes": "Handle pulled inside with shaft behind",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            377.0,
+            456.0
+          ]
+        }
+      ]
+    }
+  ],
+  "model_examples": [
+    {
+      "golfer": "Rory McIlroy (Dom's model)",
+      "what_to_see": "Beelines the hands, shallows early, then only has to release and rotate with the clubhead outside the hands into a balanced finish.",
+      "sources": [
+        {
+          "yt": "W8ktSq3lcRM",
+          "ksi": "ksi_01a224eb-41d6-7b41-9022-b546b9ecd1c1",
+          "t": [
+            85.0,
+            114.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Tiger Woods (Dom's impact model)",
+      "what_to_see": "Hand slightly ahead face-on, shaft at belly button, trail arm and shaft one line after impact.",
+      "sources": [
+        {
+          "yt": "VQS4D27_hJM",
+          "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+          "t": [
+            28.0,
+            110.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "Ben Hogan (AthleticMotion)",
+      "what_to_see": "Club at five o'clock pointing back at his middle just after impact.",
+      "sources": [
+        {
+          "yt": "ywoXOvM9X4c",
+          "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+          "t": [
+            525.0,
+            550.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Gets the club back to the hands then lacks rotation, throws the trail arm and trail hand, scoops and chicken wings.",
+      "sources": [
+        {
+          "yt": "Qg4AHdva9KY",
+          "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+          "t": [
+            0.0,
+            22.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Trail shoulder stays high on the lead shoulder in transition, stuck on top of the plane, then flips.",
+      "sources": [
+        {
+          "yt": "l5c5t5siGkc",
+          "ksi": "ksi_01a225a0-cfec-70b3-bbff-5b1cffc67324",
+          "t": [
+            18.0,
+            40.0
+          ]
+        }
+      ]
+    },
+    {
+      "golfer": "amateur (Dom student)",
+      "what_to_see": "Sways off the ball going back, slides, then releases early.",
+      "sources": [
+        {
+          "yt": "BIc45gLQli8",
+          "ksi": "ksi_01a225a2-9b98-71f1-a99a-8a05cae38b1f",
+          "t": [
+            26.0,
+            40.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Hands ahead at impact and what to do about the release.",
+      "sides": [
+        {
+          "says": "Hand slightly ahead of the clubhead at impact. Fix a flip by first getting the hands back down in front of the body, then release the club down the plane and rotate; stick drills that stop before hitting the stick.",
+          "sources": [
+            {
+              "yt": "VQS4D27_hJM",
+              "ksi": "ksi_01a225a2-fd90-7922-b8c1-fe860cc0654a",
+              "t": [
+                70.0,
+                82.0
+              ]
+            },
+            {
+              "yt": "Qg4AHdva9KY",
+              "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+              "t": [
+                14.0,
+                80.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Do not try to lean the club forward and hold the angles (taking the hands down and forward and lagging onto the ball is not how the pros produce it); the hands must uncock and the club must pass them, supported by the right body motion. Do not fear the 'F word'.",
+          "sources": [
+            {
+              "yt": "ywoXOvM9X4c",
+              "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+              "t": [
+                53.0,
+                92.0
+              ]
+            },
+            {
+              "yt": "ywoXOvM9X4c",
+              "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+              "t": [
+                233.0,
+                262.0
+              ]
+            },
+            {
+              "yt": "ywoXOvM9X4c",
+              "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+              "t": [
+                355.0,
+                380.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "point": "What 'flip' means.",
+      "sides": [
+        {
+          "says": "Flip = throwing the trail arm and hand and scooping; Dom lumps flip, scoop and chicken wing as one pattern of a trail hand thrown after the hands were stuck behind.",
+          "sources": [
+            {
+              "yt": "Qg4AHdva9KY",
+              "ksi": "ksi_01a225a3-b3d4-7130-a1a6-b23e448555a9",
+              "t": [
+                0.0,
+                22.0
+              ]
+            },
+            {
+              "yt": "WdEGRNqUOng",
+              "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+              "t": [
+                100.0,
+                125.0
+              ]
+            },
+            {
+              "yt": "yQWI2HrUr9o",
+              "ksi": "ksi_01a225a2-b2ec-7362-8d24-58caa1205b1a",
+              "t": [
+                40.0,
+                62.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Ask twenty people and you get twenty definitions: hands crossing over early with a heavy roll, or the shaft leaning backward (scoop), or the club shooting way under the hands.",
+          "sources": [
+            {
+              "yt": "ywoXOvM9X4c",
+              "ksi": "ksi_01a225a2-209d-7033-aeda-277e36182b81",
+              "t": [
+                91.0,
+                126.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "chicken_wing_and_poor_release",
+    "casting_or_early_release",
+    "spinning_out_hips",
+    "early_extension",
+    "hanging_back",
+    "steep_downswing"
+  ],
+  "evidence": {
+    "videos": 12,
+    "channels": [
+      "DomCaminitiGolf",
+      "AthleticMotionGolf"
+    ],
+    "confidence": "medium"
+  }
+}

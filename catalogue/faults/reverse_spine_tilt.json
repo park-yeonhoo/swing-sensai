@@ -1,0 +1,213 @@
+{
+  "slug": "reverse_spine_tilt",
+  "name": "Reverse spine tilt / upper body tilt in the backswing",
+  "aliases": [
+    "reverse K",
+    "reverse pivot",
+    "tilting toward the target at the top"
+  ],
+  "what_it_is": "Upper-body tilt that works against the pivot in the backswing. In this corpus nobody teaches the classic 'spine leans toward the target at the top' as its own fault. What the coaches do say is narrower: Athletic Motion shows pros keep the chest and pelvis centres stacked (the amateur 'reverse K' over-tilts away), Dom names 'reverse pivot' once as a result of a too-shallow takeaway, and amateurs in a Gears trace coast 'to the side and up' at the top instead of moving down into the lead leg.",
+  "shows_in": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "view": "face_on",
+      "positions": [
+        "P1",
+        "P4"
+      ],
+      "line_or_measure": "Gears centres of chest and pelvis, upper over lower. Also the pelvis path from P3 to P4 (down and forward for the pro, up and sideways for the amateur).",
+      "in_our_points": "shoulder_tilt_deg (line right shoulder to left shoulder vs horizontal) and mid_shoulder x minus mid_hip x at P1 and P4; hip y travel from P3 to P4 in torso lengths. Lead-side tilt at the top would show as the shoulder-midpoint x moving toward the target past the pelvis.",
+      "good": "Upper and lower centres stacked through the backswing; at the top the pro's hips drift 'forward and downward into that left leg'.",
+      "fault": "Amateur arrow 'turns upward' at the top (pelvis coasts to the side and up); amateur reverse-K golfer has the upper centre right of the pelvis centre through the swing.",
+      "measurable_from_one_phone": "yes",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            160.0
+          ]
+        },
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            125.0,
+            180.0
+          ]
+        }
+      ]
+    }
+  ],
+  "why_it_matters": [
+    {
+      "text": "Athletic Motion: the up-and-sideways pelvis at the top sets up a left shoulder that pops up to lower the arms, which blocks rotation and gives hooks and blocks.",
+      "sources": [
+        {
+          "yt": "h66RmoC9lxc",
+          "ksi": "ksi_01a2259f-3b41-7d60-bcf7-69792836be63",
+          "t": [
+            150.0,
+            265.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Athletic Motion: tilting the upper body away from the target to start the downswing is a bad idea, ground force under the lead foot is rising by then.",
+      "sources": [
+        {
+          "yt": "TvrmhTogZa0",
+          "ksi": "ksi_01a225a2-c492-7ce0-a6c1-3af5b8f237f7",
+          "t": [
+            300.0,
+            334.0
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Dom: a shallow takeaway leaves no stored energy, the golfer 'starts to reverse pivot, lose sight of the golf ball, and lay hinge', then comes down steep.",
+      "sources": [
+        {
+          "yt": "WdEGRNqUOng",
+          "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+          "t": [
+            67.0,
+            122.0
+          ]
+        }
+      ]
+    }
+  ],
+  "common_causes": [
+    {
+      "text": "Dom: club taken back too shallow (shaft outside the ball halfway back) because of how the takeaway and setup go.",
+      "sources": [
+        {
+          "yt": "WdEGRNqUOng",
+          "ksi": "ksi_01a225a2-9119-7900-ba15-18863c1dd6cf",
+          "t": [
+            67.0,
+            110.0
+          ]
+        }
+      ]
+    }
+  ],
+  "drills": [],
+  "model_examples": [
+    {
+      "golfer": "PGA Tour driver winner on Gears (unnamed)",
+      "what_to_see": "Upper and lower centres stacked through the backswing, upper body creeps ahead of the lower only at left arm parallel in the downswing.",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            100.0,
+            160.0
+          ]
+        }
+      ]
+    }
+  ],
+  "fault_examples": [
+    {
+      "golfer": "amateur",
+      "what_to_see": "Reverse K golfer: upper body tilted well right of the pelvis, closes the gap on the way down.",
+      "sources": [
+        {
+          "yt": "_YPm-zQjN4M",
+          "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+          "t": [
+            28.0,
+            100.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coaches_disagree": [
+    {
+      "point": "Is tilting the upper body away from the target something to build?",
+      "sides": [
+        {
+          "says": "Dom and Bryce set up with the spine tilted back and away from the target (Dom: 'tilt your upper body back and away', 'ideally you have some tilt away'; Bryce: trail shoulder lower, spine tilted away at address).",
+          "sources": [
+            {
+              "yt": "eizTOlbmACc",
+              "ksi": "ksi_01a225a3-8566-79c2-b8b1-8b1900a22df6",
+              "t": [
+                58.0,
+                72.0
+              ]
+            },
+            {
+              "yt": "m4Qncd2aeck",
+              "ksi": "ksi_01a225a2-c720-7411-ad5b-e7c79cb2ca8c",
+              "t": [
+                44.0,
+                70.0
+              ]
+            },
+            {
+              "yt": "Rop5V4VJwYc",
+              "ksi": "ksi_01a225a2-3221-7692-91cf-ee9ec8be7720",
+              "t": [
+                448.0,
+                480.0
+              ]
+            }
+          ]
+        },
+        {
+          "says": "Athletic Motion says pros do not keep a reverse-K tilt in the backswing and the idea hurts drivers.",
+          "sources": [
+            {
+              "yt": "_YPm-zQjN4M",
+              "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+              "t": [
+                60.0,
+                100.0
+              ]
+            },
+            {
+              "yt": "_YPm-zQjN4M",
+              "ksi": "ksi_01a224ec-0f69-7492-9dcc-f199d59586f3",
+              "t": [
+                160.0,
+                180.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "related": [
+    "backswing_sway",
+    "losing_posture_in_backswing",
+    "early_extension",
+    "head_movement",
+    "poor_setup_posture"
+  ],
+  "evidence": {
+    "videos": 7,
+    "channels": [
+      "AthleticMotionGolf",
+      "DomCaminitiGolf",
+      "brycemooneygolf"
+    ],
+    "confidence": "low"
+  }
+}
