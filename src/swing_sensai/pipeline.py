@@ -13,7 +13,7 @@ so a re-run only does the report step):
   events    P1..P10 and how sure each is                events.py detect_auto (+ confidence here)
   metrics   body numbers at each position               metrics.py
   render    overlay breakdown video                     render.py, captions.py
-  compare   stills + synced video against Rory          compare_pro.py (needs his source clips)
+  compare   stills + synced video against Rory          compare_pro.py (the video needs his source clips)
   club      SAM 2.1 club masks (side view)              club.py
   audit     automatic right/wrong/cant_see per frame    auto_audit.py
   path      rigid-club clubhead path, gated             club_path.py
@@ -38,7 +38,8 @@ from .videos import register as register_video
 
 VIEW_OF = {"front": "fo", "side": "dtl"}
 VIEW_NAME = {"fo": "front", "dtl": "side"}
-REFERENCE_NOTE = ("The side-by-sides with Rory are left out because his source clips are not downloaded. "
+REFERENCE_NOTE = ("Rory's source clips are not downloaded, so his side of each comparison picture is drawn from his "
+                  "measured body points and the side-by-side videos with him are left out. "
                   "Run scripts/fetch_reference.sh to add them.")
 
 
@@ -263,9 +264,10 @@ def step_compare(vids: dict[str, Video], assets: Path):
             need(vids[view], "the side-by-side with Rory", "P1", "P4")
             clips = {k: C.prepare(k) for k in keys}
             nums = {k: C.numbers(k, clips[k][1]) for k in keys}
-            C.still_pair(view, clips)
-            report[view] = {"numbers": nums, "video": C.synced_video(view, clips),
-                            "events": {k: clips[k][1].ev for k in keys}}
+            drawn = C.still_pair(view, clips)
+            report[view] = {"numbers": nums, "events": {k: clips[k][1].ev for k in keys}, "drawn": drawn}
+            if all(clips[k][0].available for k in keys):
+                report[view]["video"] = C.synced_video(view, clips)
         except Exception as e:  # noqa: BLE001 - one view failing must not take the other's comparison with it
             print(f"[compare {view}] {type(e).__name__}: {e}", flush=True)
             report[view] = {"error": str(e) if isinstance(e, Skip) else f"{type(e).__name__}: {e}"}
@@ -330,8 +332,10 @@ def camera_off_line(vids: dict[str, Video]) -> dict:
 
 # ------------------------------------------------------------------ main
 
-def run(front: Path | None, side: Path | None, name: str | None = None) -> Path:
-    """Analyse one swing filmed from the front and/or the side; returns the report page."""
+def run(front: Path | None, side: Path | None, name: str | None = None, youtube_clips: bool = False) -> Path:
+    """Analyse one swing filmed from the front and/or the side; returns the report page.
+
+    youtube_clips: lesson moments play as YouTube embeds instead of clips cut from the coaching store."""
     files = {k: p.expanduser().resolve() for k, p in (("front", front), ("side", side)) if p}
     if not files:
         raise ValueError("give a front and/or a side video")
@@ -380,10 +384,8 @@ def run(front: Path | None, side: Path | None, name: str | None = None) -> Path:
         T.run(view, "metrics", [], lambda v=v: step_metrics(v), after=(f"{view}.events",))
         T.run(view, "render", [o / "breakdown.mp4", o / "breakdown.json"], lambda v=v: step_render(v),
               after=(f"{view}.events",))
-    cmp_vids = {view: v for view, v in vids.items() if ref_clip[view]}
-    if cmp_vids:
-        T.run("both", "compare", [assets / "_cmp" / "compare.json"] + [assets / "_cmp" / f"sbs_{view}.mp4" for view in cmp_vids],
-              lambda: step_compare(cmp_vids, assets), after=tuple(f"{view}.events" for view in cmp_vids))
+    T.run("both", "compare", [assets / "_cmp" / "compare.json"] + [assets / "_cmp" / f"sbs_{view}.mp4" for view in vids if ref_clip[view]],
+          lambda: step_compare(vids, assets), after=tuple(f"{view}.events" for view in vids))
     if "dtl" in vids:
         v = vids["dtl"]
         c = v.out / "club"
@@ -391,8 +393,8 @@ def run(front: Path | None, side: Path | None, name: str | None = None) -> Path:
         T.run("dtl", "audit", [c / "audit_auto.json"], lambda: step_audit(v), after=("dtl.club",))
         T.run("dtl", "path", [c / "path_auto.json", c / "path_auto.mp4"], lambda: step_path(v), after=("dtl.audit",))
         sbs = [assets / "_club" / "sbs_club_dtl.mp4"] if ref_clip["dtl"] else []
-        T.run("dtl", "clubsbs", [assets / "_club" / "frames.json"] + sbs, lambda: step_clubsbs(v, assets),
-              after=("dtl.path",))
+        T.run("dtl", "clubsbs", [assets / "_club" / "frames.json", assets / "_club" / "cmp_club_P6.jpg"] + sbs,
+              lambda: step_clubsbs(v, assets), after=("dtl.path",))
 
     try:
         cam = camera_off_line(vids)
@@ -403,7 +405,7 @@ def run(front: Path | None, side: Path | None, name: str | None = None) -> Path:
     from . import findings, report
 
     t0 = time.time()
-    doc = findings.build(name, files, vids, assets, cam, T.t, T.failed, slow, upload)
+    doc = findings.build(name, files, vids, assets, cam, T.t, T.failed, slow, upload, youtube_clips)
     if not all(ref_clip.values()):
         doc["reference_note"] = REFERENCE_NOTE
     (root / "findings.json").write_text(json.dumps(doc, indent=1))

@@ -908,10 +908,24 @@ def make_media(c: Ctx, assets: Path, club_ok: bool) -> dict:
     return modes
 
 
+def rory_drawn(assets: Path) -> dict:
+    """Comparison pictures whose Rory panel was drawn from his body points -> where that moment
+    of his swing is on YouTube."""
+    out = {}
+    for view, r in (read_json(assets / "_cmp" / "compare.json") or {}).items():
+        for k, at in (r.get("drawn") or {}).items():
+            out[f"cmp_{view}_{k}"] = at
+    at = (read_json(assets / "_club" / "frames.json") or {}).get("drawn")
+    if at:
+        out["cmp_club_P6"] = at
+    return out
+
+
 # ------------------------------------------------------------------ build
 
 def build(name: str, files: dict, vids: dict, assets: Path, cam: dict, timings: dict,
-          failed: dict | None = None, slowed: dict | None = None, upload: dict | None = None) -> dict:
+          failed: dict | None = None, slowed: dict | None = None, upload: dict | None = None,
+          youtube_clips: bool = False) -> dict:
     det = json.loads(DETECTORS.read_text())
     c = Ctx(vids, assets, cam, det)
     checks = run_detectors(c)
@@ -924,7 +938,7 @@ def build(name: str, files: dict, vids: dict, assets: Path, cam: dict, timings: 
         modes = {}
         failed = {**(failed or {}), "both.media": f"{type(e).__name__}: {e}"}
     from . import coach_moments
-    coach = coach_moments.fetch(checks, assets)
+    coach = coach_moments.fetch(checks, assets, youtube=youtube_clips)
     zoom = {}
     for view, v in vids.items():
         bd = read_json(v.out / "breakdown.json")
@@ -966,6 +980,7 @@ def build(name: str, files: dict, vids: dict, assets: Path, cam: dict, timings: 
         "slow_motion": {v: sm for v in vids if (sm := upload_check.slow_motion(c.ev.get(v)))},
         "upload_check": {"line": upload_line, "issues": upload_issues},
         "modes": modes,
+        "rory_drawn": rory_drawn(assets),
         "coach": coach,
         "counts": counts,
         "checks": checks,

@@ -8,6 +8,10 @@ Search results are moments to watch, never claims: their words are not shown or 
 card comes from the catalogue, which was written from the transcripts, because Jockey answers have been
 seen to flip a coach's meaning.
 
+With youtube=True (`sensai analyze --youtube-clips`) the same moments are found but nothing is cut: the
+page embeds each one from YouTube, so a report can be shared without any coaching footage in it. A
+moment whose YouTube id is not known is left out.
+
 If the store or the API can't be used, the report still builds; the clips are left out and the page
 says why in one line.
 """
@@ -15,6 +19,7 @@ says why in one line.
 from __future__ import annotations
 
 import json
+import math
 import re
 import shutil
 from pathlib import Path
@@ -97,11 +102,12 @@ def card_clips(card: dict) -> list[dict]:
     clips = [c for c in card.get("clips", []) if c.get("ksi")]
     if card.get("loop", {}).get("ksi"):
         lp = card["loop"]
-        clips.append({"id": Path(lp["video"]).stem, **lp})
+        clips.append({"id": Path(lp["video"]).stem, **lp, "loop": True})
     return clips
 
 
-def more_moments(slug: str, cited: list[tuple[str, float, float]], assets: Path, yt: dict[str, str]) -> list[dict]:
+def more_moments(slug: str, cited: list[tuple[str, float, float]], assets: Path, yt: dict[str, str],
+                 cut: bool = True) -> list[dict]:
     """Top moments over both queries (reciprocal-rank fusion), one per video, none already on the card."""
     words = name_words(slug)
     kinds = {"content_kind": {"in": COACHING_KINDS}}
@@ -137,24 +143,28 @@ def more_moments(slug: str, cited: list[tuple[str, float, float]], assets: Path,
         m, it = best[ksi], S.item(ksi)
         a = max(0.0, float(m["start_sec"]) - LEAD_IN_S)
         dur = max(MOMENT_MIN_S, min(float(m["end_sec"]) - a + LEAD_IN_S, MOMENT_MAX_S))
-        S.cut(ksi, a, dur, assets / "cards" / slug / f"more_{n}.mp4")
+        if cut:
+            S.cut(ksi, a, dur, assets / "cards" / slug / f"more_{n}.mp4")
         meta = it.get("item_metadata") or {}
         out.append({"ksi": ksi, "title": it.get("title") or "", "start": round(a, 1), "end": round(a + dur, 1),
                     "t": mmss(a), "channel": meta.get("channel") or "", "yt": yt.get(ksi) or meta.get("yt"),
-                    "src": f"assets/cards/{slug}/more_{n}.mp4", "poster": f"assets/cards/{slug}/more_{n}.jpg",
+                    "src": f"assets/cards/{slug}/more_{n}.mp4" if cut else None,
+                    "poster": f"assets/cards/{slug}/more_{n}.jpg" if cut else None,
                     "transcript": m.get("transcription")})
     return out
 
 
-def fetch(checks: list[dict], assets: Path) -> dict:
-    """Cut every cited clip and find more moments for the cards on this report. Never raises."""
+def fetch(checks: list[dict], assets: Path, youtube: bool = False) -> dict:
+    """Cut every cited clip (or, with youtube, point at it on YouTube) and find more moments for the
+    cards on this report. Never raises."""
     cards = {}
     for c in checks:
         if c.get("card") in ("work", "fine"):
             card = json.loads((CARDS / f"{c['slug']}.json").read_text())[c["card"]]
             if card_clips(card):
                 cards[c["slug"]] = card
-    doc = {"available": False, "videos": 0, "clips": {}, "missing": {}, "more": {}, "line": ""}
+    doc = {"available": False, "videos": 0, "clips": {}, "missing": {}, "more": {}, "line": "",
+           "youtube": youtube, "embeds": {}, "no_youtube_id": {}}
     shutil.rmtree(assets / "cards", ignore_errors=True)
     if not cards:
         return doc
@@ -167,11 +177,24 @@ def fetch(checks: list[dict], assets: Path) -> dict:
     doc["available"] = True
     yt = yt_ids()
     for slug, card in cards.items():
-        got, cited, missing = [], [], 0
+        got, cited, missing, no_yt = [], [], 0, 0
         for clip in card_clips(card):
             ksi = S.resolve(clip["ksi"], clip.get("yt"), clip.get("video"))
             if not ksi:
                 missing += 1
+                continue
+            if youtube:
+                if clip.get("loop"):
+                    continue  # an autoplaying loop of cut footage; a player can't stand in for it
+                vid = clip.get("yt") or yt.get(ksi) or (S.item(ksi).get("item_metadata") or {}).get("yt")
+                if not vid:
+                    no_yt += 1
+                    continue
+                ts = float(clip["ts"])
+                doc["embeds"].setdefault(slug, {})[clip["id"]] = {"yt": vid, "start": int(ts),
+                                                                  "end": int(math.ceil(ts + float(clip["dur"])))}
+                got.append(clip["id"])
+                cited.append((ksi, ts, ts + float(clip["dur"])))
                 continue
             try:
                 S.cut(ksi, float(clip["ts"]), float(clip["dur"]), assets / "cards" / slug / f"{clip['id']}.mp4")
@@ -184,8 +207,13 @@ def fetch(checks: list[dict], assets: Path) -> dict:
         doc["clips"][slug] = got
         doc["missing"][slug] = missing
         try:
-            doc["more"][slug] = more_moments(slug, cited, assets, yt)
+            more = more_moments(slug, cited, assets, yt, cut=not youtube)
         except Exception as e:  # noqa: BLE001 - search is extra; the card stands without it
             print(f"[coach] {slug}: search failed ({type(e).__name__}: {e})")
-            doc["more"][slug] = []
+            more = []
+        if youtube:
+            no_yt += sum(1 for m in more if not m["yt"])
+            more = [m for m in more if m["yt"]]
+            doc["no_youtube_id"][slug] = no_yt
+        doc["more"][slug] = more
     return doc

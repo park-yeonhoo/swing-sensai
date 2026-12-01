@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import html
 import json
+import math
 from pathlib import Path
 
 from .paths import CARDS, DETECTORS, TEMPLATES
@@ -60,14 +61,25 @@ def extras(card: dict, flags: dict, vals: dict) -> dict:
     return out
 
 
-def clip_html(slug: str, c: dict, shown: list[str]) -> str:
+def player(yt: str, start: float, end: float, title: str) -> str:
+    """A YouTube player for one moment; the no-cookie host sets no cookies until it is played."""
+    return (f'<iframe src="https://www.youtube-nocookie.com/embed/{yt}?start={int(start)}&amp;end={int(math.ceil(end))}" '
+            f'title="{html.escape(title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" '
+            f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>')
+
+
+def clip_html(slug: str, c: dict, shown: list[str], embed: dict | None = None) -> str:
     if c["id"] not in shown:
         return ""
-    mp4 = f"assets/cards/{slug}/{c['id']}.mp4"
-    poster = f"assets/cards/{slug}/{c['id']}.jpg"
+    if embed:
+        media = player(embed["yt"], embed["start"], embed["end"], c["video"])
+    else:
+        mp4 = f"assets/cards/{slug}/{c['id']}.mp4"
+        poster = f"assets/cards/{slug}/{c['id']}.jpg"
+        media = f'<video src="{mp4}" poster="{poster}" playsinline controls preload="none"></video>'
     label = f"<b>{c['label']}</b> " if c.get("label") else ""
     return (
-        f'<figure class="quote"><video src="{mp4}" poster="{poster}" playsinline controls preload="none"></video>'
+        f'<figure class="quote">{media}'
         f'<figcaption>{label}<span class="pq">{c["text"]}</span>'
         f'<span class="who"><b>{c["channel"]}</b><span>{c["video"]} · {c["t"]} · <i>paraphrased</i></span></span>'
         f'<a class="yt" href="https://www.youtube.com/watch?v={c["yt"]}&t={int(c["ts"])}s" target="_blank" rel="noopener">'
@@ -81,7 +93,9 @@ def more_html(moments: list[dict]) -> str:
         yt = (f'<a class="yt" href="https://www.youtube.com/watch?v={m["yt"]}&t={int(m["start"])}s" target="_blank" '
               f'rel="noopener">full video on YouTube ↗</a>') if m.get("yt") else ""
         who = f'<b>{esc(m["channel"])}</b>' if m["channel"] else ""
-        out.append(f'<figure class="quote"><video src="{m["src"]}" poster="{m["poster"]}" playsinline controls preload="none"></video>'
+        media = (player(m["yt"], m["start"], m["end"], m["title"]) if not m.get("src") else
+                 f'<video src="{m["src"]}" poster="{m["poster"]}" playsinline controls preload="none"></video>')
+        out.append(f'<figure class="quote">{media}'
                    f'<figcaption><span class="who">{who}<span>{esc(m["title"])} · {m["t"]}</span></span>{yt}</figcaption></figure>')
     return "".join(out)
 
@@ -93,7 +107,7 @@ def table_html(t: dict, vals: dict) -> str:
     return f'<table class="vt"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>'
 
 
-def card_html(root: Path, slug: str, kind: str, card: dict, chk: dict, coach: dict) -> str:
+def card_html(root: Path, slug: str, kind: str, card: dict, chk: dict, coach: dict, drawn: dict | None = None) -> str:
     vals = dict(chk["vals"])
     flags = chk.get("flags", {})
     vals.update(extras(card, flags, vals))
@@ -143,11 +157,16 @@ def card_html(root: Path, slug: str, kind: str, card: dict, chk: dict, coach: di
             tag = f'<img src="{src}" alt="{c["alt"]}" loading="lazy">'
             if c.get("cmpimg"):
                 tag = f'<div class="cmpimg">{tag}</div>'
+            at = (drawn or {}).get(f(c["image"]))
+            if at:
+                tag += (f'<a class="yt" href="https://www.youtube.com/watch?v={at["yt"]}&amp;t={int(at["s"])}s" '
+                        'target="_blank" rel="noopener">Watch Rory\'s swing on EKGolf ↗</a>')
             cmp_ = (f'<div class="vs"><div class="vs-head"><span class="eyebrow">{c["label"]}</span></div>{tag}'
                     f'{f(c["key"]) if c.get("key") else ""}<p class="verdict good">{f(c["verdict"])}</p></div>')
 
     shown = coach.get("clips", {}).get(slug, [])
-    clips = "".join(clip_html(slug, c, shown) for c in card.get("clips", []))
+    embeds = coach.get("embeds", {}).get(slug, {})
+    clips = "".join(clip_html(slug, c, shown, embeds.get(c["id"])) for c in card.get("clips", []))
     more = ""
     blocks = ""
     if card.get("cant"):
@@ -155,6 +174,10 @@ def card_html(root: Path, slug: str, kind: str, card: dict, chk: dict, coach: di
     gone = coach.get("missing", {}).get(slug, 0)
     note = coach.get("line") or (f"{gone} of this card's coach clips {'are' if gone > 1 else 'is'} not in your coaching store, "
                                  f"so {'they are' if gone > 1 else 'it is'} not shown." if gone else "")
+    no_yt = coach.get("no_youtube_id", {}).get(slug, 0)
+    if no_yt and not coach.get("line"):
+        note = (note + " " if note else "") + (f"{no_yt} coach moment{'s' if no_yt > 1 else ''} on this {'have' if no_yt > 1 else 'has'} no known "
+                                                f"YouTube video, so {'they are' if no_yt > 1 else 'it is'} not shown.")
     if card.get("clips") and note:
         blocks += f'<div class="blk"><p class="why" style="margin:0">{esc(note)}</p></div>'
     if clips:
@@ -286,7 +309,8 @@ def work_section(root: Path, doc: dict) -> str:
     cards = [c for c in doc["checks"] if c["card"] == "work"]
     rows_only = [c for c in doc["checks"] if c["verdict"] == "work" and c["card"] != "work"]
     if cards:
-        body = "".join(card_html(root, c["slug"], "work", load_card(c["slug"], "work"), c, doc.get("coach", {})) for c in cards)
+        body = "".join(card_html(root, c["slug"], "work", load_card(c["slug"], "work"), c, doc.get("coach", {}),
+                                 doc.get("rory_drawn")) for c in cards)
         sub = ("Checked against Rory McIlroy hitting an iron, measured the same way. Only what held up is here.")
         return (f'<section id="top3"><div class="sec-head"><h2>What to work on</h2></div><p class="sub" style="margin:-6px 0 16px">{sub}</p>'
                 f'<div class="cards{" one" if len(cards) == 1 else ""}">{body}</div></section>')
@@ -305,7 +329,7 @@ def fine_section(root: Path, doc: dict) -> str:
         card = load_card(c["slug"], "fine")
         vals = dict(c["vals"])
         vals.update(extras(card, c.get("flags", {}), vals))
-        out.append(f'<details class="fine"><summary>{fmt(card["summary"], vals)}</summary>{card_html(root, c["slug"], "fine", card, c, doc.get("coach", {}))}</details>')
+        out.append(f'<details class="fine"><summary>{fmt(card["summary"], vals)}</summary>{card_html(root, c["slug"], "fine", card, c, doc.get("coach", {}), doc.get("rory_drawn"))}</details>')
     return ('<section id="fine"><div class="sec-head"><h2>Looked into, and fine</h2></div>'
             '<p class="sub" style="margin:-6px 0 12px">Checked against Rory\'s swing and fine. Tap one to see why.</p>' + "".join(out) + "</section>")
 
@@ -385,6 +409,8 @@ def footer(root: Path, doc: dict) -> str:
     li += ("<li><b>Rory McIlroy iron swings</b> (raw slow-motion, no analysis): EKGolf front view (cIzCvY3478U) "
            "and a side-view clip (DYC9k0SICao)</li>")
     coach = doc.get("coach") or {}
+    source = ("the clips play from YouTube, at moments found in your coaching store" if coach.get("youtube") else
+              "the clips are cut from your coaching store when the report is built")
     if coach.get("available"):
         jockey = (f'<p class="jockey">Coach moments found in your coaching store with TwelveLabs Jockey · '
                   f'{coach["videos"]} videos searched</p>')
@@ -394,8 +420,7 @@ def footer(root: Path, doc: dict) -> str:
         jockey = ""
     return ('<footer><div class="eyebrow">Coaches cited</div><ul>' + li + '</ul>'
             '<p><b>How this report works.</b> Numbers come from tracking body points and the club on your own video. Rory\'s clips go through '
-            'the same steps. Each coach line was checked against that moment\'s transcript; the clips are cut from your coaching store '
-            'when the report is built.</p>'
+            f'the same steps. Each coach line was checked against that moment\'s transcript; {source}.</p>'
             '<p class="note">Your videos stay on this computer. Nothing here is uploaded.</p>' + jockey + '</footer>')
 
 

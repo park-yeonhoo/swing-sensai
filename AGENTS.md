@@ -19,9 +19,9 @@ reason and the rest go on.
 | upload check | upload_check.py | what could not be seen, for the report's first line |
 | metrics | metrics.py | body numbers at each position |
 | render | render.py, captions.py | breakdown.mp4 with lines set at address |
-| compare | compare_pro.py | stills + synced video against Rory (needs his clips) |
+| compare | compare_pro.py | stills against Rory (his side drawn from his body points without his clips); synced video needs his clips |
 | club, audit, path | club.py, auto_audit.py, club_path.py | SAM masks, per-frame audit, gated clubhead path |
-| clubsbs | club_path_sbs.py | path chips; side-by-side with Rory if his clip is there |
+| clubsbs | club_path_sbs.py | path chips; P6 still against Rory (drawn without his clip); side-by-side video if his clip is there |
 | camera | camera.py, pose3d.py | side camera's angle off the target line |
 | report | findings.py, report.py | findings.json and index.html |
 
@@ -33,10 +33,10 @@ check), `catalogue/faults/` (30 cited faults, schema in `catalogue/SCHEMA.md`), 
 
 ```bash
 uv sync && ./scripts/fetch_models.sh                 # setup
-uv run sensai analyze --side S.mp4 [--front F.mp4] [--name N]
+uv run sensai analyze --side S.mp4 [--front F.mp4] [--name N] [--youtube-clips]  # YouTube players, no cut coaching footage
 uv run pytest                                        # golden tests of findings.decide; seconds, no models
 uv run ruff check .
-./scripts/fetch_reference.sh                         # Rory's clips, only for the image side-by-sides
+./scripts/fetch_reference.sh                         # Rory's clips: photo stills and side-by-side videos
 ```
 
 ## Invariants

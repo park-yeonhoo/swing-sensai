@@ -5,11 +5,16 @@ geometry: address anchors from person masks, then the same line primitives.
 Each panel is scaled so the body at address (top of head to ground) has the same
 height, so a line that sits further off in one panel is further off on the body.
 
+Without the reference clip on disk, the reference panel of a still is drawn from his
+measured body points (reference/<key>/) on a plain background, with the same lines, and
+the synced video is not made.
+
 Outputs in the report's assets/_cmp/:
   cmp_<view>_<P>.jpg   still pair at one position, with each card's metric
                        printed under both panels
   sbs_<view>.mp4       synced side-by-side: both clips time-warped piecewise
                        linearly so P1..P10 land on the same output frame
+                       (needs the reference clip)
   sbs.json             output frame of each held position, per view
 
 """
@@ -26,6 +31,7 @@ from PIL import Image, ImageDraw
 
 from . import captions
 from . import render as R
+from .kp import load
 from .videos import BY_KEY, frames, read_frames
 
 # The pipeline fills these per run: view -> (golfer key, reference key), panel names, output folder.
@@ -42,7 +48,7 @@ OUT: Path | None = None
 
 def prepare(key: str):
     """render.py's measured clip, then a body-height-normalised view box."""
-    v, clip = R.measured_clip(key)
+    v, clip = R.measured_clip(key) if BY_KEY[key].available else R.stored_clip(key)
     p1 = clip.ev["P1"]
     A = clip.anchors
     s = BODY_FRAC * PH / (A["ground"] - A["head_top"])
@@ -85,6 +91,78 @@ def posture_prims(clip, f: int) -> list:
     b, o = clip.body, clip.o
     joints = [b.sho(f), b.hip(f), b.mid("left_knee", "right_knee", f), b.mid("left_ankle", "right_ankle", f)]
     return [R.Prim("poly", [o(p) for p in joints])]
+
+
+# ---------------------------------------------------------------- drawn figure
+
+PAPER = (238, 245, 243)  # BGR of the report's page colour (243, 245, 238)
+FILL, INK = (205, 198, 190), (120, 108, 96)  # BGR: torso and head fill, limbs
+LIMBS = [("left_shoulder", "left_elbow"), ("left_elbow", "left_wrist"),
+         ("right_shoulder", "right_elbow"), ("right_elbow", "right_wrist"),
+         ("left_hip", "left_knee"), ("left_knee", "left_ankle"),
+         ("right_hip", "right_knee"), ("right_knee", "right_ankle")]
+FEET = [("ankle", "heel"), ("heel", "big_toe"), ("big_toe", "ankle")]
+
+
+def club_at(key: str, f: int) -> tuple | None:
+    """Grip and clubhead at frame f from the clip's club study, when both were seen."""
+    path = BY_KEY[key].out / "club" / "club.json"
+    if not path.exists():
+        return None
+    for c in json.loads(path.read_text())["frames"]:
+        if c["i"] == f and c.get("grip") and c.get("head"):
+            return np.array(c["grip"], float), np.array(c["head"], float)
+    return None
+
+
+def figure(clip, key: str, f: int, size: tuple[int, int] = (PW, PH), o=None, scale: float | None = None) -> np.ndarray:
+    """The clip's body at frame f drawn on a plain panel. By default it is placed where view_frame
+    would put it; o maps source pixels to the panel's, at scale panel pixels per source pixel."""
+    W, H = size
+    o, scale = o or clip.o, scale or clip.scale
+    img = np.full((H, W, 3), PAPER, np.uint8)
+    b, A = clip.body, clip.anchors
+    w = max(6, int(round(0.1 * clip.T * scale)))
+
+    def pt(p):
+        return R._pt(o(p))
+
+    def seg(a, c, col, width):
+        cv2.line(img, pt(a), pt(c), col, width, cv2.LINE_AA, 4)
+
+    gy = o((0, A["ground"]))[1]
+    cv2.line(img, (0, int(gy)), (W, int(gy)), (214, 222, 220), max(2, w // 6), cv2.LINE_AA)
+    # Hull, not the four points in order: turned shoulders cross over the hips and the quad would twist.
+    torso = cv2.convexHull(np.array([pt(b.p(n, f)) for n in ("left_shoulder", "right_shoulder", "right_hip", "left_hip")], np.int32))
+    cv2.fillPoly(img, [torso], FILL, cv2.LINE_AA, 4)
+    cv2.polylines(img, [torso], True, INK, w // 3, cv2.LINE_AA, 4)
+    seg(b.sho(f), b.head(f), INK, w)
+    rtmw = BY_KEY[key].out / "keypoints_rtmw.json"
+    feet = load(rtmw) if rtmw.exists() else None
+    for side in ("left", "right") if feet is not None else ():
+        foot = {n: feet.p(f"{side}_{n}")[int(round(f))] for n in ("heel", "big_toe")}
+        foot["ankle"] = b.p(f"{side}_ankle", f)
+        if all(np.isfinite(p).all() for p in foot.values()):
+            for a, c in FEET:
+                seg(foot[a], foot[c], INK, w // 2)
+    for a, c in LIMBS:
+        seg(b.p(a, f), b.p(c, f), INK, w)
+    hands = clip.grip(f)
+    for s in ("left", "right"):
+        seg(b.p(f"{s}_wrist", f), hands, INK, w // 2)
+    club = club_at(key, int(round(f)))
+    if club is not None:  # from the hands: the club study's grip end is where the mask leaves the hands
+        seg(hands, club[1], (60, 60, 60), max(4, w // 3))
+        cv2.circle(img, pt(club[1]), int(w * 0.8) * 16, (60, 60, 60), -1, cv2.LINE_AA, 4)
+    r = 0.5 * A["head_w"] * scale
+    cv2.circle(img, pt(b.head(f)), int(r * 16), FILL, -1, cv2.LINE_AA, 4)
+    cv2.circle(img, pt(b.head(f)), int(r * 16), INK, w // 3, cv2.LINE_AA, 4)
+    return img
+
+
+def youtube_at(key: str, f: float, fps: float) -> dict:
+    """Where frame f is on YouTube: a reference clip is the whole video, saved under its YouTube id."""
+    return {"yt": BY_KEY[key].path.stem, "s": round(f / fps, 1)}
 
 
 POSTURE_CAPTION = {"you": ["Green: your shoulders, hips, knees and ankles at address."],
@@ -149,19 +227,26 @@ def numbers(key: str, clip) -> dict:
 
 # ---------------------------------------------------------------- stills
 
-def still_pair(view: str, clips: dict):
+def still_pair(view: str, clips: dict) -> dict:
+    """Writes the stills; returns, per position whose reference panel was drawn, where the
+    reference swing is on YouTube at that moment."""
     keys = PAIRS[view]
+    drawn = {}
     for k in STILLS[view]:
         if any(k not in clips[key][1].ev for key in keys):
             continue  # a position one of the clips doesn't have gets no still
-        fr = {key: read_frames(clips[key][0].path, {clips[key][1].ev[k]})[clips[key][1].ev[k]] for key in keys}
+        fr = {key: read_frames(clips[key][0].path, {clips[key][1].ev[k]})[clips[key][1].ev[k]]
+              for key in keys if clips[key][0].available}
         tiles = []
         for key in keys:
             v, clip = clips[key]
-            img = view_frame(fr[key], clip)
+            img = view_frame(fr[key], clip) if key in fr else figure(clip, key, clip.ev[k])
             posture = view == "dtl" and k == "P1"
             R.draw_prims(img, posture_prims(clip, clip.ev[k]) if posture else lines_at(clip, k, clip.ev[k]))
             label(img, f"{WHO[key].split()[0]} · {R.NAMES[k]}", 40, 96)
+            if key not in fr:
+                label(img, "drawn from his measured body points", PH - 150, 50, "center")
+                drawn[k] = youtube_at(key, clip.ev[k], clip.fps)
             img = cv2.resize(img, (PW // 2, PH // 2), interpolation=cv2.INTER_AREA)
             ref = None if key == keys[1] else clips[keys[1]][1].numbers
             if posture:
@@ -173,6 +258,7 @@ def still_pair(view: str, clips: dict):
         gap = np.full((tiles[0].shape[0], 12, 3), (243, 245, 238), np.uint8)
         out = np.hstack([tiles[0], gap, tiles[1]])
         cv2.imwrite(str(OUT / f"cmp_{view}_{k}.jpg"), out, [cv2.IMWRITE_JPEG_QUALITY, 86])
+    return drawn
 
 
 # ---------------------------------------------------------------- synced video

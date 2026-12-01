@@ -30,3 +30,5 @@ export COACH_STORE_ID=ks_...
 Or copy `config/coach_store.example.json` to `config/coach_store.json`.
 
 The cards cite videos by YouTube id. If your store has the same video, its clip is cut from your copy. Otherwise that clip is left out, and the card says so.
+
+To share a report without any coaching footage in it, add `--youtube-clips`: the same moments are found, but each plays in a YouTube player instead of being cut into the report. A moment whose YouTube video is not known is left out.

@@ -416,6 +416,15 @@ def measured_clip(key: str):
     return v, clip
 
 
+def stored_clip(key: str):
+    """measured_clip for the reference swing without its footage: the anchors and numbers
+    tools/build_reference.py stored from the person masks."""
+    v, clip, _, _ = setup(key)
+    clip.anchors = json.loads((v.out / "anchors.json").read_text())
+    clip.numbers = json.loads((v.out / "numbers.json").read_text())
+    return v, clip
+
+
 def reference_numbers(view: str) -> dict:
     """The reference swing's per-position numbers (measure()), stored by tools/build_reference.py
     so the breakdown needs no reference footage."""

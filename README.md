@@ -24,7 +24,7 @@ uv sync
 uv run sensai analyze --side swing_side.mp4 --name my_swing
 ```
 
-Open `out/reports/my_swing/index.html`. Add `--front swing_front.mp4` for the front-view checks. For the image side-by-sides with Rory, also run `./scripts/fetch_reference.sh` (needs [yt-dlp](https://github.com/yt-dlp/yt-dlp)); everything else works without it.
+Open `out/reports/my_swing/index.html`. Add `--front swing_front.mp4` for the front-view checks. Without Rory's clips his side of each comparison picture is drawn from his measured body points; for photos and the side-by-side videos, also run `./scripts/fetch_reference.sh` (needs [yt-dlp](https://github.com/yt-dlp/yt-dlp)).
 
 Needs Python 3.12, [uv](https://docs.astral.sh/uv/) and ffmpeg, on macOS or Linux.
 

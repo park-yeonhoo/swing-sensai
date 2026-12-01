@@ -40,7 +40,7 @@ uv run sensai analyze --side <side.mp4> [--front <front.mp4>] --name my_swing
 
 The first run takes 5 to 10 minutes. When it ends, open `out/reports/my_swing/index.html` for the user.
 
-For the picture-by-picture comparison with Rory, also run `./scripts/fetch_reference.sh`. It needs yt-dlp
+Without his clips, Rory is drawn from his measured body points in the comparison pictures. For photos and the side-by-side videos, also run `./scripts/fetch_reference.sh`. It needs yt-dlp
 (`brew install yt-dlp`, or https://github.com/yt-dlp/yt-dlp#installation) and downloads two short clips from
 YouTube onto the user's machine only.
 

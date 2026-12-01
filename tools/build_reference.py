@@ -12,7 +12,8 @@ Inputs checked by eye, kept as they are:
 Everything else is derived from them with the code the pipeline runs on an upload:
   pose     keypoints.json, keypoints_rtmw.json        (pose.py)
   metrics  metrics.json                               (metrics.py)
-  numbers  numbers.json, the breakdown captions' side (render.measured_clip)
+  numbers  numbers.json, the breakdown captions' side, and anchors.json, the address lines
+           from the person masks (render.measured_clip), so Rory can be drawn without his footage
   club     club/club.json, club/path_v2.json          (club.py, club_path.py; side view only)
 Footage-derived images and caches written along the way (frames, masks, boxes) are gitignored.
 """
@@ -41,8 +42,9 @@ def build(steps: tuple[str, ...]) -> None:
             doc = metrics.measure(load(v.out / "keypoints.json"), events)
             (v.out / "metrics.json").write_text(json.dumps(doc, indent=2))
         if "numbers" in steps:
-            numbers = render.measured_clip(v.key)[1].numbers
-            (v.out / "numbers.json").write_text(json.dumps(numbers, indent=1))
+            clip = render.measured_clip(v.key)[1]
+            (v.out / "numbers.json").write_text(json.dumps(clip.numbers, indent=1))
+            (v.out / "anchors.json").write_text(json.dumps(clip.anchors, indent=1))
         if "club" in steps and v.view == "dtl":
             club.analyse(v.key)
             club_path.run(v.key, audit_file="audit.json", tag="path_v2")

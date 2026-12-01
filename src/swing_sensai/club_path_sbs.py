@@ -6,8 +6,11 @@ compare_pro.py. The golfer's clip is the clock, at club_path's 0.25x: Rory's sou
 frame comes from the golfer's by a piecewise-linear map through P1..P7, so P1, P4 and P7
 (and the positions between) happen together.
 
+Without Rory's clip on disk his panel is drawn from his measured body points (compare_pro.figure)
+under the same lines and path, and only the stills are made.
+
 Outputs in the report's assets/_club/:
-  sbs_club_dtl.mp4         golfer left, Rory right
+  sbs_club_dtl.mp4         golfer left, Rory right (needs his clip)
   cmp_club_P6.jpg          the same two at P6, paths drawn up to that moment
   you_club_P6.jpg          the golfer's panel alone, for the card thumbnail
   poster_sbs.jpg           first frame
@@ -51,6 +54,7 @@ class Side:
         self.key = key
         self.label, self.hide = label or WHO.get(key, "You"), hide_inferred
         self.clip = club.load_clip(key)
+        self.drawn = not self.clip.path.exists()
         self.doc = json.loads((self.clip.out / f"{tag}.json").read_text())
         s = self.doc["samples"]
         self.t = np.array(s["t_frame"])
@@ -71,25 +75,33 @@ class Side:
 
     def fit_window(self):
         """The panel window around the golfer, from render.py's address anchors (reads the clip's frames)."""
-        _, prepared = C.prepare(self.key)
-        a = prepared.anchors
+        _, self.prepared = C.prepare(self.key)
+        a = self.prepared.anchors
         self.cx, self.top, self.ground = a["head_cx"], a["head_top"], a["ground"]
         self.B = self.ground - self.top
         self.s = (PANEL_W / (LEFT + RIGHT)) / self.B
 
     def load(self, lo: int, hi: int):
-        self.frames = read_frames(self.clip.path, set(range(max(0, lo), hi + 1)))
-        H, W = next(iter(self.frames.values())).shape[:2]
+        if self.drawn:
+            self.span = (max(0, lo), hi)
+            W, H = self.clip.track.meta["width"], self.clip.track.meta["height"]
+        else:
+            self.frames = read_frames(self.clip.path, set(range(max(0, lo), hi + 1)))
+            self.span = (min(self.frames), max(self.frames))
+            H, W = next(iter(self.frames.values())).shape[:2]
         self.cv = CP.Canvas(W, H, self.head)
         self.th = max(3, int(round(LINE_PX / self.s)))
 
     def canvas(self, f: float) -> np.ndarray:
         """club_path.render_mp4's frame at float source frame f, without its text."""
         j = int(math.floor(f))
-        j = min(max(j, min(self.frames)), max(self.frames))
+        j = min(max(j, self.span[0]), self.span[1])
         if j not in self._base:
             self._base.clear()
-            base = self.cv.img(self.frames[j])
+            if self.drawn:
+                base = C.figure(self.prepared, self.key, j, (self.cv.W, self.cv.H), self.cv.p, 1.0)
+            else:
+                base = self.cv.img(self.frames[j])
             CP.draw_lines(base, self.cv, self.lines, self.th)
             self._base[j] = base
         img = self._base[j].copy()
@@ -121,11 +133,13 @@ class Side:
         small = cv2.resize(img, None, fx=s, fy=s, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
         x0 = int(round((self.cx + self.cv.ox - LEFT * self.B) * s))
         y0 = int(round((self.top + self.cv.oy - TOP * self.B) * s))
-        out = np.full((PANEL_H, PANEL_W, 3), 32, np.uint8)
+        out = np.full((PANEL_H, PANEL_W, 3), C.PAPER if self.drawn else 32, np.uint8)
         sx0, sy0 = max(x0, 0), max(y0, 0)
         sx1, sy1 = min(x0 + PANEL_W, small.shape[1]), min(y0 + PANEL_H, small.shape[0])
         out[sy0 - y0:sy1 - y0, sx0 - x0:sx1 - x0] = small[sy0:sy1, sx0:sx1]
         tag(out, self.label)
+        if self.drawn:
+            C.label(out, "drawn from his measured body points", PANEL_H - 56, 20, "center")
         return out
 
 
@@ -190,8 +204,8 @@ def hstack(p: np.ndarray, q: np.ndarray) -> np.ndarray:
 
 def main(keys: tuple[str, str], out_dir: Path, tag: str = "path_v2", label: str | None = None,
          hide_inferred: bool = False) -> dict:
-    """Writes frames.json (the chips for the golfer's own path video) and, when the reference clip
-    is on disk, the side-by-side video and stills."""
+    """Writes frames.json (the chips for the golfer's own path video), the stills, and, when the
+    reference clip is on disk, the side-by-side video."""
     OUT = out_dir
     OUT.mkdir(parents=True, exist_ok=True)
     a, b = Side(keys[0], tag, label, hide_inferred), Side(keys[1])
@@ -201,7 +215,14 @@ def main(keys: tuple[str, str], out_dir: Path, tag: str = "path_v2", label: str 
                             "hold_frames": int(round(1 / a.step))},
             "events": {a.key: a.ev, b.key: b.ev}, "lo": {a.key: a.lo, b.key: b.lo},
             "aligned": n_out == a.doc["output_frames"]}  # the page scrubs both videos with one set of chips
-    if b.clip.path.exists():
+    if b.drawn:
+        a.fit_window()
+        b.fit_window()
+        a.load(a.ev["P6"], a.ev["P6"] + 1)
+        b.load(b.ev["P6"], b.ev["P6"] + 1)
+        stills(a, b, OUT)
+        info["drawn"] = C.youtube_at(b.key, b.ev["P6"], b.fps)
+    else:
         info["sbs"] = {"fps": CP.OUT_FPS, "frames": n_out, "at": chips, "size": [2 * PANEL_W, PANEL_H]}
         render_sbs(a, b, n_out, OUT)
     (OUT / "frames.json").write_text(json.dumps(info, indent=1))
@@ -229,8 +250,11 @@ def render_sbs(a: Side, b: Side, n_out: int, OUT: Path):
         ff.stdin.write(np.ascontiguousarray(frame).tobytes())
     ff.stdin.close()
     ff.wait()
+    stills(a, b, OUT)
 
-    # Still at P6: the clip's frame, the path up to that moment.
+
+def stills(a: Side, b: Side, OUT: Path):
+    """Both panels at P6, the path drawn up to that moment."""
     fa, fb = a.ev["P6"] + 0.5, b.ev["P6"] + 0.5
     pa, pb = a.panel(fa), b.panel(fb)
     cv2.imwrite(str(OUT / "cmp_club_P6.jpg"), hstack(pa, pb), [cv2.IMWRITE_JPEG_QUALITY, 90])
