@@ -406,8 +406,8 @@ def footer(root: Path, doc: dict) -> str:
             if clip["video"] not in by[clip["channel"]]:
                 by[clip["channel"]].append(clip["video"])
     li = "".join(f'<li><b>{esc(ch)}</b>: {esc(" · ".join(v))}</li>' for ch, v in by.items())
-    li += ("<li><b>Rory McIlroy iron swings</b> (raw slow-motion, no analysis): EKGolf front view (cIzCvY3478U) "
-           "and a side-view clip (DYC9k0SICao)</li>")
+    li += ("<li><b>Rory McIlroy iron swings</b> (raw slow-motion, no analysis): EKGolf, front view (cIzCvY3478U) "
+           "and side view (DYC9k0SICao)</li>")
     coach = doc.get("coach") or {}
     source = ("the clips play from YouTube, at moments found in your coaching store" if coach.get("youtube") else
               "the clips are cut from your coaching store when the report is built")

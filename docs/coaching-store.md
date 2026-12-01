@@ -2,14 +2,19 @@
 
 Lesson clips in the report come from a TwelveLabs Jockey knowledge store that you build under your own TwelveLabs account.
 
-[`config/videos.tsv`](../config/videos.tsv) lists the 299 YouTube lessons the report's cards cite (about 20 hours of video). Build from it to get every clip, or from a list of coaching videos you choose. Indexing is billed to your TwelveLabs account; see [pricing](https://www.twelvelabs.io/pricing).
+Two lesson lists ship with the repo:
+
+- [`config/videos-starter.tsv`](../config/videos-starter.tsv): the 18 lessons the report's cards play, about 2 hours of video. Every card gets its clips. Start here.
+- [`config/videos.tsv`](../config/videos.tsv): the full library of 299 lessons, about 20 hours. It adds more moments under each card, found by searching the whole library.
+
+Or build from coaching videos you choose. Indexing is billed to your TwelveLabs account; see [pricing](https://www.twelvelabs.io/pricing).
 
 ## Build the store
 
 ```bash
 export TL_API_KEY=...
-uv run python scripts/build_store.py config/videos.tsv            # dry run
-uv run python scripts/build_store.py config/videos.tsv --execute  # create the store and add the videos
+uv run python scripts/build_store.py config/videos-starter.tsv            # dry run
+uv run python scripts/build_store.py config/videos-starter.tsv --execute  # create the store and add the videos
 ```
 
 Your own list is tab-separated, with a header row:

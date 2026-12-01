@@ -51,22 +51,26 @@ Stop here if the user chose level 1.
 1. The user needs a TwelveLabs API key. Ask them to sign in at https://playground.twelvelabs.io and copy a key
    from the API keys page. Have them set it in their own shell (`export TL_API_KEY=...`). Never write the key into
    a file, a commit or a message.
-2. Dry run, which sends nothing:
+2. Offer two lesson lists, and recommend the starter:
+   - `config/videos-starter.tsv`: the 18 lessons the report's cards play, about 2 hours of video. Every card
+     gets its clips.
+   - `config/videos.tsv`: the full library of 299 lessons from DomCaminitiGolf, AthleticMotionGolf, Bryce
+     Mooney Golf and TOPGOLFSWING, about 20 hours. It adds more moments under each card, found by searching
+     the whole library.
+
+   Dry run the chosen list, which sends nothing:
 
    ```bash
-   uv run python scripts/build_store.py config/videos.tsv
+   uv run python scripts/build_store.py config/videos-starter.tsv
    ```
 
-   `config/videos.tsv` lists the 299 YouTube lessons the report's cards cite, from DomCaminitiGolf,
-   AthleticMotionGolf, Bryce Mooney Golf and TOPGOLFSWING, about 20 hours of video in total.
 3. Before the real run, tell the user: it downloads each video from YouTube with yt-dlp, uploads it to their
    TwelveLabs account and indexes it, and the indexing is billed to their account. Point them to their plan's
-   pricing at https://www.twelvelabs.io/pricing. Run it only after a clear yes. The user may also cut
-   `config/videos.tsv` down to fewer videos; cards whose videos are missing simply show no clip.
-4. Build the store. It can take hours, so run it in the background and check on it:
+   pricing at https://www.twelvelabs.io/pricing. Run it only after a clear yes.
+4. Build the store. It can take a while, so run it in the background and check on it:
 
    ```bash
-   uv run python scripts/build_store.py config/videos.tsv --execute
+   uv run python scripts/build_store.py config/videos-starter.tsv --execute
    ```
 
 5. It prints the store id (`ks_...`). Save it where the report finds it:

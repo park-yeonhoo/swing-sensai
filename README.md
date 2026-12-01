@@ -8,6 +8,8 @@
   <img src="docs/assets/report_card.png" width="300" alt="A report card: club comes down outside its backswing, about 41 cm, with the coach's explanation">
 </p>
 
+<p align="center"><b><a href="https://park-yeonhoo.github.io/swing-sensai/">See a full sample report →</a></b></p>
+
 ## Quickstart
 
 With a coding agent (Claude Code, Codex, Cursor and others), paste this:
@@ -89,7 +91,7 @@ The [catalogue](catalogue/faults) has 30 faults. The 9 above have detectors so f
 
 ## Coaching library
 
-The report works without one. To add lesson clips, build a Jockey store under your TwelveLabs account from [`config/videos.tsv`](config/videos.tsv) (the 299 lessons the cards cite) or from coaching videos you pick, then set `COACH_STORE_ID`. See [docs/coaching-store.md](docs/coaching-store.md).
+The report works without one. To add lesson clips, build a Jockey store under your TwelveLabs account from [`config/videos-starter.tsv`](config/videos-starter.tsv) (the 18 lessons the cards play, about 2 hours of video), the full library in [`config/videos.tsv`](config/videos.tsv) (299 lessons) or coaching videos you pick, then set `COACH_STORE_ID`. See [docs/coaching-store.md](docs/coaching-store.md).
 
 ## Development
 
